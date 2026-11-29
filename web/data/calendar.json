@@ -1,0 +1,26 @@
+{
+  "_about": "Dates the Course Finder banner cannot work out from the programme files. Only add dates from an official source (university, NSFAS, DHET/gov.za) and put the link in `source`. Leave opens/closes null until a date is announced.",
+  "checked": "2026-11-29",
+  "nsfas": {
+    "year": 2027,
+    "opens": "2026-09-18",
+    "closes": "2026-10-31",
+    "url": "https://www.nsfas.org.za",
+    "source": "https://www.gov.za/news/speeches/minister-buti-manamela-launch-nsfas-2027-application-cycle-18-sep-2026"
+  },
+  "late": [
+    {
+      "university": "uj",
+      "label": "Late enquiries (online, after matric results)",
+      "opens": null,
+      "closes": null,
+      "url": "https://www.uj.ac.za/admission-aid/late-enquiries",
+      "source": "https://www.uj.ac.za/admission-aid/late-enquiries"
+    }
+  ],
+  "placementHelp": {
+    "label": "No space anywhere? After results, the Department of Higher Education's CACH service helps match learners with institutions that still have places.",
+    "url": "https://cach.cas.ac.za",
+    "source": "https://www.gov.za/news/media-statements/deputy-minister-buti-manamela-cach-2025-service-21-jan-2025"
+  }
+}
