@@ -1,0 +1,1304 @@
+{
+  "university": "cut",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "CUT programme pages (cut.ac.za)",
+    "url": "https://www.cut.ac.za/programmes-offered",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "cut-bachelor-of-engineering-technology-in-civil-engineering",
+      "name": "Bachelor of Engineering Technology in Civil Engineering",
+      "short": "Bachelor of Engineering Technology in Civil Engineering",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 32 points. Mathematical Literacy is not accepted.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-eng-tech-civil-engineering"
+    },
+    {
+      "id": "cut-bachelor-of-engineering-technology-in-electrical-engineering",
+      "name": "Bachelor of Engineering Technology in Electrical Engineering",
+      "short": "Bachelor of Engineering Technology in Electrical Engineering",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 32 points. Mathematical Literacy is not accepted.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-eng-tech-electrical-engineer"
+    },
+    {
+      "id": "cut-bachelor-of-engineering-technology-in-mechanical-engineering",
+      "name": "Bachelor of Engineering Technology in Mechanical Engineering",
+      "short": "Bachelor of Engineering Technology in Mechanical Engineering",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 32 points. Mathematical Literacy is not accepted.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-eng-tech-mechanical-engineering"
+    },
+    {
+      "id": "cut-bachelor-of-construction-in-health-and-safety-management",
+      "name": "Bachelor of Construction in Health and Safety Management",
+      "short": "Bachelor of Construction in Health and Safety Management",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 32 points.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-health-and-safety-management"
+    },
+    {
+      "id": "cut-bachelor-of-construction-in-quantity-surveying",
+      "name": "Bachelor of Construction in Quantity Surveying",
+      "short": "Bachelor of Construction in Quantity Surveying",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 32 points.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-quantity-surveying"
+    },
+    {
+      "id": "cut-bachelor-of-construction-in-construction-management",
+      "name": "Bachelor of Construction in Construction Management",
+      "short": "Bachelor of Construction in Construction Management",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 32 points.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelors-construction-management"
+    },
+    {
+      "id": "cut-diploma-in-computer-networking",
+      "name": "Diploma in Computer Networking",
+      "short": "Diploma in Computer Networking",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics",
+                "Computer Applications Technology"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 27 points. (\"Computer Science\" on CUT's page - CAT or IT may count; confirm with CUT.)",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dip-computer-networking"
+    },
+    {
+      "id": "cut-diploma-in-information-technology",
+      "name": "Diploma in Information Technology",
+      "short": "Diploma in Information Technology",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics",
+                "Information Technology",
+                "Computer Applications Technology"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 27 points.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dp-information-technology"
+    },
+    {
+      "id": "cut-bachelor-of-science-in-environmental-health",
+      "name": "Bachelor of Science in Environmental Health",
+      "short": "Bachelor of Science in Environmental Health",
+      "type": "degree",
+      "faculty": "Health and Environmental Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Formal selection process. An extended programme may be offered to meritorious exceptions.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/Programmes/bachelor-environmental-health"
+    },
+    {
+      "id": "cut-bachelor-of-health-sciences-in-clinical-technology",
+      "name": "Bachelor of Health Sciences in Clinical Technology",
+      "short": "Bachelor of Health Sciences in Clinical Technology",
+      "type": "degree",
+      "faculty": "Health and Environmental Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Formal selection process, which may include a psychometric assessment.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-health-sciences-clinical-tech"
+    },
+    {
+      "id": "cut-bachelor-of-health-sciences-in-medical-laboratory-science",
+      "name": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "short": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "type": "degree",
+      "faculty": "Health and Environmental Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Formal selection process. Mathematical Literacy is not accepted.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-health-sciences-medical-lab-science"
+    },
+    {
+      "id": "cut-bachelor-of-radiography-in-diagnostics",
+      "name": "Bachelor of Radiography in Diagnostics",
+      "short": "Bachelor of Radiography in Diagnostics",
+      "type": "degree",
+      "faculty": "Health and Environmental Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Two rounds of selection; final selection after your final NSC results.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/radiography-in-diagnostics"
+    },
+    {
+      "id": "cut-diploma-in-somatology",
+      "name": "Diploma in Somatology",
+      "short": "Diploma in Somatology",
+      "type": "diploma",
+      "faculty": "Health and Environmental Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/Programmes/dip-somatology"
+    },
+    {
+      "id": "cut-higher-certificate-in-dental-assisting",
+      "name": "Higher Certificate in Dental Assisting",
+      "short": "Higher Certificate in Dental Assisting",
+      "type": "higher-certificate",
+      "faculty": "Health and Environmental Sciences",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "note": "Physical Sciences must be one of your Grade 12 subjects. Selection on academic merit; an aptitude test may be required.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dental-assisting"
+    },
+    {
+      "id": "cut-diploma-in-agricultural-management",
+      "name": "Diploma in Agricultural Management",
+      "short": "Diploma in Agricultural Management",
+      "type": "diploma",
+      "faculty": "Health and Environmental Sciences",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting",
+                "Mathematics",
+                "Economics",
+                "Consumer Studies",
+                "Hospitality Studies"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "No applicants below 23 on the CUT scoring scale will be considered. (Listed by CUT as a recommended subject.)",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dip-agricultural-management"
+    },
+    {
+      "id": "cut-bachelor-of-management-sciences-in-accountancy",
+      "name": "Bachelor of Management Sciences in Accountancy",
+      "short": "Bachelor of Management Sciences in Accountancy",
+      "type": "degree",
+      "faculty": "Management Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CUT M-Score: minimum 27.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-management-sciences-in-accountancy"
+    },
+    {
+      "id": "cut-bachelor-of-management-sciences-in-internal-auditing",
+      "name": "Bachelor of Management Sciences in Internal Auditing",
+      "short": "Bachelor of Management Sciences in Internal Auditing",
+      "type": "degree",
+      "faculty": "Management Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CUT M-Score: minimum 27.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/bachelor-internal-auditing"
+    },
+    {
+      "id": "cut-diploma-in-hospitality-management",
+      "name": "Diploma in Hospitality Management",
+      "short": "Diploma in Hospitality Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Consumer Studies",
+        "Hospitality Studies",
+        "Accounting",
+        "Business Studies"
+      ],
+      "note": "CUT scoring scale: minimum 27 points.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dip-hospitality-management"
+    },
+    {
+      "id": "cut-diploma-in-human-resources-management",
+      "name": "Diploma in Human Resources Management",
+      "short": "Diploma in Human Resources Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 27 points.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dip-human-resources-management"
+    },
+    {
+      "id": "cut-diploma-in-marketing-management",
+      "name": "Diploma in Marketing Management",
+      "short": "Diploma in Marketing Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Mathematics",
+        "Accounting"
+      ],
+      "note": "CUT scoring scale: minimum 27 points.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dip-marketing-management"
+    },
+    {
+      "id": "cut-diploma-in-office-management-and-technology",
+      "name": "Diploma in Office Management and Technology",
+      "short": "Diploma in Office Management and Technology",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 27 points (strictly required).",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dip-office-management-and-technology"
+    },
+    {
+      "id": "cut-diploma-in-public-management",
+      "name": "Diploma in Public Management",
+      "short": "Diploma in Public Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: below 27 points may require a formal selection process.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/Programmes/dip-public-management"
+    },
+    {
+      "id": "cut-diploma-in-tourism-management",
+      "name": "Diploma in Tourism Management",
+      "short": "Diploma in Tourism Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": []
+        }
+      ],
+      "note": "CUT scoring scale: minimum 28 points (below 27 not considered). Every applicant writes an aptitude test and has an interview.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dip-tourism-management"
+    },
+    {
+      "id": "cut-diploma-in-management",
+      "name": "Diploma in Management",
+      "short": "Diploma in Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CUT scoring scale: minimum 27 points; preference above 30.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/diploma-management"
+    },
+    {
+      "id": "cut-diploma-in-design-and-studio-art",
+      "name": "Diploma in Design and Studio Art",
+      "short": "Diploma in Design and Studio Art",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": []
+        }
+      ],
+      "recommended": [
+        "Visual Arts"
+      ],
+      "note": "Portfolio and interview required.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/design-and-studio-art"
+    },
+    {
+      "id": "cut-diploma-in-language-practice-and-media-studies",
+      "name": "Diploma in Language Practice and Media Studies",
+      "short": "Diploma in Language Practice and Media Studies",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Needs 60% in any two official languages.",
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/dip-language-practice-and-media-studies"
+    },
+    {
+      "id": "cut-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Sesotho",
+                "Afrikaans",
+                "Setswana",
+                "IsiXhosa",
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Sesotho",
+                "Afrikaans",
+                "Setswana",
+                "IsiXhosa",
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/foundation-phase-teaching"
+    },
+    {
+      "id": "cut-bachelor-of-education-in-senior-phase-and-fet-teaching-technology",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Technology)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Technology)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Engineering Graphics & Design"
+      ],
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/BEd-technology"
+    },
+    {
+      "id": "cut-bachelor-of-education-in-senior-phase-and-fet-teaching-computer-science",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Computer Science)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Computer Science)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/computer-science"
+    },
+    {
+      "id": "cut-bachelor-of-education-in-senior-phase-and-fet-teaching-economic-and-management-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Economic and Management Sciences)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Economic and Management Sciences)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/economic-and-management-sciences"
+    },
+    {
+      "id": "cut-bachelor-of-education-in-senior-phase-and-fet-teaching-language-education",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Language Education)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Language Education)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Sesotho",
+                "Afrikaans",
+                "Setswana",
+                "IsiXhosa",
+                "IsiZulu"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/language-education"
+    },
+    {
+      "id": "cut-bachelor-of-education-in-senior-phase-and-fet-teaching-mathematics",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Mathematics)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Mathematics)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/mathematics"
+    },
+    {
+      "id": "cut-bachelor-of-education-in-senior-phase-and-fet-teaching-natural-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Natural Sciences)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Natural Sciences)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Bloemfontein",
+        "Welkom"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.cut.ac.za/programmes/natural-sciences"
+    }
+  ]
+}

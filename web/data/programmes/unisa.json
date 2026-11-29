@@ -1,0 +1,6214 @@
+{
+  "university": "unisa",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "UNISA - Undergraduate qualifications (each qualification's admission requirements page)",
+    "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications",
+    "checked": "2026-11-30"
+  },
+  "programmes": [
+    {
+      "id": "unisa-bachelor-of-accounting-sciences-in-financial-accounting",
+      "name": "Bachelor of Accounting Sciences in Financial Accounting",
+      "short": "Bachelor of Accounting Sciences in Financial Accounting",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Accounting-Sciences-in-Financial-Accounting-(Revised-Curriculum-2020)-(98302-%E2%80%93-FA1)"
+    },
+    {
+      "id": "unisa-bachelor-of-accounting-sciences-in-internal-auditing",
+      "name": "Bachelor of Accounting Sciences in Internal Auditing",
+      "short": "Bachelor of Accounting Sciences in Internal Auditing",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Accounting-Sciences-in-Internal-Auditing-Internal-Auditing-(98303-%E2%80%93-AUI)"
+    },
+    {
+      "id": "unisa-bachelor-of-accounting-sciences-in-management-accounting",
+      "name": "Bachelor of Accounting Sciences in Management Accounting",
+      "short": "Bachelor of Accounting Sciences in Management Accounting",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Accounting-Sciences-in-Management-Accounting-(Revised-Curriculum-2020)-(98304-%E2%80%93-MA1)"
+    },
+    {
+      "id": "unisa-bachelor-of-accounting-sciences-in-taxation",
+      "name": "Bachelor of Accounting Sciences in Taxation",
+      "short": "Bachelor of Accounting Sciences in Taxation",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Accounting-Sciences-in-Taxation-(98318-%E2%80%93-TAX)"
+    },
+    {
+      "id": "unisa-bachelor-of-administration",
+      "name": "Bachelor of Administration",
+      "short": "Bachelor of Administration",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Administration-(98315-%E2%80%93-BAD)"
+    },
+    {
+      "id": "unisa-bachelor-of-administration-in-human-settlements-management",
+      "name": "Bachelor of Administration in Human Settlements Management",
+      "short": "Bachelor of Administration in Human Settlements Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Administration-in-Human-Settlements-Management-(90016-%E2%80%93-HSM)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-general",
+      "name": "Bachelor of Arts (General)",
+      "short": "Bachelor of Arts (General)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-(General)-(99311-%E2%80%93-GEN)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-two-major-combinations",
+      "name": "Bachelor of Arts (two-major combinations)",
+      "short": "Bachelor of Arts (two-major combinations)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "214 major combinations share these requirements - choose yours on the UNISA website.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-majors-psychology-and-arabic",
+      "name": "Bachelor of Arts (Majors: Psychology and Arabic)",
+      "short": "Bachelor of Arts (Majors: Psychology and Arabic)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "No APS figure is listed on the UNISA page.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-(Majors:-Psychology-&-Arabic)-(99311-%E2%80%93-PSA)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-communication-studies",
+      "name": "Bachelor of Arts in Communication Studies",
+      "short": "Bachelor of Arts in Communication Studies",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Communication-Studies-(90186)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-community-development",
+      "name": "Bachelor of Arts in Community Development",
+      "short": "Bachelor of Arts in Community Development",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Community-Development-(98618)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-creative-writing",
+      "name": "Bachelor of Arts in Creative Writing",
+      "short": "Bachelor of Arts in Creative Writing",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Creative-Writing-(99313)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-criminology",
+      "name": "Bachelor of Arts in Criminology",
+      "short": "Bachelor of Arts in Criminology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Criminology-(98681)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-development-studies",
+      "name": "Bachelor of Arts in Development Studies",
+      "short": "Bachelor of Arts in Development Studies",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Development-Studies-(99312)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-environmental-management",
+      "name": "Bachelor of Arts in Environmental Management",
+      "short": "Bachelor of Arts in Environmental Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Environmental-Management-(98055)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-forensic-science-and-technology",
+      "name": "Bachelor of Arts in Forensic Science and Technology",
+      "short": "Bachelor of Arts in Forensic Science and Technology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Forensic-Science-and-Technology-(90002)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-government-administration-and-development",
+      "name": "Bachelor of Arts in Government, Administration and Development",
+      "short": "Bachelor of Arts in Government, Administration and Development",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Government,-Administration-and-Development-(99301)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-international-relations",
+      "name": "Bachelor of Arts in International Relations",
+      "short": "Bachelor of Arts in International Relations",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-International-Relations-(99302)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-police-science",
+      "name": "Bachelor of Arts in Police Science",
+      "short": "Bachelor of Arts in Police Science",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Police-Science-(98683)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-policy-studies",
+      "name": "Bachelor of Arts in Policy Studies",
+      "short": "Bachelor of Arts in Policy Studies",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Policy-Studies-(99303)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-political-leadership-and-citizenship",
+      "name": "Bachelor of Arts in Political Leadership and Citizenship",
+      "short": "Bachelor of Arts in Political Leadership and Citizenship",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Political-Leadership-and-Citizenship-(99304)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-politics-philosophy-and-economics",
+      "name": "Bachelor of Arts in Politics, Philosophy and Economics",
+      "short": "Bachelor of Arts in Politics, Philosophy and Economics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Politics,-Philosophy-and-Economics-(90079)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-psychology",
+      "name": "Bachelor of Arts in Psychology",
+      "short": "Bachelor of Arts in Psychology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Psychology-(90180)"
+    },
+    {
+      "id": "unisa-bachelor-of-arts-in-visual-multimedia-arts",
+      "name": "Bachelor of Arts in Visual Multimedia Arts",
+      "short": "Bachelor of Arts in Visual Multimedia Arts",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Arts-in-Visual-Multimedia-Arts-(90091)"
+    },
+    {
+      "id": "unisa-bachelor-of-business-administration",
+      "name": "Bachelor of Business Administration",
+      "short": "Bachelor of Business Administration",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Business-Administration-(98316-%E2%80%93-BBA)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce",
+      "name": "Bachelor of Commerce",
+      "short": "Bachelor of Commerce",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-(98314-%E2%80%93-GEN)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-business-informatics",
+      "name": "Bachelor of Commerce in Business Informatics",
+      "short": "Bachelor of Commerce in Business Informatics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Business-Informatics-(98300-%E2%80%93-BIS)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-business-management",
+      "name": "Bachelor of Commerce in Business Management",
+      "short": "Bachelor of Commerce in Business Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Business-Management-(98310-%E2%80%93-BSM)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-economics",
+      "name": "Bachelor of Commerce in Economics",
+      "short": "Bachelor of Commerce in Economics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Economics-(98305-%E2%80%93-ECS)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-economics-quantitative-economics",
+      "name": "Bachelor of Commerce in Economics Quantitative Economics",
+      "short": "Bachelor of Commerce in Economics Quantitative Economics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Economics-Quantitative-Economics-(98305-%E2%80%93-QEC)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-entrepreneurship",
+      "name": "Bachelor of Commerce in Entrepreneurship",
+      "short": "Bachelor of Commerce in Entrepreneurship",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Entrepreneurship-(90106-%E2%80%93-ENT)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-financial-management",
+      "name": "Bachelor of Commerce in Financial Management",
+      "short": "Bachelor of Commerce in Financial Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Financial-Management-(98306-%E2%80%93-FMN)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-human-resource-management",
+      "name": "Bachelor of Commerce in Human Resource Management",
+      "short": "Bachelor of Commerce in Human Resource Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Human-Resource-Management-(98307-%E2%80%93-HRM)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-industrial-and-organisational-psychology",
+      "name": "Bachelor of Commerce in Industrial and Organisational Psychology",
+      "short": "Bachelor of Commerce in Industrial and Organisational Psychology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Industrial-and-Organisational-Psychology-(98308-%E2%80%93-IOP)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-law",
+      "name": "Bachelor of Commerce in Law",
+      "short": "Bachelor of Commerce in Law",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Law-(90123-%E2%80%93-LAW)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-marketing-management",
+      "name": "Bachelor of Commerce in Marketing Management",
+      "short": "Bachelor of Commerce in Marketing Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Marketing-Management-(98301-%E2%80%93-MKT)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-public-procurement-management",
+      "name": "Bachelor of Commerce in Public Procurement Management",
+      "short": "Bachelor of Commerce in Public Procurement Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Public-Procurement-Management-(98767-%E2%80%93-PPM)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-quantitative-management",
+      "name": "Bachelor of Commerce in Quantitative Management",
+      "short": "Bachelor of Commerce in Quantitative Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Quantitative-Management-(98311-%E2%80%93-QMA)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-supply-chain-and-operations-management",
+      "name": "Bachelor of Commerce in Supply Chain and Operations Management",
+      "short": "Bachelor of Commerce in Supply Chain and Operations Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Supply-Chain-and-Operations-Management-(98766-%E2%80%93-SCM)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-tourism-management",
+      "name": "Bachelor of Commerce in Tourism Management",
+      "short": "Bachelor of Commerce in Tourism Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Tourism-Management-(98312-%E2%80%93-TRT)"
+    },
+    {
+      "id": "unisa-bachelor-of-commerce-in-transport-and-logistics",
+      "name": "Bachelor of Commerce in Transport and Logistics",
+      "short": "Bachelor of Commerce in Transport and Logistics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Commerce-in-Transport-and-Logistics-(98313-%E2%80%93-TRL)"
+    },
+    {
+      "id": "unisa-bachelor-of-consumer-science-fashion-retail-management",
+      "name": "Bachelor of Consumer Science (Fashion Retail Management)",
+      "short": "Bachelor of Consumer Science (Fashion Retail Management)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Consumer-Science-Fashion-Retail-Management-(98005-%E2%80%93-FAR)"
+    },
+    {
+      "id": "unisa-bachelor-of-consumer-science-fashion-small-business-management",
+      "name": "Bachelor of Consumer Science (Fashion Small–Business Management)",
+      "short": "Bachelor of Consumer Science (Fashion Small–Business Management)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Consumer-Science-Fashion-Small%E2%80%93Business-Management-(98005-%E2%80%93-FSB)"
+    },
+    {
+      "id": "unisa-bachelor-of-consumer-science-food-service-management",
+      "name": "Bachelor of Consumer Science (Food Service Management)",
+      "short": "Bachelor of Consumer Science (Food Service Management)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Consumer-Science-Food-Service-Management-(98005-%E2%80%93-FSM)"
+    },
+    {
+      "id": "unisa-bachelor-of-consumer-science-food-and-clothing",
+      "name": "Bachelor of Consumer Science (Food and Clothing)",
+      "short": "Bachelor of Consumer Science (Food and Clothing)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Consumer-Science-Food-and-Clothing-(98005-%E2%80%93-FCL)"
+    },
+    {
+      "id": "unisa-bachelor-of-consumer-science-food-and-nutrition",
+      "name": "Bachelor of Consumer Science (Food and Nutrition)",
+      "short": "Bachelor of Consumer Science (Food and Nutrition)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Consumer-Science-Food-and-Nutrition-(98005-%E2%80%93-FNU)"
+    },
+    {
+      "id": "unisa-bachelor-of-consumer-science-hospitality-management",
+      "name": "Bachelor of Consumer Science (Hospitality Management)",
+      "short": "Bachelor of Consumer Science (Hospitality Management)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Consumer-Science-Hospitality-Management-(98005-%E2%80%93-HOM)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Foundation-Phase-Teaching-(90102)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-intermediate-phase-teaching-mathematics-and-life-skills",
+      "name": "Bachelor of Education (Intermediate Phase Teaching): Mathematics and Life Skills",
+      "short": "Bachelor of Education (Intermediate Phase Teaching): Mathematics and Life Skills",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Intermediate-Phase-Teaching-School-subject-combination:-Mathematics-and-Life-Skills-(90103-%E2%80%93-MLS)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-intermediate-phase-teaching-mathematics-and-natural-sciences-and-technology",
+      "name": "Bachelor of Education (Intermediate Phase Teaching): Mathematics and Natural Sciences and Technology",
+      "short": "Bachelor of Education (Intermediate Phase Teaching): Mathematics and Natural Sciences and Technology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Intermediate-Phase-Teaching-School-subject-combination:-Mathematics-and-Natural-Sciences-and-Technology-(90103-%E2%80%93-MNT)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-intermediate-phase-teaching-mathematics-and-social-science",
+      "name": "Bachelor of Education (Intermediate Phase Teaching): Mathematics and Social Science",
+      "short": "Bachelor of Education (Intermediate Phase Teaching): Mathematics and Social Science",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Intermediate-Phase-Teaching-School-subject-combination:-Mathematics-and-Social-Science-(90103-%E2%80%93-MSS)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-art-and-life-orientation",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Art and Life Orientation",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Art and Life Orientation",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "A portfolio and a permission letter from the department are required.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:--Art-and-Life-Orientation-(90104-%E2%80%93-ARP)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-agricultural-science",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Agricultural Science",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Agricultural Science",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Agricultural-Science-(90104-%E2%80%93-AGS)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-agricultural-technology",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Agricultural Technology",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Agricultural Technology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Agricultural-Technology-(90104-%E2%80%93-AGT)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-agriculture-and-management",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Agriculture and Management",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Agriculture and Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Agriculture-and-Management-(90104-%E2%80%93-AGM)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-art-and-languages",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Art and Languages",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Art and Languages",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "A portfolio and a permission letter from the department are required.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Art-and-Languages-(90104-%E2%80%93-ARL)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-computer-application-technology",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Computer Application Technology",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Computer Application Technology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Computer-Application-Technology-(90104-%E2%80%93-CAT)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-consumer-studies",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Consumer Studies",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Consumer Studies",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Consumer-Studies-(90104-%E2%80%93-CON)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-economics-and-management-science",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Economics and Management Science",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Economics and Management Science",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Economics-and-Management-Science-(90104-%E2%80%93-EMS)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-financial-accounting",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Financial Accounting",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Financial Accounting",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Financial-Accounting-(90104-%E2%80%93-FAC)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-geography-and-languages",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Geography and Languages",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Geography and Languages",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Geography-and-Languages-(90104-%E2%80%93-GEL)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-history-and-geography",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): History and Geography",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): History and Geography",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-History-and-Geography-(90104-%E2%80%93-HIG)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-hospitality-studies-and-business-studies",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Hospitality Studies and Business Studies",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Hospitality Studies and Business Studies",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Hospitality-Studies-and-Business-Studies-(90104-%E2%80%93-HSB)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-hospitality-studies-and-tourism",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Hospitality Studies and Tourism",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Hospitality Studies and Tourism",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Hospitality-Studies-and-Tourism-(90104-%E2%80%93-HST)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-information-technology",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Information Technology",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Information Technology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Information-Technology-(90104-%E2%80%93-IFT)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-language",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Language",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Language",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Language-(90104-%E2%80%93-LAN)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-life-orientation-and-language",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Life Orientation and Language",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Life Orientation and Language",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Life-Orientation-and-Language-(90104-%E2%80%93-LOL)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-life-science-and-mathematics",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Life Science and Mathematics",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Life Science and Mathematics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Life-Science-and-Mathematics-(90104-%E2%80%93-LSM)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-life-sciences",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Life Sciences",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Life Sciences",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Life-Sciences-(90104-%E2%80%93-BIO)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-mathematical-literacy-and-economics",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Mathematical Literacy and Economics",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Mathematical Literacy and Economics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Mathematical-Literacy-and-Economics-(90104-%E2%80%93-MLE)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-mathematical-literacy-and-financial-accounting",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Mathematical Literacy and Financial Accounting",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Mathematical Literacy and Financial Accounting",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Mathematical-Literacy-and-Financial-Accounting-(90104-%E2%80%93-MFA)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-mathematics-and-english",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Mathematics and English",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Mathematics and English",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Mathematics-and-English-(90104-%E2%80%93-MTE)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-mathematics-and-mathematical-literacy",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Mathematics and Mathematical Literacy",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Mathematics and Mathematical Literacy",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Mathematics-and-Mathematical-Literacy-(90104-%E2%80%93-MML)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-physical-science-and-mathematics",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Physical Science and Mathematics",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Physical Science and Mathematics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Physical-Science-and-Mathematics-(90104-%E2%80%93-PSM)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-religious-studies",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Religious Studies",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Religious Studies",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Religious-Studies-(90104-%E2%80%93-RES)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-technology",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Technology",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Technology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Technology-(90104-%E2%80%93-TEC)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-tourism-and-geography",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Tourism and Geography",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Tourism and Geography",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Tourism-and-Geography-(90104-%E2%80%93-TRG)"
+    },
+    {
+      "id": "unisa-bachelor-of-education-senior-phase-and-fet-teaching-tourism-and-management",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching): Tourism and Management",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching): Tourism and Management",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Education-in-Senior-Phase-and-Further-Education-and-Training-Teaching-School-subject-combination:-Tourism-and-Management-(90104-%E2%80%93-TRM)"
+    },
+    {
+      "id": "unisa-bachelor-of-information-science",
+      "name": "Bachelor of Information Science",
+      "short": "Bachelor of Information Science",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Information-Science-(90188)"
+    },
+    {
+      "id": "unisa-bachelor-of-laws",
+      "name": "Bachelor of Laws",
+      "short": "Bachelor of Laws",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Laws-(98680-%E2%80%93-NEW)"
+    },
+    {
+      "id": "unisa-bachelor-of-music",
+      "name": "Bachelor of Music",
+      "short": "Bachelor of Music",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": []
+        }
+      ],
+      "note": "Needs Music as a Grade 12 subject, or Theory of Music (Unisa Grade 5, ABRSM/Trinity Grade 6, or the Unisa Music Foundations short course).",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Music-(90089)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-applied-mathematics-and-computer-science",
+      "name": "Bachelor of Science (Applied Mathematics and Computer Science)",
+      "short": "Bachelor of Science (Applied Mathematics and Computer Science)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Applied-Mathematics-and-Computer-Science-(98801-%E2%80%93-AMC)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-applied-mathematics-and-physics",
+      "name": "Bachelor of Science (Applied Mathematics and Physics)",
+      "short": "Bachelor of Science (Applied Mathematics and Physics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Applied-Mathematics-and-Physics-(98801-%E2%80%93-AMP)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-applied-mathematics-and-statistics",
+      "name": "Bachelor of Science (Applied Mathematics and Statistics)",
+      "short": "Bachelor of Science (Applied Mathematics and Statistics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Applied-Mathematics-and-Statistics-(98801-%E2%80%93-AMS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-chemistry-and-applied-mathematics",
+      "name": "Bachelor of Science (Chemistry and Applied Mathematics)",
+      "short": "Bachelor of Science (Chemistry and Applied Mathematics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Chemistry-and-Applied-Mathematics-(98801-%E2%80%93-CAM)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-chemistry-and-computer-science",
+      "name": "Bachelor of Science (Chemistry and Computer Science)",
+      "short": "Bachelor of Science (Chemistry and Computer Science)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Chemistry-and-Computer-Science-(98801-%E2%80%93-CCS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-chemistry-and-information-systems",
+      "name": "Bachelor of Science (Chemistry and Information Systems)",
+      "short": "Bachelor of Science (Chemistry and Information Systems)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Chemistry-and-Information-Systems-(98801-%E2%80%93-CIS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-chemistry-and-physics",
+      "name": "Bachelor of Science (Chemistry and Physics)",
+      "short": "Bachelor of Science (Chemistry and Physics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Chemistry-and-Physics-(98801-%E2%80%93-CAP)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-chemistry-and-statistics",
+      "name": "Bachelor of Science (Chemistry and Statistics)",
+      "short": "Bachelor of Science (Chemistry and Statistics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Chemistry-and-Statistics-(98801-%E2%80%93-CAS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-general",
+      "name": "Bachelor of Science (General)",
+      "short": "Bachelor of Science (General)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-General-(98801-%E2%80%93-GEN)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-mathematics-and-applied-mathematics",
+      "name": "Bachelor of Science (Mathematics and Applied Mathematics)",
+      "short": "Bachelor of Science (Mathematics and Applied Mathematics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Mathematics-and-Applied-Mathematics-(98801-%E2%80%93-MAM)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-mathematics-and-chemistry",
+      "name": "Bachelor of Science (Mathematics and Chemistry)",
+      "short": "Bachelor of Science (Mathematics and Chemistry)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Mathematics-and-Chemistry-(98801-%E2%80%93-MAC)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-mathematics-and-computer-science",
+      "name": "Bachelor of Science (Mathematics and Computer Science)",
+      "short": "Bachelor of Science (Mathematics and Computer Science)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Mathematics-and-Computer-Science-(98801-%E2%80%93-MCS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-mathematics-and-information-systems",
+      "name": "Bachelor of Science (Mathematics and Information Systems)",
+      "short": "Bachelor of Science (Mathematics and Information Systems)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Mathematics-and-Information-Systems-(98801-%E2%80%93-MIS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-mathematics-and-physics",
+      "name": "Bachelor of Science (Mathematics and Physics)",
+      "short": "Bachelor of Science (Mathematics and Physics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Mathematics-and-Physics-(98801-%E2%80%93-MAP)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-mathematics-and-statistics",
+      "name": "Bachelor of Science (Mathematics and Statistics)",
+      "short": "Bachelor of Science (Mathematics and Statistics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Mathematics-and-Statistics-(98801-%E2%80%93-MAS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-statistics-and-physics",
+      "name": "Bachelor of Science (Statistics and Physics)",
+      "short": "Bachelor of Science (Statistics and Physics)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-Statistics-and-Physics-(98801-%E2%80%93-STP)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-agricultural-science-agricultural-business-and-management",
+      "name": "Bachelor of Science in Agricultural Science (Agricultural Business and Management)",
+      "short": "Bachelor of Science in Agricultural Science (Agricultural Business and Management)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Agricultural-Science-Agricultural-Business-and-Management-(90082-%E2%80%93-ABM)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-agricultural-science-animal-science",
+      "name": "Bachelor of Science in Agricultural Science (Animal Science)",
+      "short": "Bachelor of Science in Agricultural Science (Animal Science)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Agricultural-Science-Animal-Science-(90082-%E2%80%93-ANS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-agricultural-science-plant-science",
+      "name": "Bachelor of Science in Agricultural Science (Plant Science)",
+      "short": "Bachelor of Science in Agricultural Science (Plant Science)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Agricultural-Science-Plant-Science-(90082-%E2%80%93-PLS)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-computing",
+      "name": "Bachelor of Science in Computing",
+      "short": "Bachelor of Science in Computing",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Computing-(98906-%E2%80%93-COM)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-environmental-management-botany",
+      "name": "Bachelor of Science in Environmental Management (Botany)",
+      "short": "Bachelor of Science in Environmental Management (Botany)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Environmental-Management-Botany-(98052-%E2%80%93-EBO)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-environmental-management-chemistry",
+      "name": "Bachelor of Science in Environmental Management (Chemistry)",
+      "short": "Bachelor of Science in Environmental Management (Chemistry)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Environmental-Management-Chemistry-(98052-%E2%80%93-ECH)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-environmental-management-zoology",
+      "name": "Bachelor of Science in Environmental Management (Zoology)",
+      "short": "Bachelor of Science in Environmental Management (Zoology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Environmental-Management-Zoology-(98052-%E2%80%93-EZO)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-informatics",
+      "name": "Bachelor of Science in Informatics",
+      "short": "Bachelor of Science in Informatics",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Informatics-(98907-%E2%80%93-INF)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-biochemistry-or-physiology-or-microbiology-with-business-management",
+      "name": "Bachelor of Science in Life Sciences (Biochemistry (or Physiology or Microbiology) with Business Management)",
+      "short": "Bachelor of Science in Life Sciences (Biochemistry (or Physiology or Microbiology) with Business Management)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Biochemistry-(or-Physiology-or-Microbiology)-with-Business-Management-(98053-%E2%80%93-BBM)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-biochemistry-and-botany",
+      "name": "Bachelor of Science in Life Sciences (Biochemistry and Botany)",
+      "short": "Bachelor of Science in Life Sciences (Biochemistry and Botany)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Biochemistry-and-Botany-(98053-%E2%80%93-BAB)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-biochemistry-and-microbiology",
+      "name": "Bachelor of Science in Life Sciences (Biochemistry and Microbiology)",
+      "short": "Bachelor of Science in Life Sciences (Biochemistry and Microbiology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Biochemistry-and-Microbiology-(98053-%E2%80%93-BAM)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-biochemistry-and-physiology",
+      "name": "Bachelor of Science in Life Sciences (Biochemistry and Physiology)",
+      "short": "Bachelor of Science in Life Sciences (Biochemistry and Physiology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Biochemistry-and-Physiology-(98053-%E2%80%93-BAP)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-biochemistry-and-zoology",
+      "name": "Bachelor of Science in Life Sciences (Biochemistry and Zoology)",
+      "short": "Bachelor of Science in Life Sciences (Biochemistry and Zoology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Biochemistry-and-Zoology-(98053-%E2%80%93-BAZ)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-biomedical-sciences",
+      "name": "Bachelor of Science in Life Sciences (Biomedical Sciences)",
+      "short": "Bachelor of Science in Life Sciences (Biomedical Sciences)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Biomedical-Sciences-(98053-%E2%80%93-BMI)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-biotechnology",
+      "name": "Bachelor of Science in Life Sciences (Biotechnology)",
+      "short": "Bachelor of Science in Life Sciences (Biotechnology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Biotechnology-(98053-%E2%80%93-BIT)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-botany-and-microbiology",
+      "name": "Bachelor of Science in Life Sciences (Botany and Microbiology)",
+      "short": "Bachelor of Science in Life Sciences (Botany and Microbiology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Botany-and-Microbiology-(98053-%E2%80%93-BNM)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-botany-and-zoology-with-geography",
+      "name": "Bachelor of Science in Life Sciences (Botany and Zoology (with Geography))",
+      "short": "Bachelor of Science in Life Sciences (Botany and Zoology (with Geography))",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Botany-and-Zoology-(with-Geography)-(98053-%E2%80%93-BZG)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-genetics-and-zoology-or-botany-microbiology-physiology-or-biochemistry",
+      "name": "Bachelor of Science in Life Sciences (Genetics and Zoology (or Botany, Microbiology, Physiology or Biochemistry))",
+      "short": "Bachelor of Science in Life Sciences (Genetics and Zoology (or Botany, Microbiology, Physiology or Biochemistry))",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Genetics-and-Zoology-(or-Botany,-Microbiology,-Physiology-or-Biochemistry)-(98053-%E2%80%93-GZB)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-microbiology-and-physiology",
+      "name": "Bachelor of Science in Life Sciences (Microbiology and Physiology)",
+      "short": "Bachelor of Science in Life Sciences (Microbiology and Physiology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Microbiology-and-Physiology-(98053-%E2%80%93-MAP)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-microbiology-and-zoology",
+      "name": "Bachelor of Science in Life Sciences (Microbiology and Zoology)",
+      "short": "Bachelor of Science in Life Sciences (Microbiology and Zoology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Microbiology-and-Zoology-(98053-%E2%80%93-MAZ)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-physiology-and-zoology",
+      "name": "Bachelor of Science in Life Sciences (Physiology and Zoology)",
+      "short": "Bachelor of Science in Life Sciences (Physiology and Zoology)",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Physiology-and-Zoology-(98053-%E2%80%93-PAZ)"
+    },
+    {
+      "id": "unisa-bachelor-of-science-in-life-sciences-psychology-and-physiology-with-genetics",
+      "name": "Bachelor of Science in Life Sciences (Psychology and Physiology (with Genetics))",
+      "short": "Bachelor of Science in Life Sciences (Psychology and Physiology (with Genetics))",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science or Technical Science 50% is also needed if you take Physics or Chemistry modules.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Science-in-Life-Sciences-Psychology-and-Physiology-(with-Genetics)-(98053-%E2%80%93-PPG)"
+    },
+    {
+      "id": "unisa-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOther": 4,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Also 60% in four further content subjects.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Social-Work-(90088)"
+    },
+    {
+      "id": "unisa-bachelor-of-theology",
+      "name": "Bachelor of Theology",
+      "short": "Bachelor of Theology",
+      "type": "degree",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Bachelor-of-Theology-(90160)"
+    },
+    {
+      "id": "unisa-diploma-in-accounting-sciences",
+      "name": "Diploma in Accounting Sciences",
+      "short": "Diploma in Accounting Sciences",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Accounting-Sciences-(98200)"
+    },
+    {
+      "id": "unisa-diploma-in-administrative-management",
+      "name": "Diploma in Administrative Management",
+      "short": "Diploma in Administrative Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Administrative-Management-(98216)"
+    },
+    {
+      "id": "unisa-diploma-in-adult-and-community-education-and-training-general-education-and-training-certificate-for-adults",
+      "name": "Diploma in Adult and Community Education and Training General Education and Training Certificate for Adults",
+      "short": "Diploma in Adult and Community Education and Training General Education and Training Certificate for Adults",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Adult-and-Community-Education-and-Training-General-Education-and-Training-Certificate-for-Adults-(90189-%E2%80%93-GET)"
+    },
+    {
+      "id": "unisa-diploma-in-agricultural-management",
+      "name": "Diploma in Agricultural Management",
+      "short": "Diploma in Agricultural Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Agricultural-Management-(90097)"
+    },
+    {
+      "id": "unisa-diploma-in-animal-health",
+      "name": "Diploma in Animal Health",
+      "short": "Diploma in Animal Health",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Animal-Health-(98026-%E2%80%93-AHE)"
+    },
+    {
+      "id": "unisa-diploma-in-chemical-engineering",
+      "name": "Diploma in Chemical Engineering",
+      "short": "Diploma in Chemical Engineering",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Chemical-Engineering-(90130)"
+    },
+    {
+      "id": "unisa-diploma-in-civil-engineering",
+      "name": "Diploma in Civil Engineering",
+      "short": "Diploma in Civil Engineering",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Civil-Engineering-(90137)"
+    },
+    {
+      "id": "unisa-diploma-in-corrections-management",
+      "name": "Diploma in Corrections Management",
+      "short": "Diploma in Corrections Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Corrections-Management-(98218)"
+    },
+    {
+      "id": "unisa-diploma-in-early-childhood-care-and-education",
+      "name": "Diploma in Early Childhood Care and Education",
+      "short": "Diploma in Early Childhood Care and Education",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Early-Childhood-Care-and-Education-(90187)"
+    },
+    {
+      "id": "unisa-diploma-in-electrical-engineering",
+      "name": "Diploma in Electrical Engineering",
+      "short": "Diploma in Electrical Engineering",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Electrical-Engineering-(90138)"
+    },
+    {
+      "id": "unisa-diploma-in-human-resource-management",
+      "name": "Diploma in Human Resource Management",
+      "short": "Diploma in Human Resource Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Human-Resource-Management-(98211)"
+    },
+    {
+      "id": "unisa-diploma-in-industrial-engineering",
+      "name": "Diploma in Industrial Engineering",
+      "short": "Diploma in Industrial Engineering",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Industrial-Engineering-(90136)"
+    },
+    {
+      "id": "unisa-diploma-in-information-technology",
+      "name": "Diploma in Information Technology",
+      "short": "Diploma in Information Technology",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Information-Technology-(98806-%E2%80%93-ITE)"
+    },
+    {
+      "id": "unisa-diploma-in-law",
+      "name": "Diploma in Law",
+      "short": "Diploma in Law",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Law-(98750)"
+    },
+    {
+      "id": "unisa-diploma-in-local-government-finance",
+      "name": "Diploma in Local Government Finance",
+      "short": "Diploma in Local Government Finance",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Local-Government-Finance-(90083)"
+    },
+    {
+      "id": "unisa-diploma-in-marketing-management",
+      "name": "Diploma in Marketing Management",
+      "short": "Diploma in Marketing Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Marketing-Management-(98202)"
+    },
+    {
+      "id": "unisa-diploma-in-mechanical-engineering",
+      "name": "Diploma in Mechanical Engineering",
+      "short": "Diploma in Mechanical Engineering",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Mechanical-Engineering-(90132)"
+    },
+    {
+      "id": "unisa-diploma-in-mining-engineering",
+      "name": "Diploma in Mining Engineering",
+      "short": "Diploma in Mining Engineering",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Also needs an Engineering and Technology or Computer subject.",
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Mining-Engineering-(90140)"
+    },
+    {
+      "id": "unisa-diploma-in-nature-conservation",
+      "name": "Diploma in Nature Conservation",
+      "short": "Diploma in Nature Conservation",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Nature-Conservation-(98024-%E2%80%93-NCO)"
+    },
+    {
+      "id": "unisa-diploma-in-operations-management",
+      "name": "Diploma in Operations Management",
+      "short": "Diploma in Operations Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Operations-Management-(90183)"
+    },
+    {
+      "id": "unisa-diploma-in-ornamental-horticulture",
+      "name": "Diploma in Ornamental Horticulture",
+      "short": "Diploma in Ornamental Horticulture",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Ornamental-Horticulture-(98025-%E2%80%93-HOR)"
+    },
+    {
+      "id": "unisa-diploma-in-policing",
+      "name": "Diploma in Policing",
+      "short": "Diploma in Policing",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Policing-(98220)"
+    },
+    {
+      "id": "unisa-diploma-in-public-administration-and-management",
+      "name": "Diploma in Public Administration and Management",
+      "short": "Diploma in Public Administration and Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Public-Administration-and-Management-(98203)"
+    },
+    {
+      "id": "unisa-diploma-in-public-relations",
+      "name": "Diploma in Public Relations",
+      "short": "Diploma in Public Relations",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Public-Relations-(90077)"
+    },
+    {
+      "id": "unisa-diploma-in-pulp-and-paper-technology",
+      "name": "Diploma in Pulp and Paper Technology",
+      "short": "Diploma in Pulp and Paper Technology",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Pulp-and-Paper-Technology-(90141)"
+    },
+    {
+      "id": "unisa-diploma-in-safety-management",
+      "name": "Diploma in Safety Management",
+      "short": "Diploma in Safety Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Safety-Management-(90107)"
+    },
+    {
+      "id": "unisa-diploma-in-security-management",
+      "name": "Diploma in Security Management",
+      "short": "Diploma in Security Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Security-Management-(98221)"
+    },
+    {
+      "id": "unisa-diploma-in-small-business-management",
+      "name": "Diploma in Small Business Management",
+      "short": "Diploma in Small Business Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Small-Business-Management-(90073)"
+    },
+    {
+      "id": "unisa-diploma-in-tourism-management",
+      "name": "Diploma in Tourism Management",
+      "short": "Diploma in Tourism Management",
+      "type": "diploma",
+      "faculty": "Distance learning",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Diploma-in-Tourism-Management-(98223)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-accounting-sciences",
+      "name": "Higher Certificate in Accounting Sciences",
+      "short": "Higher Certificate in Accounting Sciences",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 14,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Accounting-Sciences-(98201)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-animal-welfare",
+      "name": "Higher Certificate in Animal Welfare",
+      "short": "Higher Certificate in Animal Welfare",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Animal-Welfare-(90098)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-archives-and-records-management",
+      "name": "Higher Certificate in Archives and Records Management",
+      "short": "Higher Certificate in Archives and Records Management",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Archives-and-Records-Management-(98577)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-banking",
+      "name": "Higher Certificate in Banking",
+      "short": "Higher Certificate in Banking",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Banking-(98225)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-criminal-justice",
+      "name": "Higher Certificate in Criminal Justice",
+      "short": "Higher Certificate in Criminal Justice",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Criminal-Justice-(90006)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-economic-and-management-sciences",
+      "name": "Higher Certificate in Economic and Management Sciences",
+      "short": "Higher Certificate in Economic and Management Sciences",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Economic-and-Management-Sciences-(98237)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-education-foundation-phase-and-intermediate-phase",
+      "name": "Higher Certificate in Education Foundation Phase and Intermediate Phase",
+      "short": "Higher Certificate in Education Foundation Phase and Intermediate Phase",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Education-Foundation-Phase-and-Intermediate-Phase-(90093-%E2%80%93-FIP)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-education-senior-phase-maths-and-science-education",
+      "name": "Higher Certificate in Education Senior Phase Maths and Science Education",
+      "short": "Higher Certificate in Education Senior Phase Maths and Science Education",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Education-Senior-Phase-Maths-and-Science-Education-(90093-%E2%80%93-SMS)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-education-senior-phase-and-further-education-and-training-teaching",
+      "name": "Higher Certificate in Education Senior Phase and Further Education and Training Teaching",
+      "short": "Higher Certificate in Education Senior Phase and Further Education and Training Teaching",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Education-Senior-Phase-and-Further-Education-and-Training-Teaching-(90093-%E2%80%93-SPF)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-law",
+      "name": "Higher Certificate in Law",
+      "short": "Higher Certificate in Law",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 17,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Law-(98751)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-life-and-environmental-sciences",
+      "name": "Higher Certificate in Life and Environmental Sciences",
+      "short": "Higher Certificate in Life and Environmental Sciences",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Life-and-Environmental-Sciences-(98366)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-marketing",
+      "name": "Higher Certificate in Marketing",
+      "short": "Higher Certificate in Marketing",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Marketing-(98229)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-mathematics-and-statistics",
+      "name": "Higher Certificate in Mathematics and Statistics",
+      "short": "Higher Certificate in Mathematics and Statistics",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Mathematics-and-Statistics-(90129)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-music",
+      "name": "Higher Certificate in Music",
+      "short": "Higher Certificate in Music",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Music-(90194)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-physical-sciences",
+      "name": "Higher Certificate in Physical Sciences",
+      "short": "Higher Certificate in Physical Sciences",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Physical-Sciences-(90101)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-retailing",
+      "name": "Higher Certificate in Retailing",
+      "short": "Higher Certificate in Retailing",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Retailing-(90014)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-social-auxiliary-work",
+      "name": "Higher Certificate in Social Auxiliary Work",
+      "short": "Higher Certificate in Social Auxiliary Work",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Social-Auxiliary-Work-Not-Applicable-(90011-%E2%80%93-NEW)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-supervisory-management",
+      "name": "Higher Certificate in Supervisory Management",
+      "short": "Higher Certificate in Supervisory Management",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Supervisory-Management-(90015)"
+    },
+    {
+      "id": "unisa-higher-certificate-in-tourism-management",
+      "name": "Higher Certificate in Tourism Management",
+      "short": "Higher Certificate in Tourism Management",
+      "type": "higher-certificate",
+      "faculty": "Distance learning",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online (UNISA)"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications/Higher-Certificate-in-Tourism-Management-(98226)"
+    }
+  ]
+}

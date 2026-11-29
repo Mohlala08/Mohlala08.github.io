@@ -1,0 +1,4246 @@
+{
+  "university": "unizulu",
+  "intake": 2026,
+  "apsRule": "mut",
+  "source": {
+    "title": "UNIZULU 2026 Brochure for Undergraduate Studies (2027 edition not yet published)",
+    "url": "https://www.unizulu.ac.za/wp-content/uploads/2025/02/2026-Brochure-for-undergraduate.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "unizulu-bachelor-of-arts-in-environmental-planning-and-development",
+      "name": "Bachelor of Arts in Environmental Planning and Development",
+      "short": "Bachelor of Arts in Environmental Planning and Development",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-in-intercultural-communication",
+      "name": "Bachelor of Arts in Intercultural Communication",
+      "short": "Bachelor of Arts in Intercultural Communication",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-dip-media-studies",
+      "name": "Diploma in Media Studies",
+      "short": "Dip (Media Studies)",
+      "type": "diploma",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-in-correctional-studies",
+      "name": "Bachelor of Arts in Correctional Studies",
+      "short": "Bachelor of Arts in Correctional Studies",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-in-industrial-sociology",
+      "name": "Bachelor of Arts in Industrial Sociology",
+      "short": "Bachelor of Arts in Industrial Sociology",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-anthropology-and-history",
+      "name": "Bachelor of Arts (Anthropology and History)",
+      "short": "Bachelor of Arts (Anthropology and History)",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-geography-and-history",
+      "name": "Bachelor of Arts (Geography and History)",
+      "short": "Bachelor of Arts (Geography and History)",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-geography-and-tourism",
+      "name": "Bachelor of Arts (Geography and Tourism)",
+      "short": "Bachelor of Arts (Geography and Tourism)",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-history-and-isizulu",
+      "name": "Bachelor of Arts (History and IsiZulu)",
+      "short": "Bachelor of Arts (History and IsiZulu)",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-linguistics-and-english",
+      "name": "Bachelor of Arts (Linguistics and English)",
+      "short": "Bachelor of Arts (Linguistics and English)",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-philosophy-and-psychology",
+      "name": "Bachelor of Arts (Philosophy and Psychology)",
+      "short": "Bachelor of Arts (Philosophy and Psychology)",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-in-psychology",
+      "name": "Bachelor of Arts in Psychology",
+      "short": "Bachelor of Arts in Psychology",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "History"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-in-drama-theatre-and-performance",
+      "name": "Bachelor of Arts in Drama, Theatre and Performance",
+      "short": "Bachelor of Arts in Drama, Theatre and Performance",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Dramatic Arts",
+                "Visual Arts"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-dip-public-relations-management",
+      "name": "Diploma in Public Relations Management",
+      "short": "Dip (Public Relations Management)",
+      "type": "diploma",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-in-development-studies",
+      "name": "Bachelor of Arts in Development Studies",
+      "short": "Bachelor of Arts in Development Studies",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-in-information-science",
+      "name": "Bachelor of Arts in Information Science",
+      "short": "Bachelor of Arts in Information Science",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-library-and-information-science",
+      "name": "Bachelor of Library and Information Science",
+      "short": "Bachelor of Library and Information Science",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-arts-in-sociology",
+      "name": "Bachelor of Arts in Sociology",
+      "short": "Bachelor of Arts in Sociology",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-social-sciences-in-political-and-international-studies",
+      "name": "Bachelor of Social Sciences in Political and International Studies",
+      "short": "Bachelor of Social Sciences in Political and International Studies",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "The brochure also asks for Economics or Maths Literacy (level not clearly stated) - confirm with UNIZULU.",
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-tourism-studies",
+      "name": "Bachelor of Tourism Studies",
+      "short": "Bachelor of Tourism Studies",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Tourism",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-dip-tourism-management",
+      "name": "Diploma in Tourism Management",
+      "short": "Dip (Tourism Management)",
+      "type": "diploma",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "The brochure asks for five subjects at level 4 or more from: Maths/Maths Literacy, Tourism or Geography, Hospitality Studies, Business Studies and/or Accounting.",
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "IsiZulu must be taken as Home Language.",
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-education-in-intermediate-phase-teaching-languages-and-humanities",
+      "name": "Bachelor of Education in Intermediate Phase Teaching: Languages and Humanities",
+      "short": "Bachelor of Education in Intermediate Phase Teaching: Languages and Humanities",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-education-in-intermediate-phase-teaching-languages-maths-natural-science-and-technology",
+      "name": "Bachelor of Education in Intermediate Phase Teaching: Languages, Maths, Natural Science and Technology",
+      "short": "Bachelor of Education in Intermediate Phase Teaching: Languages, Maths, Natural Science and Technology",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "unizulu-bachelor-of-administration-public-administration-and-business-management",
+      "name": "Bachelor of Administration: Public Administration and Business Management",
+      "short": "Bachelor of Administration: Public Administration and Business Management",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bachelor-of-administration-public-administration-and-economics",
+      "name": "Bachelor of Administration: Public Administration and Economics",
+      "short": "Bachelor of Administration: Public Administration and Economics",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bachelor-of-administration-public-administration-and-human-resources",
+      "name": "Bachelor of Administration: Public Administration and Human Resources",
+      "short": "Bachelor of Administration: Public Administration and Human Resources",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bachelor-of-administration-public-administration-and-political-science",
+      "name": "Bachelor of Administration: Public Administration and Political Science",
+      "short": "Bachelor of Administration: Public Administration and Political Science",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-accounting-and-economics",
+      "name": "Bachelor of Commerce in Accounting and Economics",
+      "short": "BCom (Accounting and Economics)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-accounting-and-economics-extended-4-years",
+      "name": "Bachelor of Commerce in Accounting and Economics (Extended, 4 years)",
+      "short": "BCom (Accounting and Economics) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-accounting-extended-4-years",
+      "name": "Bachelor of Commerce in Accounting (Extended, 4 years)",
+      "short": "BCom (Accounting) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-banking-and-business-management",
+      "name": "Bachelor of Commerce in Banking and Business Management",
+      "short": "BCom (Banking and Business Management)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-banking-and-business-management-extended-4-years",
+      "name": "Bachelor of Commerce in Banking and Business Management (Extended, 4 years)",
+      "short": "BCom (Banking and Business Management) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-business-management-and-accounting",
+      "name": "Bachelor of Commerce in Business Management and Accounting",
+      "short": "BCom (Business Management and Accounting)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-business-management-and-accounting-extended-4-years",
+      "name": "Bachelor of Commerce in Business Management and Accounting (Extended, 4 years)",
+      "short": "BCom (Business Management and Accounting) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-business-management-and-economics",
+      "name": "Bachelor of Commerce in Business Management and Economics",
+      "short": "BCom (Business Management and Economics)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-business-management-and-economics-extended-4-years",
+      "name": "Bachelor of Commerce in Business Management and Economics (Extended, 4 years)",
+      "short": "BCom (Business Management and Economics) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-business-management-and-human-resource-management-extended-4-years",
+      "name": "Bachelor of Commerce in Business Management and Human Resource Management (Extended, 4 years)",
+      "short": "BCom (Business Management and Human Resource Management) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-economics-and-banking",
+      "name": "Bachelor of Commerce in Economics and Banking",
+      "short": "BCom (Economics and Banking)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-economics-and-banking-extended-4-years",
+      "name": "Bachelor of Commerce in Economics and Banking (Extended, 4 years)",
+      "short": "BCom (Economics and Banking) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-economics-and-human-resource-management",
+      "name": "Bachelor of Commerce in Economics and Human Resource Management",
+      "short": "BCom (Economics and Human Resource Management)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-economics-and-human-resource-management-extended-4-years",
+      "name": "Bachelor of Commerce in Economics and Human Resource Management (Extended, 4 years)",
+      "short": "BCom (Economics and Human Resource Management) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-human-resource-management-and-business-management",
+      "name": "Bachelor of Commerce in Human Resource Management and Business Management",
+      "short": "BCom (Human Resource Management and Business Management)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-management-information-systems",
+      "name": "Bachelor of Commerce in Management Information Systems",
+      "short": "BCom (Management Information Systems)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-management-information-systems-extended-4-years",
+      "name": "Bachelor of Commerce in Management Information Systems (Extended, 4 years)",
+      "short": "BCom (Management Information Systems) (Extended, 4 years)",
+      "type": "extended-degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-accounting-science",
+      "name": "Bachelor of Commerce in Accounting Science",
+      "short": "BCom (Accounting Science)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bcom-accounting",
+      "name": "Bachelor of Commerce in Accounting",
+      "short": "BCom (Accounting)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Commerce, Administration and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-dip-co-operatives-management",
+      "name": "Diploma in Co-operatives Management",
+      "short": "Dip (Co-operatives Management)",
+      "type": "diploma",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-dip-logistics-management",
+      "name": "Diploma in Logistics Management",
+      "short": "Dip (Logistics Management)",
+      "type": "diploma",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-dip-transport-management",
+      "name": "Diploma in Transport Management",
+      "short": "Dip (Transport Management)",
+      "type": "diploma",
+      "faculty": "Commerce, Administration and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-hcert-accountancy",
+      "name": "Higher Certificate in Accountancy",
+      "short": "HCert (Accountancy)",
+      "type": "higher-certificate",
+      "faculty": "Commerce, Administration and Law",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "unizulu-bachelor-of-consumer-science-extension-and-rural-development",
+      "name": "Bachelor of Consumer Science: Extension and Rural Development",
+      "short": "Bachelor of Consumer Science: Extension and Rural Development",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bachelor-of-consumer-science-hospitality-and-tourism",
+      "name": "Bachelor of Consumer Science: Hospitality and Tourism",
+      "short": "Bachelor of Consumer Science: Hospitality and Tourism",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-beng-electrical-engineering",
+      "name": "Bachelor of Engineering in Electrical Engineering",
+      "short": "BEng (Electrical Engineering)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-beng-electrical-and-computer-engineering",
+      "name": "Bachelor of Engineering in Electrical and Computer Engineering",
+      "short": "BEng (Electrical and Computer Engineering)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-beng-mechanical-engineering",
+      "name": "Bachelor of Engineering in Mechanical Engineering",
+      "short": "BEng (Mechanical Engineering)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-beng-mechatronic-engineering",
+      "name": "Bachelor of Engineering in Mechatronic Engineering",
+      "short": "BEng (Mechatronic Engineering)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bachelor-of-nursing-science",
+      "name": "Bachelor of Nursing Science",
+      "short": "Bachelor of Nursing Science",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-agric-agronomy-bachelor-of-science-in-agriculture-agronomy",
+      "name": "Bachelor of Science in Agriculture (Agronomy)",
+      "short": "BSc Agric (Agronomy) / Bachelor of Science in Agriculture (Agronomy)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-agric-animal-science-bachelor-of-science-in-agriculture-animal-science",
+      "name": "Bachelor of Science in Agriculture (Animal Science)",
+      "short": "BSc Agric (Animal Science) / Bachelor of Science in Agriculture (Animal Science)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-agric-econ-agribusiness-management-bachelor-of-science-in-agricultural-economics-agribusiness-management",
+      "name": "Bachelor of Science in Agricultural Economics (Agribusiness Management)",
+      "short": "BSc Agric Econ (Agribusiness Management) / Bachelor of Science in Agricultural Economics (Agribusiness Management)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-applied-mathematics-with-computer-science",
+      "name": "Bachelor of Science in Applied Mathematics with Computer Science",
+      "short": "BSc (Applied Mathematics with Computer Science)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-applied-mathematics-with-hydrology",
+      "name": "Bachelor of Science in Applied Mathematics with Hydrology",
+      "short": "BSc (Applied Mathematics with Hydrology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-applied-mathematics-with-mathematics",
+      "name": "Bachelor of Science in Applied Mathematics with Mathematics",
+      "short": "BSc (Applied Mathematics with Mathematics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-applied-mathematics-with-physics",
+      "name": "Bachelor of Science in Applied Mathematics with Physics",
+      "short": "BSc (Applied Mathematics with Physics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-applied-mathematics-with-statistics",
+      "name": "Bachelor of Science in Applied Mathematics with Statistics",
+      "short": "BSc (Applied Mathematics with Statistics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-augmented-life-sciences-bachelor-of-science-augmented-life-sciences",
+      "name": "Bachelor of Science Augmented (Life Sciences)",
+      "short": "BSc Augmented (Life Sciences) / Bachelor of Science Augmented (Life Sciences)",
+      "type": "extended-degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-augmented-physical-sciences-bachelor-of-science-augmented-physical-sciences",
+      "name": "Bachelor of Science Augmented (Physical Sciences)",
+      "short": "BSc Augmented (Physical Sciences) / Bachelor of Science Augmented (Physical Sciences)",
+      "type": "extended-degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-biochemistry-with-botany",
+      "name": "Bachelor of Science in Biochemistry with Botany",
+      "short": "BSc (Biochemistry with Botany)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-biochemistry-with-chemistry",
+      "name": "Bachelor of Science in Biochemistry with Chemistry",
+      "short": "BSc (Biochemistry with Chemistry)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-biochemistry-with-human-movement-science",
+      "name": "Bachelor of Science in Biochemistry with Human Movement Science",
+      "short": "BSc (Biochemistry with Human Movement Science)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-biochemistry-with-microbiology",
+      "name": "Bachelor of Science in Biochemistry with Microbiology",
+      "short": "BSc (Biochemistry with Microbiology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-biochemistry-with-zoology",
+      "name": "Bachelor of Science in Biochemistry with Zoology",
+      "short": "BSc (Biochemistry with Zoology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-botany-with-geography",
+      "name": "Bachelor of Science in Botany with Geography",
+      "short": "BSc (Botany with Geography)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-botany-with-hydrology",
+      "name": "Bachelor of Science in Botany with Hydrology",
+      "short": "BSc (Botany with Hydrology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "unizulu-bsc-botany-with-zoology",
+      "name": "Bachelor of Science in Botany with Zoology",
+      "short": "BSc (Botany with Zoology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-chemistry-with-computer-science",
+      "name": "Bachelor of Science in Chemistry with Computer Science",
+      "short": "BSc (Chemistry with Computer Science)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-chemistry-with-hydrology",
+      "name": "Bachelor of Science in Chemistry with Hydrology",
+      "short": "BSc (Chemistry with Hydrology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-chemistry-with-mathematics",
+      "name": "Bachelor of Science in Chemistry with Mathematics",
+      "short": "BSc (Chemistry with Mathematics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-chemistry-with-physics",
+      "name": "Bachelor of Science in Chemistry with Physics",
+      "short": "BSc (Chemistry with Physics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-chemistry-with-zoology",
+      "name": "Bachelor of Science in Chemistry with Zoology",
+      "short": "BSc (Chemistry with Zoology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-computer-science-with-hydrology",
+      "name": "Bachelor of Science in Computer Science with Hydrology",
+      "short": "BSc (Computer Science with Hydrology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-computer-science-with-mathematics",
+      "name": "Bachelor of Science in Computer Science with Mathematics",
+      "short": "BSc (Computer Science with Mathematics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-computer-science-with-physics",
+      "name": "Bachelor of Science in Computer Science with Physics",
+      "short": "BSc (Computer Science with Physics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-computer-science-with-statistics",
+      "name": "Bachelor of Science in Computer Science with Statistics",
+      "short": "BSc (Computer Science with Statistics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-geography-with-hydrology",
+      "name": "Bachelor of Science in Geography with Hydrology",
+      "short": "BSc (Geography with Hydrology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-geography-with-physics",
+      "name": "Bachelor of Science in Geography with Physics",
+      "short": "BSc (Geography with Physics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-geography-with-statistics",
+      "name": "Bachelor of Science in Geography with Statistics",
+      "short": "BSc (Geography with Statistics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-geography-with-zoology",
+      "name": "Bachelor of Science in Geography with Zoology",
+      "short": "BSc (Geography with Zoology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-human-movement-science-with-physics",
+      "name": "Bachelor of Science in Human Movement Science with Physics",
+      "short": "BSc (Human Movement Science with Physics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-human-movement-science-with-zoology",
+      "name": "Bachelor of Science in Human Movement Science with Zoology",
+      "short": "BSc (Human Movement Science with Zoology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-hydrology-with-microbiology",
+      "name": "Bachelor of Science in Hydrology with Microbiology",
+      "short": "BSc (Hydrology with Microbiology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-hydrology-with-physics",
+      "name": "Bachelor of Science in Hydrology with Physics",
+      "short": "BSc (Hydrology with Physics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-hydrology-with-statistics",
+      "name": "Bachelor of Science in Hydrology with Statistics",
+      "short": "BSc (Hydrology with Statistics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-hydrology-with-zoology",
+      "name": "Bachelor of Science in Hydrology with Zoology",
+      "short": "BSc (Hydrology with Zoology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-mathematics-with-physics",
+      "name": "Bachelor of Science in Mathematics with Physics",
+      "short": "BSc (Mathematics with Physics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-mathematics-with-statistics",
+      "name": "Bachelor of Science in Mathematics with Statistics",
+      "short": "BSc (Mathematics with Statistics)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-microbiology-with-human-movement-science",
+      "name": "Bachelor of Science in Microbiology with Human Movement Science",
+      "short": "BSc (Microbiology with Human Movement Science)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-microbiology-with-zoology",
+      "name": "Bachelor of Science in Microbiology with Zoology",
+      "short": "BSc (Microbiology with Zoology)",
+      "type": "degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-bsc-foundation-4-years-bachelor-of-science-4-year-foundation-programme",
+      "name": "Bachelor of Science (4-year Foundation Programme)",
+      "short": "BSc Foundation (4 years) / Bachelor of Science (4-year Foundation Programme)",
+      "type": "extended-degree",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "unizulu-dip-hospitality-management",
+      "name": "Diploma in Hospitality Management",
+      "short": "Dip (Hospitality Management)",
+      "type": "diploma",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Four subjects other than languages at level 3 or more.",
+      "page": 7
+    },
+    {
+      "id": "unizulu-dip-sport-and-exercise-technology",
+      "name": "Diploma in Sport and Exercise Technology",
+      "short": "Dip (Sport and Exercise Technology)",
+      "type": "diploma",
+      "faculty": "Science, Agriculture and Engineering",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "The three subjects at level 3 must come from UNIZULU's designated list - check the brochure.",
+      "page": 7
+    }
+  ]
+}

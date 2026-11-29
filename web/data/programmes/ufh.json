@@ -1,0 +1,2909 @@
+{
+  "university": "ufh",
+  "intake": 2027,
+  "apsRule": "ufh",
+  "source": {
+    "title": "University of Fort Hare - Undergraduate qualifications (course entry requirement pages)",
+    "url": "https://www.ufh.ac.za/undergraduate-qualifications",
+    "checked": "2026-11-30"
+  },
+  "programmes": [
+    {
+      "id": "ufh-bachelor-of-arts",
+      "name": "Bachelor of Arts",
+      "short": "Bachelor of Arts",
+      "type": "degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice",
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-arts"
+    },
+    {
+      "id": "ufh-bachelor-of-arts-extended-curriculum-programme",
+      "name": "Bachelor of Arts (Extended Curriculum Programme)",
+      "short": "Bachelor of Arts (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-arts-3"
+    },
+    {
+      "id": "ufh-bachelor-of-arts-in-philosophy-politics-and-law",
+      "name": "Bachelor of Arts in Philosophy, Politics and Law",
+      "short": "Bachelor of Arts in Philosophy, Politics and Law",
+      "type": "degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-arts-in-philosophy-politics-and-law"
+    },
+    {
+      "id": "ufh-bachelor-of-social-science",
+      "name": "Bachelor of Social Science",
+      "short": "Bachelor of Social Science",
+      "type": "degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-social-science"
+    },
+    {
+      "id": "ufh-bachelor-of-social-science-extended-curriculum-programme",
+      "name": "Bachelor of Social Science (Extended Curriculum Programme)",
+      "short": "Bachelor of Social Science (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-social-science-extended-curriculum-programme"
+    },
+    {
+      "id": "ufh-bachelor-of-social-science-in-communication",
+      "name": "Bachelor of Social Science in Communication",
+      "short": "Bachelor of Social Science in Communication",
+      "type": "degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-social-science-in-communication"
+    },
+    {
+      "id": "ufh-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice",
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-social-work-2"
+    },
+    {
+      "id": "ufh-bachelor-of-library-and-information-science",
+      "name": "Bachelor of Library and Information Science",
+      "short": "Bachelor of Library and Information Science",
+      "type": "degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-library-and-information-science"
+    },
+    {
+      "id": "ufh-bachelor-of-music",
+      "name": "Bachelor of Music",
+      "short": "Bachelor of Music",
+      "type": "degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-music"
+    },
+    {
+      "id": "ufh-bachelor-of-fine-arts",
+      "name": "Bachelor of Fine Arts",
+      "short": "Bachelor of Fine Arts",
+      "type": "degree",
+      "faculty": "Social Sciences and Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-fine-arts"
+    },
+    {
+      "id": "ufh-diploma-in-fine-art",
+      "name": "Diploma in Fine Art",
+      "short": "Diploma in Fine Art",
+      "type": "diploma",
+      "faculty": "Social Sciences and Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            },
+            {
+              "anyOther": 5,
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/diploma-in-fine-art"
+    },
+    {
+      "id": "ufh-bachelor-of-commerce",
+      "name": "Bachelor of Commerce",
+      "short": "Bachelor of Commerce",
+      "type": "degree",
+      "faculty": "Management and Commerce",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice",
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-commerce"
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-extended-programme",
+      "name": "Bachelor of Commerce (Extended Programme)",
+      "short": "Bachelor of Commerce (Extended Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Commerce",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice",
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-economics-stream",
+      "name": "Bachelor of Commerce (Economics stream)",
+      "short": "Bachelor of Commerce (Economics stream)",
+      "type": "degree",
+      "faculty": "Management and Commerce",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice",
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-economics-stream-extended-programme",
+      "name": "Bachelor of Commerce (Economics stream) (Extended Programme)",
+      "short": "Bachelor of Commerce (Economics stream) (Extended Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Commerce",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice",
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-industrial-psychology-stream",
+      "name": "Bachelor of Commerce (Industrial Psychology stream)",
+      "short": "Bachelor of Commerce (Industrial Psychology stream)",
+      "type": "degree",
+      "faculty": "Management and Commerce",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-industrial-psychology-stream-extended-programme",
+      "name": "Bachelor of Commerce (Industrial Psychology stream) (Extended Programme)",
+      "short": "Bachelor of Commerce (Industrial Psychology stream) (Extended Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Commerce",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-in-information-systems",
+      "name": "Bachelor of Commerce in Information Systems",
+      "short": "Bachelor of Commerce in Information Systems",
+      "type": "degree",
+      "faculty": "Management and Commerce",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-in-information-systems-extended-programme",
+      "name": "Bachelor of Commerce in Information Systems (Extended Programme)",
+      "short": "Bachelor of Commerce in Information Systems (Extended Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Commerce",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-in-accounting",
+      "name": "Bachelor of Commerce in Accounting",
+      "short": "Bachelor of Commerce in Accounting",
+      "type": "degree",
+      "faculty": "Management and Commerce",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 5
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-in-accounting-extended-programme",
+      "name": "Bachelor of Commerce in Accounting (Extended Programme)",
+      "short": "Bachelor of Commerce in Accounting (Extended Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Commerce",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 5
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-administration-in-public-administration",
+      "name": "Bachelor of Administration in Public Administration",
+      "short": "Bachelor of Administration in Public Administration",
+      "type": "degree",
+      "faculty": "Management and Commerce",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-laws",
+      "name": "Bachelor of Laws",
+      "short": "Bachelor of Laws",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "UFH's website lists the LLB three times: APS 26 (28 with Maths Literacy or Technical Maths) and APS 30. Confirm which applies to you with UFH.",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-laws"
+    },
+    {
+      "id": "ufh-bachelor-of-commerce-in-law",
+      "name": "Bachelor of Commerce in Law",
+      "short": "Bachelor of Commerce in Law",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 29,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-commerce-in-law"
+    },
+    {
+      "id": "ufh-bachelor-of-science",
+      "name": "Bachelor of Science",
+      "short": "Bachelor of Science",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science"
+    },
+    {
+      "id": "ufh-bachelor-of-science-four-year",
+      "name": "Bachelor of Science (four-year)",
+      "short": "Bachelor of Science (four-year)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Four-year listing (probably the extended programme): Maths or Physical Sciences may be at level 3 if the other is at level 4.",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science-2"
+    },
+    {
+      "id": "ufh-bachelor-of-science-in-agriculture-animal-production",
+      "name": "Bachelor of Science in Agriculture (Animal Production)",
+      "short": "Bachelor of Science in Agriculture (Animal Production)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "UFH lists this twice; the APS 27 listing allows Maths or Physical Sciences at level 3 if the other is at 4 (probably the extended programme).",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science-in-agriculture-in-animal-production"
+    },
+    {
+      "id": "ufh-bachelor-of-science-in-agriculture-horticulture",
+      "name": "Bachelor of Science in Agriculture (Horticulture)",
+      "short": "Bachelor of Science in Agriculture (Horticulture)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "UFH lists this twice; one listing allows Maths or Physical Sciences at level 3 if the other is at 4.",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science-agriculture-in-horticulture-science"
+    },
+    {
+      "id": "ufh-bachelor-of-science-in-agriculture-soil-science",
+      "name": "Bachelor of Science in Agriculture (Soil Science)",
+      "short": "Bachelor of Science in Agriculture (Soil Science)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "UFH lists this twice; the APS 27 listing allows Maths or Physical Sciences at level 3 if the other is at 4 (probably the extended programme).",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science-agriculture-in-soil-science"
+    },
+    {
+      "id": "ufh-bachelor-of-science-in-agriculture-crop-science",
+      "name": "Bachelor of Science in Agriculture (Crop Science)",
+      "short": "Bachelor of Science in Agriculture (Crop Science)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science-agriculture-in-crop-science"
+    },
+    {
+      "id": "ufh-bachelor-of-science-in-agriculture-livestock-and-pasture",
+      "name": "Bachelor of Science in Agriculture (Livestock and Pasture)",
+      "short": "Bachelor of Science in Agriculture (Livestock and Pasture)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science-agriculture-in-livestock-and-pasture"
+    },
+    {
+      "id": "ufh-bachelor-of-science-in-agriculture-agricultural-economics",
+      "name": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "short": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Geography",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Geography",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "UFH lists this twice; the APS 27 listing accepts Life Sciences at level 3.",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science-agriculture-in-agricultural-economics"
+    },
+    {
+      "id": "ufh-bachelor-of-agriculture",
+      "name": "Bachelor of Agriculture",
+      "short": "Bachelor of Agriculture",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 29,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-agriculture"
+    },
+    {
+      "id": "ufh-bachelor-of-agriculture-in-agricultural-economics",
+      "name": "Bachelor of Agriculture in Agricultural Economics",
+      "short": "Bachelor of Agriculture in Agricultural Economics",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-agriculture-in-agricultural-economics"
+    },
+    {
+      "id": "ufh-bachelor-of-agriculture-in-agricultural-extension",
+      "name": "Bachelor of Agriculture in Agricultural Extension",
+      "short": "Bachelor of Agriculture in Agricultural Extension",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "No APS is shown on the UFH page; it is probably the same as Agricultural Economics (APS 27, or 28 with Maths Literacy).",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-agriculture-in-agricultural-extension"
+    },
+    {
+      "id": "ufh-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 29,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-nursing"
+    },
+    {
+      "id": "ufh-bachelor-of-science-in-speech-language-pathology",
+      "name": "Bachelor of Science in Speech-Language Pathology",
+      "short": "Bachelor of Science in Speech-Language Pathology",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 29,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Needs another science subject at level 4 (e.g. Geography or Agricultural Sciences).",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-science-in-speech-language-pathology-2"
+    },
+    {
+      "id": "ufh-bachelor-of-health-sciences-in-human-movement-science",
+      "name": "Bachelor of Health Sciences in Human Movement Science",
+      "short": "Bachelor of Health Sciences in Human Movement Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-health-sciences-in-human-movement-science"
+    },
+    {
+      "id": "ufh-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiXhosa",
+                "Afrikaans"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 29,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "IsiXhosa",
+                "Afrikaans"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-education-in-foundation-phase-teaching"
+    },
+    {
+      "id": "ufh-bachelor-of-education-in-intermediate-phase-teaching",
+      "name": "Bachelor of Education in Intermediate Phase Teaching",
+      "short": "Bachelor of Education in Intermediate Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "East London"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "The UFH page does not list subject requirements; check with UFH (APS 28, or 29 with Maths Literacy).",
+      "page": null,
+      "sourceUrl": "https://www.ufh.ac.za/course/bachelor-of-education-in-intermediate-phase-teaching"
+    },
+    {
+      "id": "ufh-bachelor-of-education-in-senior-phase-and-fet-teaching-social-sciences-and-humanities",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Social Sciences and Humanities)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Social Sciences and Humanities)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiXhosa",
+                "Afrikaans"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-education-in-senior-phase-and-fet-teaching-science",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Science)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Science)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Geography",
+                "Information Technology"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "UFH lists \"Computer science\" as one option for the science subject.",
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-education-in-senior-phase-and-fet-teaching-commerce",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Commerce)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Commerce)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Economics",
+                "Business Studies"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Economics",
+                "Business Studies"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Economics",
+                "Business Studies"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Economics",
+                "Business Studies"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Any two of Accounting, Economics and Business Studies at level 4.",
+      "page": null
+    },
+    {
+      "id": "ufh-bachelor-of-education-in-senior-phase-and-fet-teaching-life-sciences-and-agricultural-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Life Sciences and Agricultural Sciences)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Life Sciences and Agricultural Sciences)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Alice"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 29,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    }
+  ]
+}

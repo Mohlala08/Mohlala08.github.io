@@ -1,0 +1,7611 @@
+{
+  "university": "uj",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "UJ 2027 Undergraduate Prospectus",
+    "url": "https://www.uj.ac.za/wp-content/uploads/2026/07/uj_undergrad_prospectus2027_online_25jun2026.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "uj-bachelor-of-architecture",
+      "name": "Bachelor of Architecture",
+      "short": "Bachelor of Architecture",
+      "type": "degree",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "uj-ba-communication-design",
+      "name": "Bachelor of Arts in Communication Design",
+      "short": "BA (Communication Design)",
+      "type": "degree",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "uj-ba-digital-media-design",
+      "name": "Bachelor of Arts in Digital Media Design",
+      "short": "BA (Digital Media Design)",
+      "type": "degree",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "uj-ba-industrial-design",
+      "name": "Bachelor of Arts in Industrial Design",
+      "short": "BA (Industrial Design)",
+      "type": "degree",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "uj-ba-interior-design",
+      "name": "Bachelor of Arts in Interior Design",
+      "short": "BA (Interior Design)",
+      "type": "degree",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 33
+    },
+    {
+      "id": "uj-ba-fashion-design",
+      "name": "Bachelor of Arts in Fashion Design",
+      "short": "BA (Fashion Design)",
+      "type": "degree",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 33
+    },
+    {
+      "id": "uj-ba-visual-art",
+      "name": "Bachelor of Arts in Visual Art",
+      "short": "BA (Visual Art)",
+      "type": "degree",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 33
+    },
+    {
+      "id": "uj-dip-architecture",
+      "name": "Diploma in Architecture",
+      "short": "Dip (Architecture)",
+      "type": "diploma",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 34
+    },
+    {
+      "id": "uj-dip-fashion-production",
+      "name": "Diploma in Fashion Production",
+      "short": "Dip (Fashion Production)",
+      "type": "diploma",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 34
+    },
+    {
+      "id": "uj-dip-jewellery-design-and-manufacture",
+      "name": "Diploma in Jewellery Design and Manufacture",
+      "short": "Dip (Jewellery Design and Manufacture)",
+      "type": "diploma",
+      "faculty": "Art, Design and Architecture",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 34
+    },
+    {
+      "id": "uj-bachelor-of-accounting-ca",
+      "name": "Bachelor of Accounting (CA)",
+      "short": "Bachelor of Accounting (CA)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Leads to Chartered Accountant - CA(SA).",
+      "page": 40
+    },
+    {
+      "id": "uj-bachelor-of-hospitality-management",
+      "name": "Bachelor of Hospitality Management",
+      "short": "Bachelor of Hospitality Management",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 40
+    },
+    {
+      "id": "uj-bachelor-of-human-resource-management",
+      "name": "Bachelor of Human Resource Management",
+      "short": "Bachelor of Human Resource Management",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 40
+    },
+    {
+      "id": "uj-bachelor-of-industrial-psychology",
+      "name": "Bachelor of Industrial Psychology",
+      "short": "Bachelor of Industrial Psychology",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 40
+    },
+    {
+      "id": "uj-bachelor-of-tourism-development-and-management",
+      "name": "Bachelor of Tourism Development and Management",
+      "short": "Bachelor of Tourism Development and Management",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 40
+    },
+    {
+      "id": "uj-ba-public-management-and-governance",
+      "name": "Bachelor of Arts in Public Management and Governance",
+      "short": "BA (Public Management and Governance)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway",
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 41
+    },
+    {
+      "id": "uj-bcom-accounting",
+      "name": "Bachelor of Commerce in Accounting",
+      "short": "BCom (Accounting)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 41
+    },
+    {
+      "id": "uj-bcom-business-management",
+      "name": "Bachelor of Commerce in Business Management",
+      "short": "BCom (Business Management)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 41
+    },
+    {
+      "id": "uj-bcom-economics-and-econometrics",
+      "name": "Bachelor of Commerce in Economics and Econometrics",
+      "short": "BCom (Economics and Econometrics)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 41
+    },
+    {
+      "id": "uj-bcom-entrepreneurial-management",
+      "name": "Bachelor of Commerce in Entrepreneurial Management",
+      "short": "BCom (Entrepreneurial Management)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 41
+    },
+    {
+      "id": "uj-bcom-finance",
+      "name": "Bachelor of Commerce in Finance",
+      "short": "BCom (Finance)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 41
+    },
+    {
+      "id": "uj-bcom-information-management",
+      "name": "Bachelor of Commerce in Information Management",
+      "short": "BCom (Information Management)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 42
+    },
+    {
+      "id": "uj-bcom-information-systems",
+      "name": "Bachelor of Commerce in Information Systems",
+      "short": "BCom (Information Systems)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 42
+    },
+    {
+      "id": "uj-bcom-marketing-management",
+      "name": "Bachelor of Commerce in Marketing Management",
+      "short": "BCom (Marketing Management)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 42
+    },
+    {
+      "id": "uj-bcom-transport-and-logistics-management",
+      "name": "Bachelor of Commerce in Transport and Logistics Management",
+      "short": "BCom (Transport and Logistics Management)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 42
+    },
+    {
+      "id": "uj-bcom-accounting-extended",
+      "name": "Bachelor of Commerce in Accounting (Extended)",
+      "short": "BCom (Accounting) (Extended)",
+      "type": "extended-degree",
+      "faculty": "College of Business and Economics",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Extended programmes only consider first-time students with no previous university studies.",
+      "page": 43
+    },
+    {
+      "id": "uj-bcom-business-management-extended",
+      "name": "Bachelor of Commerce in Business Management (Extended)",
+      "short": "BCom (Business Management) (Extended)",
+      "type": "extended-degree",
+      "faculty": "College of Business and Economics",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Extended programmes only consider first-time students with no previous university studies.",
+      "page": 43
+    },
+    {
+      "id": "uj-bcom-economics-and-econometrics-extended",
+      "name": "Bachelor of Commerce in Economics and Econometrics (Extended)",
+      "short": "BCom (Economics and Econometrics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "College of Business and Economics",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Extended programmes only consider first-time students with no previous university studies.",
+      "page": 43
+    },
+    {
+      "id": "uj-bcom-finance-extended",
+      "name": "Bachelor of Commerce in Finance (Extended)",
+      "short": "BCom (Finance) (Extended)",
+      "type": "extended-degree",
+      "faculty": "College of Business and Economics",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Extended programmes only consider first-time students with no previous university studies.",
+      "page": 43
+    },
+    {
+      "id": "uj-dip-accountancy",
+      "name": "Diploma in Accountancy",
+      "short": "Dip (Accountancy)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 44
+    },
+    {
+      "id": "uj-dip-business-information-technology",
+      "name": "Diploma in Business Information Technology",
+      "short": "Dip (Business Information Technology)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 44
+    },
+    {
+      "id": "uj-dip-financial-services-operations",
+      "name": "Diploma in Financial Services Operations",
+      "short": "Dip (Financial Services Operations)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 44
+    },
+    {
+      "id": "uj-dip-food-and-beverage-operations",
+      "name": "Diploma in Food and Beverage Operations",
+      "short": "Dip (Food and Beverage Operations)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 44
+    },
+    {
+      "id": "uj-dip-logistics",
+      "name": "Diploma in Logistics",
+      "short": "Dip (Logistics)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 45
+    },
+    {
+      "id": "uj-dip-marketing",
+      "name": "Diploma in Marketing",
+      "short": "Dip (Marketing)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 45
+    },
+    {
+      "id": "uj-dip-people-management",
+      "name": "Diploma in People Management",
+      "short": "Dip (People Management)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 45
+    },
+    {
+      "id": "uj-dip-retail-business-management",
+      "name": "Diploma in Retail Business Management",
+      "short": "Dip (Retail Business Management)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 46
+    },
+    {
+      "id": "uj-dip-small-business-management",
+      "name": "Diploma in Small Business Management",
+      "short": "Dip (Small Business Management)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "UJ recommends this for applicants who want to start their own business.",
+      "page": 46
+    },
+    {
+      "id": "uj-dip-tourism-management",
+      "name": "Diploma in Tourism Management",
+      "short": "Dip (Tourism Management)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 46
+    },
+    {
+      "id": "uj-dip-transportation-management",
+      "name": "Diploma in Transportation Management",
+      "short": "Dip (Transportation Management)",
+      "type": "diploma",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 46
+    },
+    {
+      "id": "uj-dip-logistics-extended",
+      "name": "Diploma in Logistics (Extended)",
+      "short": "Dip (Logistics) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "College of Business and Economics",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 46
+    },
+    {
+      "id": "uj-dip-people-management-extended",
+      "name": "Diploma in People Management (Extended)",
+      "short": "Dip (People Management) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "College of Business and Economics",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 46
+    },
+    {
+      "id": "uj-dip-small-business-management-extended",
+      "name": "Diploma in Small Business Management (Extended)",
+      "short": "Dip (Small Business Management) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "College of Business and Economics",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 46
+    },
+    {
+      "id": "uj-dip-transportation-management-extended",
+      "name": "Diploma in Transportation Management (Extended)",
+      "short": "Dip (Transportation Management) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "College of Business and Economics",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 47
+    },
+    {
+      "id": "uj-bcom-in-accountancy-online-bachelor-of-commerce-in-accountancy-online",
+      "name": "Bachelor of Commerce in Accountancy (Online)",
+      "short": "BCom in Accountancy (Online) / Bachelor of Commerce in Accountancy (Online)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Online"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Online programme - apply through online.uj.ac.za.",
+      "page": 47
+    },
+    {
+      "id": "uj-bachelor-of-human-resource-management-online",
+      "name": "Bachelor of Human Resource Management (Online)",
+      "short": "Bachelor of Human Resource Management (Online)",
+      "type": "degree",
+      "faculty": "College of Business and Economics",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Online"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Online programme - apply through online.uj.ac.za.",
+      "page": 47
+    },
+    {
+      "id": "uj-bed-foundation-phase-teaching-grade-r-3",
+      "name": "Bachelor of Education in Foundation Phase Teaching, Grade R-3",
+      "short": "BEd (Foundation Phase Teaching, Grade R-3)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 54
+    },
+    {
+      "id": "uj-bed-intermediate-phase-teaching-grade-4-7",
+      "name": "Bachelor of Education in Intermediate Phase Teaching, Grade 4-7",
+      "short": "BEd (Intermediate Phase Teaching, Grade 4-7)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 54
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-life-orientation-psychology",
+      "name": "Bachelor of Education in Senior Phase and FET: Life Orientation - Psychology",
+      "short": "BEd (Senior Phase and FET: Life Orientation - Psychology)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            }
+          ]
+        }
+      ],
+      "page": 54
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-accounting",
+      "name": "Bachelor of Education in Senior Phase and FET: Accounting",
+      "short": "BEd (Senior Phase and FET: Accounting)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 54
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-business-management",
+      "name": "Bachelor of Education in Senior Phase and FET: Business Management",
+      "short": "BEd (Senior Phase and FET: Business Management)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 54
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-economics",
+      "name": "Bachelor of Education in Senior Phase and FET: Economics",
+      "short": "BEd (Senior Phase and FET: Economics)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 54
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-english",
+      "name": "Bachelor of Education in Senior Phase and FET: English",
+      "short": "BEd (Senior Phase and FET: English)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            }
+          ]
+        }
+      ],
+      "page": 55
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-afrikaans",
+      "name": "Bachelor of Education in Senior Phase and FET: Afrikaans",
+      "short": "BEd (Senior Phase and FET: Afrikaans)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Afrikaans"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Afrikaans Home Language 4 (50%+) or First Additional Language 5 (60%+).",
+      "page": 55
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-isizulu",
+      "name": "Bachelor of Education in Senior Phase and FET: IsiZulu",
+      "short": "BEd (Senior Phase and FET: IsiZulu)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "IsiZulu Home Language 4 (50%+) or First Additional Language 5 (60%+).",
+      "page": 55
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-sepedi",
+      "name": "Bachelor of Education in Senior Phase and FET: Sepedi",
+      "short": "BEd (Senior Phase and FET: Sepedi)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Sepedi"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Sepedi Home Language 4 (50%+) or First Additional Language 5 (60%+).",
+      "page": 55
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-geography",
+      "name": "Bachelor of Education in Senior Phase and FET: Geography",
+      "short": "BEd (Senior Phase and FET: Geography)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "The prospectus lists Maths 4 OR Maths Literacy 6 OR Physical Science 3 OR Life Science 3, AND Geography 3.",
+      "page": 55
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-life-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET: Life Sciences",
+      "short": "BEd (Senior Phase and FET: Life Sciences)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 55
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-mathematics",
+      "name": "Bachelor of Education in Senior Phase and FET: Mathematics",
+      "short": "BEd (Senior Phase and FET: Mathematics)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 55
+    },
+    {
+      "id": "uj-bed-senior-phase-and-fet-physical-science",
+      "name": "Bachelor of Education in Senior Phase and FET: Physical Science",
+      "short": "BEd (Senior Phase and FET: Physical Science)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 55
+    },
+    {
+      "id": "uj-beng-civil-engineering",
+      "name": "Bachelor of Engineering in Civil Engineering",
+      "short": "BEng (Civil Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-beng-electrical-and-electronic-engineering",
+      "name": "Bachelor of Engineering in Electrical and Electronic Engineering",
+      "short": "BEng (Electrical and Electronic Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-beng-mechanical-engineering",
+      "name": "Bachelor of Engineering in Mechanical Engineering",
+      "short": "BEng (Mechanical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bengtech-chemical-engineering",
+      "name": "Bachelor of Engineering Technology in Chemical Engineering",
+      "short": "BEngTech (Chemical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bengtech-civil-engineering",
+      "name": "Bachelor of Engineering Technology in Civil Engineering",
+      "short": "BEngTech (Civil Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bengtech-electrical-engineering",
+      "name": "Bachelor of Engineering Technology in Electrical Engineering",
+      "short": "BEngTech (Electrical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bengtech-extraction-metallurgy",
+      "name": "Bachelor of Engineering Technology in Extraction Metallurgy",
+      "short": "BEngTech (Extraction Metallurgy)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bengtech-industrial-engineering",
+      "name": "Bachelor of Engineering Technology in Industrial Engineering",
+      "short": "BEngTech (Industrial Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bengtech-mechanical-engineering",
+      "name": "Bachelor of Engineering Technology in Mechanical Engineering",
+      "short": "BEngTech (Mechanical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bengtech-mining-engineering",
+      "name": "Bachelor of Engineering Technology in Mining Engineering",
+      "short": "BEngTech (Mining Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bengtech-physical-metallurgy",
+      "name": "Bachelor of Engineering Technology in Physical Metallurgy",
+      "short": "BEngTech (Physical Metallurgy)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 60
+    },
+    {
+      "id": "uj-bachelor-of-mine-surveying",
+      "name": "Bachelor of Mine Surveying",
+      "short": "Bachelor of Mine Surveying",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 61
+    },
+    {
+      "id": "uj-bsc-construction",
+      "name": "Bachelor of Science in Construction",
+      "short": "BSc (Construction)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Leads to work as a Quantity Surveyor or Construction Manager.",
+      "page": 61
+    },
+    {
+      "id": "uj-bachelor-of-urban-and-regional-planning",
+      "name": "Bachelor of Urban and Regional Planning",
+      "short": "Bachelor of Urban and Regional Planning",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 61
+    },
+    {
+      "id": "uj-dip-management-services",
+      "name": "Diploma in Management Services",
+      "short": "Dip (Management Services)",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 62
+    },
+    {
+      "id": "uj-dip-operations-management",
+      "name": "Diploma in Operations Management",
+      "short": "Dip (Operations Management)",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 62
+    },
+    {
+      "id": "uj-bsc-construction-extended",
+      "name": "Bachelor of Science in Construction (Extended)",
+      "short": "BSc (Construction) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-bengtech-civil-engineering-extended",
+      "name": "Bachelor of Engineering Technology in Civil Engineering (Extended)",
+      "short": "BEngTech (Civil Engineering) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-bengtech-electrical-engineering-extended",
+      "name": "Bachelor of Engineering Technology in Electrical Engineering (Extended)",
+      "short": "BEngTech (Electrical Engineering) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-bengtech-extraction-metallurgy-extended",
+      "name": "Bachelor of Engineering Technology in Extraction Metallurgy (Extended)",
+      "short": "BEngTech (Extraction Metallurgy) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-bengtech-industrial-engineering-extended",
+      "name": "Bachelor of Engineering Technology in Industrial Engineering (Extended)",
+      "short": "BEngTech (Industrial Engineering) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-bengtech-mechanical-engineering-extended",
+      "name": "Bachelor of Engineering Technology in Mechanical Engineering (Extended)",
+      "short": "BEngTech (Mechanical Engineering) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-bengtech-physical-metallurgy-extended",
+      "name": "Bachelor of Engineering Technology in Physical Metallurgy (Extended)",
+      "short": "BEngTech (Physical Metallurgy) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-dip-management-services-extended",
+      "name": "Diploma in Management Services (Extended)",
+      "short": "Dip (Management Services) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-dip-operations-management-extended",
+      "name": "Diploma in Operations Management (Extended)",
+      "short": "Dip (Operations Management) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 63
+    },
+    {
+      "id": "uj-bachelor-of-biokinetics",
+      "name": "Bachelor of Biokinetics",
+      "short": "Bachelor of Biokinetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 66
+    },
+    {
+      "id": "uj-bachelor-of-diagnostic-radiography",
+      "name": "Bachelor of Diagnostic Radiography",
+      "short": "Bachelor of Diagnostic Radiography",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Technical Mathematics and Technical Sciences are not accepted.",
+      "page": 66
+    },
+    {
+      "id": "uj-bachelor-of-diagnostic-ultrasound",
+      "name": "Bachelor of Diagnostic Ultrasound",
+      "short": "Bachelor of Diagnostic Ultrasound",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Technical Mathematics and Technical Sciences are not accepted.",
+      "page": 66
+    },
+    {
+      "id": "uj-bachelor-of-nuclear-medicine",
+      "name": "Bachelor of Nuclear Medicine",
+      "short": "Bachelor of Nuclear Medicine",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Technical Mathematics and Technical Sciences are not accepted.",
+      "page": 66
+    },
+    {
+      "id": "uj-bachelor-of-radiation-therapy",
+      "name": "Bachelor of Radiation Therapy",
+      "short": "Bachelor of Radiation Therapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Technical Mathematics and Technical Sciences are not accepted.",
+      "page": 66
+    },
+    {
+      "id": "uj-bachelor-of-health-sciences-in-chiropractic",
+      "name": "Bachelor of Health Sciences in Chiropractic",
+      "short": "Bachelor of Health Sciences in Chiropractic",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection includes a questionnaire, letters from two practising chiropractors and an interview.",
+      "page": 67
+    },
+    {
+      "id": "uj-bachelor-of-health-sciences-in-complementary-medicine",
+      "name": "Bachelor of Health Sciences in Complementary Medicine",
+      "short": "Bachelor of Health Sciences in Complementary Medicine",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Not open to applicants still upgrading matric results. Selection includes an assignment, a clinic visit and a practitioner's recommendation letter.",
+      "page": 67
+    },
+    {
+      "id": "uj-bachelor-of-health-sciences-in-emergency-medical-care",
+      "name": "Bachelor of Health Sciences in Emergency Medical Care",
+      "short": "Bachelor of Health Sciences in Emergency Medical Care",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "You must pass a fitness assessment, phobia evaluation and medical examination.",
+      "page": 67
+    },
+    {
+      "id": "uj-bachelor-of-health-sciences-in-medical-laboratory-science",
+      "name": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "short": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 67
+    },
+    {
+      "id": "uj-bachelor-of-health-sciences-in-podiatry",
+      "name": "Bachelor of Health Sciences in Podiatry",
+      "short": "Bachelor of Health Sciences in Podiatry",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 67
+    },
+    {
+      "id": "uj-bachelor-of-environmental-health",
+      "name": "Bachelor of Environmental Health",
+      "short": "Bachelor of Environmental Health",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 68
+    },
+    {
+      "id": "uj-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 68
+    },
+    {
+      "id": "uj-bachelor-of-optometry",
+      "name": "Bachelor of Optometry",
+      "short": "Bachelor of Optometry",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 68
+    },
+    {
+      "id": "uj-bcom-sport-management",
+      "name": "Bachelor of Commerce in Sport Management",
+      "short": "BCom (Sport Management)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 69
+    },
+    {
+      "id": "uj-bachelor-of-health-sciences-in-sport-and-exercise-science",
+      "name": "Bachelor of Health Sciences in Sport and Exercise Science",
+      "short": "Bachelor of Health Sciences in Sport and Exercise Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 69
+    },
+    {
+      "id": "uj-dip-sport-management",
+      "name": "Diploma in Sport Management",
+      "short": "Dip (Sport Management)",
+      "type": "diploma",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 70
+    },
+    {
+      "id": "uj-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 74
+    },
+    {
+      "id": "uj-bachelor-of-arts-ba",
+      "name": "Bachelor of Arts (BA)",
+      "short": "Bachelor of Arts (BA)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Technical Mathematics is not accepted; if you take Mathematics as a major you need Mathematics 4 (50%+). Subjects from other faculties must meet those faculties' requirements.",
+      "page": 75
+    },
+    {
+      "id": "uj-ba-language-practice",
+      "name": "Bachelor of Arts in Language Practice",
+      "short": "BA (Language Practice)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 75
+    },
+    {
+      "id": "uj-ba-politics-economics-and-technology",
+      "name": "Bachelor of Arts in Politics, Economics and Technology",
+      "short": "BA (Politics, Economics and Technology)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 75
+    },
+    {
+      "id": "uj-ba-community-development-and-leadership",
+      "name": "Bachelor of Arts in Community Development and Leadership",
+      "short": "BA (Community Development and Leadership)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Soweto"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 75
+    },
+    {
+      "id": "uj-ba-development-studies-extended",
+      "name": "Bachelor of Arts in Development Studies (Extended)",
+      "short": "BA (Development Studies) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "APS 24-26 needs English 5; APS 27 needs English 4. Interviews are held with applicants.",
+      "page": 76
+    },
+    {
+      "id": "uj-ba-linguistics-extended",
+      "name": "Bachelor of Arts in Linguistics (Extended)",
+      "short": "BA (Linguistics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "APS 24-26 needs English 5; APS 27 needs English 4. Interviews are held with applicants.",
+      "page": 76
+    },
+    {
+      "id": "uj-ba-linguistics-and-language-practice-extended",
+      "name": "Bachelor of Arts in Linguistics and Language Practice (Extended)",
+      "short": "BA (Linguistics and Language Practice) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "APS 24-26 needs English 5; APS 27 needs English 4. Interviews are held with applicants.",
+      "page": 76
+    },
+    {
+      "id": "uj-ba-strategic-communication-extended",
+      "name": "Bachelor of Arts in Strategic Communication (Extended)",
+      "short": "BA (Strategic Communication) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "APS 24-26 needs English 5; APS 27 needs English 4. Interviews are held with applicants.",
+      "page": 76
+    },
+    {
+      "id": "uj-dip-public-relations-and-communication",
+      "name": "Diploma in Public Relations and Communication",
+      "short": "Dip (Public Relations and Communication)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 76
+    },
+    {
+      "id": "uj-dip-public-relations-and-communication-extended",
+      "name": "Diploma in Public Relations and Communication (Extended)",
+      "short": "Dip (Public Relations and Communication) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Bunting Road"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 76
+    },
+    {
+      "id": "uj-ba-law",
+      "name": "Bachelor of Arts in Law",
+      "short": "BA (Law)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 82
+    },
+    {
+      "id": "uj-bcom-law",
+      "name": "Bachelor of Commerce in Law",
+      "short": "BCom (Law)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 82
+    },
+    {
+      "id": "uj-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 82
+    },
+    {
+      "id": "uj-bsc-it-information-technology-bachelor-of-science-in-information-technology",
+      "name": "Bachelor of Science in Information Technology",
+      "short": "BSc IT (Information Technology) / Bachelor of Science in Information Technology",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 86
+    },
+    {
+      "id": "uj-bsc-it-computer-science-and-informatics-bachelor-of-science-in-information-technology-computer-science-and-informatics",
+      "name": "Bachelor of Science in Information Technology (Computer Science and Informatics)",
+      "short": "BSc IT (Computer Science and Informatics) / Bachelor of Science in Information Technology (Computer Science and Informatics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 86
+    },
+    {
+      "id": "uj-bsc-it-computer-science-and-informatics-ai-bachelor-of-science-in-information-technology-computer-science-and-informatics-specialising-in-ai",
+      "name": "Bachelor of Science in Information Technology (Computer Science and Informatics, specialising in AI)",
+      "short": "BSc IT (Computer Science and Informatics - AI) / Bachelor of Science in Information Technology (Computer Science and Informatics, specialising in AI)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "page": 86
+    },
+    {
+      "id": "uj-bsc-life-and-env-biochemistry-and-botany-bachelor-of-science-in-life-and-environmental-sciences-biochemistry-and-botany",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Biochemistry and Botany)",
+      "short": "BSc Life and Env. (Biochemistry and Botany) / Bachelor of Science in Life and Environmental Sciences (Biochemistry and Botany)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 6 if Mathematics 1A is in your programme; Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-botany-and-chemistry-bachelor-of-science-in-life-and-environmental-sciences-botany-and-chemistry",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Botany and Chemistry)",
+      "short": "BSc Life and Env. (Botany and Chemistry) / Bachelor of Science in Life and Environmental Sciences (Botany and Chemistry)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-botany-and-zoology-bachelor-of-science-in-life-and-environmental-sciences-botany-and-zoology",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Botany and Zoology)",
+      "short": "BSc Life and Env. (Botany and Zoology) / Bachelor of Science in Life and Environmental Sciences (Botany and Zoology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 6 if Mathematics 1A is in your programme; Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-biochemistry-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-biochemistry",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Biochemistry)",
+      "short": "BSc Life and Env. (Zoology and Biochemistry) / Bachelor of Science in Life and Environmental Sciences (Zoology and Biochemistry)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 6 if Mathematics 1A is in your programme; Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-chemistry-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-chemistry",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Chemistry)",
+      "short": "BSc Life and Env. (Zoology and Chemistry) / Bachelor of Science in Life and Environmental Sciences (Zoology and Chemistry)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-environmental-management-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-environmental-management",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Environmental Management)",
+      "short": "BSc Life and Env. (Zoology and Environmental Management) / Bachelor of Science in Life and Environmental Sciences (Zoology and Environmental Management)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-geography-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-geography",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Geography)",
+      "short": "BSc Life and Env. (Zoology and Geography) / Bachelor of Science in Life and Environmental Sciences (Zoology and Geography)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 6 if Mathematics 1A is in your programme; Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-physiology-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-physiology",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Physiology)",
+      "short": "BSc Life and Env. (Zoology and Physiology) / Bachelor of Science in Life and Environmental Sciences (Zoology and Physiology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 6 if Mathematics 1A is in your programme.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-physiology-and-biochemistry-bachelor-of-science-in-life-and-environmental-sciences-physiology-and-biochemistry",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Physiology and Biochemistry)",
+      "short": "BSc Life and Env. (Physiology and Biochemistry) / Bachelor of Science in Life and Environmental Sciences (Physiology and Biochemistry)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 6 if Mathematics 1A is in your programme; Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-physiology-and-psychology-bachelor-of-science-in-life-and-environmental-sciences-physiology-and-psychology",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Physiology and Psychology)",
+      "short": "BSc Life and Env. (Physiology and Psychology) / Bachelor of Science in Life and Environmental Sciences (Physiology and Psychology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 6 if Mathematics 1A is in your programme; Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 87
+    },
+    {
+      "id": "uj-bsc-life-and-env-geography-and-environmental-management-bachelor-of-science-in-life-and-environmental-sciences-geography-and-environmental-management",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Geography and Environmental Management)",
+      "short": "BSc Life and Env. (Geography and Environmental Management) / Bachelor of Science in Life and Environmental Sciences (Geography and Environmental Management)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 88
+    },
+    {
+      "id": "uj-bsc-life-and-env-geology-and-environmental-management-bachelor-of-science-in-life-and-environmental-sciences-geology-and-environmental-management",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Geology and Environmental Management)",
+      "short": "BSc Life and Env. (Geology and Environmental Management) / Bachelor of Science in Life and Environmental Sciences (Geology and Environmental Management)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 88
+    },
+    {
+      "id": "uj-bsc-life-and-env-geology-and-geography-bachelor-of-science-in-life-and-environmental-sciences-geology-and-geography",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Geology and Geography)",
+      "short": "BSc Life and Env. (Geology and Geography) / Bachelor of Science in Life and Environmental Sciences (Geology and Geography)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 88
+    },
+    {
+      "id": "uj-bsc-math-sci-applied-mathematics-and-computer-science-bachelor-of-science-in-mathematical-sciences-applied-mathematics-and-computer-science",
+      "name": "Bachelor of Science in Mathematical Sciences (Applied Mathematics and Computer Science)",
+      "short": "BSc Math. Sci. (Applied Mathematics and Computer Science) / Bachelor of Science in Mathematical Sciences (Applied Mathematics and Computer Science)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-applied-mathematics-and-mathematical-statistics-bachelor-of-science-in-mathematical-sciences-applied-mathematics-and-mathematical-statistics",
+      "name": "Bachelor of Science in Mathematical Sciences (Applied Mathematics and Mathematical Statistics)",
+      "short": "BSc Math. Sci. (Applied Mathematics and Mathematical Statistics) / Bachelor of Science in Mathematical Sciences (Applied Mathematics and Mathematical Statistics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-applied-mathematics-and-mathematics-bachelor-of-science-in-mathematical-sciences-applied-mathematics-and-mathematics",
+      "name": "Bachelor of Science in Mathematical Sciences (Applied Mathematics and Mathematics)",
+      "short": "BSc Math. Sci. (Applied Mathematics and Mathematics) / Bachelor of Science in Mathematical Sciences (Applied Mathematics and Mathematics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-computational-science-bachelor-of-science-in-mathematical-sciences-computational-science",
+      "name": "Bachelor of Science in Mathematical Sciences (Computational Science)",
+      "short": "BSc Math. Sci. (Computational Science) / Bachelor of Science in Mathematical Sciences (Computational Science)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematical-statistics-and-computer-science-bachelor-of-science-in-mathematical-sciences-mathematical-statistics-and-computer-science",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematical Statistics and Computer Science)",
+      "short": "BSc Math. Sci. (Mathematical Statistics and Computer Science) / Bachelor of Science in Mathematical Sciences (Mathematical Statistics and Computer Science)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-computer-science-bachelor-of-science-in-mathematical-sciences-mathematics-and-computer-science",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Computer Science)",
+      "short": "BSc Math. Sci. (Mathematics and Computer Science) / Bachelor of Science in Mathematical Sciences (Mathematics and Computer Science)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-informatics-bachelor-of-science-in-mathematical-sciences-mathematics-and-informatics",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Informatics)",
+      "short": "BSc Math. Sci. (Mathematics and Informatics) / Bachelor of Science in Mathematical Sciences (Mathematics and Informatics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-mathematical-statistics-bachelor-of-science-in-mathematical-sciences-mathematics-and-mathematical-statistics",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Mathematical Statistics)",
+      "short": "BSc Math. Sci. (Mathematics and Mathematical Statistics) / Bachelor of Science in Mathematical Sciences (Mathematics and Mathematical Statistics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-psychology-bachelor-of-science-in-mathematical-sciences-mathematics-and-psychology",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Psychology)",
+      "short": "BSc Math. Sci. (Mathematics and Psychology) / Bachelor of Science in Mathematical Sciences (Mathematics and Psychology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-mathematical-statistics-financial-bachelor-of-science-in-mathematical-sciences-mathematics-and-mathematical-statistics-with-financial-orientation",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Mathematical Statistics, with Financial Orientation)",
+      "short": "BSc Math. Sci. (Mathematics and Mathematical Statistics, Financial) / Bachelor of Science in Mathematical Sciences (Mathematics and Mathematical Statistics, with Financial Orientation)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 89
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematical-statistics-and-economics-financial-bachelor-of-science-in-mathematical-sciences-mathematical-statistics-and-economics-with-financial-orientation",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematical Statistics and Economics, with Financial Orientation)",
+      "short": "BSc Math. Sci. (Mathematical Statistics and Economics, Financial) / Bachelor of Science in Mathematical Sciences (Mathematical Statistics and Economics, with Financial Orientation)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 90
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-economics-financial-bachelor-of-science-in-mathematical-sciences-mathematics-and-economics-with-financial-orientation",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Economics, with Financial Orientation)",
+      "short": "BSc Math. Sci. (Mathematics and Economics, Financial) / Bachelor of Science in Mathematical Sciences (Mathematics and Economics, with Financial Orientation)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 90
+    },
+    {
+      "id": "uj-bsc-actuarial-science-bachelor-of-science-in-actuarial-science",
+      "name": "Bachelor of Science in Actuarial Science",
+      "short": "BSc (Actuarial Science) / Bachelor of Science in Actuarial Science",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 40,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "note": "Offers exemption recommendations for Actuarial Society of South Africa subjects A111-A213.",
+      "page": 90
+    },
+    {
+      "id": "uj-bsc-phys-sci-biochemistry-and-chemistry-bachelor-of-science-in-physical-sciences-biochemistry-and-chemistry",
+      "name": "Bachelor of Science in Physical Sciences (Biochemistry and Chemistry)",
+      "short": "BSc Phys. Sci. (Biochemistry and Chemistry) / Bachelor of Science in Physical Sciences (Biochemistry and Chemistry)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 90
+    },
+    {
+      "id": "uj-bsc-phys-sci-chemistry-and-mathematics-bachelor-of-science-in-physical-sciences-chemistry-and-mathematics",
+      "name": "Bachelor of Science in Physical Sciences (Chemistry and Mathematics)",
+      "short": "BSc Phys. Sci. (Chemistry and Mathematics) / Bachelor of Science in Physical Sciences (Chemistry and Mathematics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 90
+    },
+    {
+      "id": "uj-bsc-phys-sci-chemistry-and-physics-bachelor-of-science-in-physical-sciences-chemistry-and-physics",
+      "name": "Bachelor of Science in Physical Sciences (Chemistry and Physics)",
+      "short": "BSc Phys. Sci. (Chemistry and Physics) / Bachelor of Science in Physical Sciences (Chemistry and Physics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 90
+    },
+    {
+      "id": "uj-bsc-phys-sci-geology-and-chemistry-bachelor-of-science-in-physical-sciences-geology-and-chemistry",
+      "name": "Bachelor of Science in Physical Sciences (Geology and Chemistry)",
+      "short": "BSc Phys. Sci. (Geology and Chemistry) / Bachelor of Science in Physical Sciences (Geology and Chemistry)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 90
+    },
+    {
+      "id": "uj-bsc-phys-sci-geology-and-mathematics-bachelor-of-science-in-physical-sciences-geology-and-mathematics",
+      "name": "Bachelor of Science in Physical Sciences (Geology and Mathematics)",
+      "short": "BSc Phys. Sci. (Geology and Mathematics) / Bachelor of Science in Physical Sciences (Geology and Mathematics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 91
+    },
+    {
+      "id": "uj-bsc-phys-sci-geology-and-physics-bachelor-of-science-in-physical-sciences-geology-and-physics",
+      "name": "Bachelor of Science in Physical Sciences (Geology and Physics)",
+      "short": "BSc Phys. Sci. (Geology and Physics) / Bachelor of Science in Physical Sciences (Geology and Physics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Physical Science 5 if Chemistry 1A or Physics 1A is included.",
+      "page": 91
+    },
+    {
+      "id": "uj-bsc-phys-sci-physics-and-applied-mathematics-bachelor-of-science-in-physical-sciences-physics-and-applied-mathematics",
+      "name": "Bachelor of Science in Physical Sciences (Physics and Applied Mathematics)",
+      "short": "BSc Phys. Sci. (Physics and Applied Mathematics) / Bachelor of Science in Physical Sciences (Physics and Applied Mathematics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 91
+    },
+    {
+      "id": "uj-bsc-phys-sci-physics-and-mathematics-bachelor-of-science-in-physical-sciences-physics-and-mathematics",
+      "name": "Bachelor of Science in Physical Sciences (Physics and Mathematics)",
+      "short": "BSc Phys. Sci. (Physics and Mathematics) / Bachelor of Science in Physical Sciences (Physics and Mathematics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 91
+    },
+    {
+      "id": "uj-bsc-it-computer-science-and-informatics-extended-bachelor-of-science-in-information-technology-computer-science-and-informatics-extended",
+      "name": "Bachelor of Science in Information Technology (Computer Science and Informatics) (Extended)",
+      "short": "BSc IT (Computer Science and Informatics) (Extended) / Bachelor of Science in Information Technology (Computer Science and Informatics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 91
+    },
+    {
+      "id": "uj-bsc-life-and-env-biochemistry-and-botany-extended-bachelor-of-science-in-life-and-environmental-sciences-biochemistry-and-botany-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Biochemistry and Botany) (Extended)",
+      "short": "BSc Life and Env. (Biochemistry and Botany) (Extended) / Bachelor of Science in Life and Environmental Sciences (Biochemistry and Botany) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 91
+    },
+    {
+      "id": "uj-bsc-life-and-env-botany-and-chemistry-extended-bachelor-of-science-in-life-and-environmental-sciences-botany-and-chemistry-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Botany and Chemistry) (Extended)",
+      "short": "BSc Life and Env. (Botany and Chemistry) (Extended) / Bachelor of Science in Life and Environmental Sciences (Botany and Chemistry) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 91
+    },
+    {
+      "id": "uj-bsc-life-and-env-botany-and-zoology-extended-bachelor-of-science-in-life-and-environmental-sciences-botany-and-zoology-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Botany and Zoology) (Extended)",
+      "short": "BSc Life and Env. (Botany and Zoology) (Extended) / Bachelor of Science in Life and Environmental Sciences (Botany and Zoology) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 91
+    },
+    {
+      "id": "uj-bsc-life-and-env-geography-and-environmental-management-extended-bachelor-of-science-in-life-and-environmental-sciences-geography-and-environmental-management-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Geography and Environmental Management) (Extended)",
+      "short": "BSc Life and Env. (Geography and Environmental Management) (Extended) / Bachelor of Science in Life and Environmental Sciences (Geography and Environmental Management) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 92
+    },
+    {
+      "id": "uj-bsc-life-and-env-physiology-and-biochemistry-extended-bachelor-of-science-in-life-and-environmental-sciences-physiology-and-biochemistry-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Physiology and Biochemistry) (Extended)",
+      "short": "BSc Life and Env. (Physiology and Biochemistry) (Extended) / Bachelor of Science in Life and Environmental Sciences (Physiology and Biochemistry) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 92
+    },
+    {
+      "id": "uj-bsc-life-and-env-physiology-and-psychology-extended-bachelor-of-science-in-life-and-environmental-sciences-physiology-and-psychology-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Physiology and Psychology) (Extended)",
+      "short": "BSc Life and Env. (Physiology and Psychology) (Extended) / Bachelor of Science in Life and Environmental Sciences (Physiology and Psychology) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 92
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-biochemistry-extended-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-biochemistry-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Biochemistry) (Extended)",
+      "short": "BSc Life and Env. (Zoology and Biochemistry) (Extended) / Bachelor of Science in Life and Environmental Sciences (Zoology and Biochemistry) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 92
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-chemistry-extended-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-chemistry-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Chemistry) (Extended)",
+      "short": "BSc Life and Env. (Zoology and Chemistry) (Extended) / Bachelor of Science in Life and Environmental Sciences (Zoology and Chemistry) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 92
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-environmental-management-extended-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-environmental-management-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Environmental Management) (Extended)",
+      "short": "BSc Life and Env. (Zoology and Environmental Management) (Extended) / Bachelor of Science in Life and Environmental Sciences (Zoology and Environmental Management) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 92
+    },
+    {
+      "id": "uj-bsc-life-and-env-zoology-and-geography-extended-bachelor-of-science-in-life-and-environmental-sciences-zoology-and-geography-extended",
+      "name": "Bachelor of Science in Life and Environmental Sciences (Zoology and Geography) (Extended)",
+      "short": "BSc Life and Env. (Zoology and Geography) (Extended) / Bachelor of Science in Life and Environmental Sciences (Zoology and Geography) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 92
+    },
+    {
+      "id": "uj-bsc-math-sci-applied-mathematics-and-computer-science-extended-bachelor-of-science-in-mathematical-sciences-applied-mathematics-and-computer-science-extended",
+      "name": "Bachelor of Science in Mathematical Sciences (Applied Mathematics and Computer Science) (Extended)",
+      "short": "BSc Math. Sci. (Applied Mathematics and Computer Science) (Extended) / Bachelor of Science in Mathematical Sciences (Applied Mathematics and Computer Science) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 93
+    },
+    {
+      "id": "uj-bsc-math-sci-applied-mathematics-and-mathematical-statistics-extended-bachelor-of-science-in-mathematical-sciences-applied-mathematics-and-mathematical-statistics-extended",
+      "name": "Bachelor of Science in Mathematical Sciences (Applied Mathematics and Mathematical Statistics) (Extended)",
+      "short": "BSc Math. Sci. (Applied Mathematics and Mathematical Statistics) (Extended) / Bachelor of Science in Mathematical Sciences (Applied Mathematics and Mathematical Statistics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 93
+    },
+    {
+      "id": "uj-bsc-math-sci-applied-mathematics-and-mathematics-extended-bachelor-of-science-in-mathematical-sciences-applied-mathematics-and-mathematics-extended",
+      "name": "Bachelor of Science in Mathematical Sciences (Applied Mathematics and Mathematics) (Extended)",
+      "short": "BSc Math. Sci. (Applied Mathematics and Mathematics) (Extended) / Bachelor of Science in Mathematical Sciences (Applied Mathematics and Mathematics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 93
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematical-statistics-and-computer-science-extended-bachelor-of-science-in-mathematical-sciences-mathematical-statistics-and-computer-science-extended",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematical Statistics and Computer Science) (Extended)",
+      "short": "BSc Math. Sci. (Mathematical Statistics and Computer Science) (Extended) / Bachelor of Science in Mathematical Sciences (Mathematical Statistics and Computer Science) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 93
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-computer-science-extended-bachelor-of-science-in-mathematical-sciences-mathematics-and-computer-science-extended",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Computer Science) (Extended)",
+      "short": "BSc Math. Sci. (Mathematics and Computer Science) (Extended) / Bachelor of Science in Mathematical Sciences (Mathematics and Computer Science) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 93
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-informatics-extended-bachelor-of-science-in-mathematical-sciences-mathematics-and-informatics-extended",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Informatics) (Extended)",
+      "short": "BSc Math. Sci. (Mathematics and Informatics) (Extended) / Bachelor of Science in Mathematical Sciences (Mathematics and Informatics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 93
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-mathematical-statistics-extended-bachelor-of-science-in-mathematical-sciences-mathematics-and-mathematical-statistics-extended",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Mathematical Statistics) (Extended)",
+      "short": "BSc Math. Sci. (Mathematics and Mathematical Statistics) (Extended) / Bachelor of Science in Mathematical Sciences (Mathematics and Mathematical Statistics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 93
+    },
+    {
+      "id": "uj-bsc-math-sci-mathematics-and-psychology-extended-bachelor-of-science-in-mathematical-sciences-mathematics-and-psychology-extended",
+      "name": "Bachelor of Science in Mathematical Sciences (Mathematics and Psychology) (Extended)",
+      "short": "BSc Math. Sci. (Mathematics and Psychology) (Extended) / Bachelor of Science in Mathematical Sciences (Mathematics and Psychology) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 93
+    },
+    {
+      "id": "uj-bsc-phys-sci-biochemistry-and-chemistry-extended-bachelor-of-science-in-physical-sciences-biochemistry-and-chemistry-extended",
+      "name": "Bachelor of Science in Physical Sciences (Biochemistry and Chemistry) (Extended)",
+      "short": "BSc Phys. Sci. (Biochemistry and Chemistry) (Extended) / Bachelor of Science in Physical Sciences (Biochemistry and Chemistry) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 94
+    },
+    {
+      "id": "uj-bsc-phys-sci-chemistry-and-mathematics-extended-bachelor-of-science-in-physical-sciences-chemistry-and-mathematics-extended",
+      "name": "Bachelor of Science in Physical Sciences (Chemistry and Mathematics) (Extended)",
+      "short": "BSc Phys. Sci. (Chemistry and Mathematics) (Extended) / Bachelor of Science in Physical Sciences (Chemistry and Mathematics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 94
+    },
+    {
+      "id": "uj-bsc-phys-sci-chemistry-and-physics-extended-bachelor-of-science-in-physical-sciences-chemistry-and-physics-extended",
+      "name": "Bachelor of Science in Physical Sciences (Chemistry and Physics) (Extended)",
+      "short": "BSc Phys. Sci. (Chemistry and Physics) (Extended) / Bachelor of Science in Physical Sciences (Chemistry and Physics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 94
+    },
+    {
+      "id": "uj-bsc-phys-sci-physics-and-applied-mathematics-extended-bachelor-of-science-in-physical-sciences-physics-and-applied-mathematics-extended",
+      "name": "Bachelor of Science in Physical Sciences (Physics and Applied Mathematics) (Extended)",
+      "short": "BSc Phys. Sci. (Physics and Applied Mathematics) (Extended) / Bachelor of Science in Physical Sciences (Physics and Applied Mathematics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 94
+    },
+    {
+      "id": "uj-bsc-phys-sci-physics-and-mathematics-extended-bachelor-of-science-in-physical-sciences-physics-and-mathematics-extended",
+      "name": "Bachelor of Science in Physical Sciences (Physics and Mathematics) (Extended)",
+      "short": "BSc Phys. Sci. (Physics and Mathematics) (Extended) / Bachelor of Science in Physical Sciences (Physics and Mathematics) (Extended)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Auckland Park Kingsway"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 94
+    },
+    {
+      "id": "uj-dip-analytical-chemistry-extended",
+      "name": "Diploma in Analytical Chemistry (Extended)",
+      "short": "Dip (Analytical Chemistry) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Technical Science is not accepted.",
+      "page": 95
+    },
+    {
+      "id": "uj-dip-biotechnology-extended",
+      "name": "Diploma in Biotechnology (Extended)",
+      "short": "Dip (Biotechnology) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Technical Science is not accepted.",
+      "page": 95
+    },
+    {
+      "id": "uj-dip-food-technology-extended",
+      "name": "Diploma in Food Technology (Extended)",
+      "short": "Dip (Food Technology) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-10-31",
+      "campuses": [
+        "Doornfontein"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Technical Science is not accepted.",
+      "page": 95
+    }
+  ]
+}

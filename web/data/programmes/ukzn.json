@@ -1,0 +1,3045 @@
+{
+  "university": "ukzn",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "UKZN Undergraduate Prospectus 2027 (final)",
+    "url": "https://saa.ukzn.ac.za/wp-content/uploads/2026/08/Undergrad-2027-Final.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "ukzn-bachelor-of-science-in-engineering-agricultural",
+      "name": "Bachelor of Science in Engineering (Agricultural)",
+      "short": "Bachelor of Science in Engineering (Agricultural)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-engineering-chemical",
+      "name": "Bachelor of Science in Engineering (Chemical)",
+      "short": "Bachelor of Science in Engineering (Chemical)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-engineering-civil",
+      "name": "Bachelor of Science in Engineering (Civil)",
+      "short": "Bachelor of Science in Engineering (Civil)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-engineering-computer",
+      "name": "Bachelor of Science in Engineering (Computer)",
+      "short": "Bachelor of Science in Engineering (Computer)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-engineering-electrical",
+      "name": "Bachelor of Science in Engineering (Electrical)",
+      "short": "Bachelor of Science in Engineering (Electrical)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-engineering-electronic",
+      "name": "Bachelor of Science in Engineering (Electronic)",
+      "short": "Bachelor of Science in Engineering (Electronic)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-engineering-mechanical",
+      "name": "Bachelor of Science in Engineering (Mechanical)",
+      "short": "Bachelor of Science in Engineering (Mechanical)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-land-surveying",
+      "name": "Bachelor of Science in Land Surveying",
+      "short": "Bachelor of Science in Land Surveying",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-architectural-studies",
+      "name": "Bachelor of Architectural Studies",
+      "short": "Bachelor of Architectural Studies",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Consumer Studies",
+                "Dramatic Arts",
+                "Economics",
+                "Geography",
+                "History",
+                "Information Technology",
+                "Life Sciences",
+                "Music",
+                "Religion Studies",
+                "Visual Arts",
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Deserving applicants submit a creative portfolio, an essay and a questionnaire.",
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-agriculture-agricultural-economics",
+      "name": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "short": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Economics",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-agricultural-management",
+      "name": "Bachelor of Agricultural Management",
+      "short": "Bachelor of Agricultural Management",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Economics",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-agriculture-plant-sciences",
+      "name": "Bachelor of Science in Agriculture (Plant Sciences)",
+      "short": "Bachelor of Science in Agriculture (Plant Sciences)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-agriculture-agribusiness",
+      "name": "Bachelor of Science in Agriculture (Agribusiness)",
+      "short": "Bachelor of Science in Agriculture (Agribusiness)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-agriculture-plant-pathology",
+      "name": "Bachelor of Science in Agriculture (Plant Pathology)",
+      "short": "Bachelor of Science in Agriculture (Plant Pathology)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-agriculture-soil-science",
+      "name": "Bachelor of Science in Agriculture (Soil Science)",
+      "short": "Bachelor of Science in Agriculture (Soil Science)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-agriculture-animal-and-poultry-science",
+      "name": "Bachelor of Science in Agriculture (Animal and Poultry Science)",
+      "short": "Bachelor of Science in Agriculture (Animal and Poultry Science)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-life-and-earth-sciences-stream",
+      "name": "Bachelor of Science (Life and Earth Sciences stream)",
+      "short": "Bachelor of Science (Life and Earth Sciences stream)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-mathematics-stream",
+      "name": "Bachelor of Science (Mathematics stream)",
+      "short": "Bachelor of Science (Mathematics stream)",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-geographic-information-systems-and-earth-observation",
+      "name": "Bachelor of Science in Geographic Information Systems and Earth Observation",
+      "short": "Bachelor of Science in Geographic Information Systems and Earth Observation",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-applied-chemistry",
+      "name": "Bachelor of Science in Applied Chemistry",
+      "short": "Bachelor of Science in Applied Chemistry",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-chemistry-and-chemical-technology",
+      "name": "Bachelor of Science in Chemistry and Chemical Technology",
+      "short": "Bachelor of Science in Chemistry and Chemical Technology",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-computer-science-and-information-technology",
+      "name": "Bachelor of Science in Computer Science and Information Technology",
+      "short": "Bachelor of Science in Computer Science and Information Technology",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-crop-and-horticultural-science",
+      "name": "Bachelor of Science in Crop and Horticultural Science",
+      "short": "Bachelor of Science in Crop and Horticultural Science",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-environmental-science",
+      "name": "Bachelor of Science in Environmental Science",
+      "short": "Bachelor of Science in Environmental Science",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-environmental-and-earth-science",
+      "name": "Bachelor of Science in Environmental and Earth Science",
+      "short": "Bachelor of Science in Environmental and Earth Science",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-geological-science",
+      "name": "Bachelor of Science in Geological Science",
+      "short": "Bachelor of Science in Geological Science",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-marine-biology",
+      "name": "Bachelor of Science in Marine Biology",
+      "short": "Bachelor of Science in Marine Biology",
+      "type": "degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-augmented-programme",
+      "name": "Bachelor of Science (Augmented Programme)",
+      "short": "Bachelor of Science (Augmented Programme)",
+      "type": "extended-degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg",
+        "Pietermaritzburg",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-engineering-engineering-access-programme",
+      "name": "Bachelor of Science in Engineering (Engineering Access Programme)",
+      "short": "Bachelor of Science in Engineering (Engineering Access Programme)",
+      "type": "extended-degree",
+      "faculty": "Agriculture, Engineering and Science",
+      "years": 5,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "ukzn-bachelor-of-audiology",
+      "name": "Bachelor of Audiology",
+      "short": "Bachelor of Audiology",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-speech-language-therapy",
+      "name": "Bachelor of Speech-Language Therapy",
+      "short": "Bachelor of Speech-Language Therapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-dental-therapy",
+      "name": "Bachelor of Dental Therapy",
+      "short": "Bachelor of Dental Therapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-medical-science-innovation-and-entrepreneurship",
+      "name": "Bachelor of Medical Science (Innovation and Entrepreneurship)",
+      "short": "Bachelor of Medical Science (Innovation and Entrepreneurship)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-occupational-therapy",
+      "name": "Bachelor of Occupational Therapy",
+      "short": "Bachelor of Occupational Therapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-optometry",
+      "name": "Bachelor of Optometry",
+      "short": "Bachelor of Optometry",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-oral-hygiene",
+      "name": "Bachelor of Oral Hygiene",
+      "short": "Bachelor of Oral Hygiene",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-pharmacy",
+      "name": "Bachelor of Pharmacy",
+      "short": "Bachelor of Pharmacy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-physiotherapy",
+      "name": "Bachelor of Physiotherapy",
+      "short": "Bachelor of Physiotherapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Must be one of your first three programme choices.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-science-in-dietetics-and-human-nutrition",
+      "name": "Bachelor of Science in Dietetics and Human Nutrition",
+      "short": "Bachelor of Science in Dietetics and Human Nutrition",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-sport-science",
+      "name": "Bachelor of Sport Science",
+      "short": "Bachelor of Sport Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Westville",
+        "Howard",
+        "College"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Must be your first choice.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-medicine-and-bachelor-of-surgery-mbchb",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 6,
+      "closing": null,
+      "campuses": [
+        "Westville",
+        "Medical",
+        "School"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Needs an aggregate of at least 65%. No APS range is published.",
+      "page": 30
+    },
+    {
+      "id": "ukzn-bachelor-of-education-foundation-phase",
+      "name": "Bachelor of Education (Foundation Phase)",
+      "short": "Bachelor of Education (Foundation Phase)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Edgewood"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-education-intermediate-phase",
+      "name": "Bachelor of Education (Intermediate Phase)",
+      "short": "Bachelor of Education (Intermediate Phase)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Edgewood"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy",
+                "Technical Mathematics",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy",
+                "Technical Mathematics",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-education-senior-phase-and-fet",
+      "name": "Bachelor of Education (Senior Phase and FET)",
+      "short": "Bachelor of Education (Senior Phase and FET)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Edgewood"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Level 5 in two subjects relating to the teaching package you choose.",
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-arts-general-studies",
+      "name": "Bachelor of Arts (General Studies)",
+      "short": "Bachelor of Arts (General Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Consumer Studies",
+                "Dramatic Arts",
+                "Economics",
+                "Geography",
+                "History",
+                "Information Technology",
+                "Life Sciences",
+                "Mathematics",
+                "Mathematical Literacy",
+                "Music",
+                "Religion Studies",
+                "Visual Arts",
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-arts-in-music",
+      "name": "Bachelor of Arts in Music",
+      "short": "Bachelor of Arts in Music",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Howard",
+        "College"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Audition required.",
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-arts-in-music-foundation",
+      "name": "Bachelor of Arts in Music (Foundation)",
+      "short": "Bachelor of Arts in Music (Foundation)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Howard",
+        "College"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Audition required.",
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-social-science-general-studies",
+      "name": "Bachelor of Social Science (General Studies)",
+      "short": "Bachelor of Social Science (General Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Consumer Studies",
+                "Dramatic Arts",
+                "Economics",
+                "Geography",
+                "History",
+                "Information Technology",
+                "Life Sciences",
+                "Mathematics",
+                "Mathematical Literacy",
+                "Music",
+                "Religion Studies",
+                "Visual Arts",
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-social-science-housing",
+      "name": "Bachelor of Social Science (Housing)",
+      "short": "Bachelor of Social Science (Housing)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Howard",
+        "College"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Howard",
+        "College"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Consumer Studies",
+                "Dramatic Arts",
+                "Economics",
+                "Geography",
+                "History",
+                "Information Technology",
+                "Life Sciences",
+                "Mathematics",
+                "Mathematical Literacy",
+                "Music",
+                "Religion Studies",
+                "Visual Arts",
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 31
+    },
+    {
+      "id": "ukzn-bachelor-of-arts-in-philosophy-politics-and-law",
+      "name": "Bachelor of Arts in Philosophy, Politics and Law",
+      "short": "Bachelor of Arts in Philosophy, Politics and Law",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Consumer Studies",
+                "Dramatic Arts",
+                "Economics",
+                "Geography",
+                "History",
+                "Information Technology",
+                "Life Sciences",
+                "Mathematics",
+                "Mathematical Literacy",
+                "Music",
+                "Religion Studies",
+                "Visual Arts",
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-arts-in-visual-art",
+      "name": "Bachelor of Arts in Visual Art",
+      "short": "Bachelor of Arts in Visual Art",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Consumer Studies",
+                "Dramatic Arts",
+                "Economics",
+                "Geography",
+                "History",
+                "Information Technology",
+                "Life Sciences",
+                "Mathematics",
+                "Mathematical Literacy",
+                "Music",
+                "Religion Studies",
+                "Visual Arts",
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-social-science-in-government-business-and-ethics",
+      "name": "Bachelor of Social Science in Government, Business and Ethics",
+      "short": "Bachelor of Social Science in Government, Business and Ethics",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Consumer Studies",
+                "Dramatic Arts",
+                "Economics",
+                "Geography",
+                "History",
+                "Information Technology",
+                "Life Sciences",
+                "Mathematics",
+                "Mathematical Literacy",
+                "Music",
+                "Religion Studies",
+                "Visual Arts",
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-humanities-extended-curriculum",
+      "name": "Humanities Extended Curriculum",
+      "short": "Humanities Extended Curriculum",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Edgewood"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "APS printed as 20/27 - confirm the applicable figure with UKZN.",
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Law and Management Studies",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-administration",
+      "name": "Bachelor of Administration",
+      "short": "Bachelor of Administration",
+      "type": "degree",
+      "faculty": "Law and Management Studies",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-business-administration-evening-classes",
+      "name": "Bachelor of Business Administration (Evening classes)",
+      "short": "Bachelor of Business Administration (Evening classes)",
+      "type": "degree",
+      "faculty": "Law and Management Studies",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-business-science-in-finance",
+      "name": "Bachelor of Business Science in Finance",
+      "short": "Bachelor of Business Science in Finance",
+      "type": "degree",
+      "faculty": "Law and Management Studies",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-business-science-in-investment-science",
+      "name": "Bachelor of Business Science in Investment Science",
+      "short": "Bachelor of Business Science in Investment Science",
+      "type": "degree",
+      "faculty": "Law and Management Studies",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville",
+        "Westville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-commerce-general",
+      "name": "Bachelor of Commerce (General)",
+      "short": "Bachelor of Commerce (General)",
+      "type": "degree",
+      "faculty": "Law and Management Studies",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-commerce-accounting",
+      "name": "Bachelor of Commerce (Accounting)",
+      "short": "Bachelor of Commerce (Accounting)",
+      "type": "degree",
+      "faculty": "Law and Management Studies",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-commerce-general-extended-curriculum",
+      "name": "Bachelor of Commerce General (Extended Curriculum)",
+      "short": "Bachelor of Commerce General (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Law and Management Studies",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "ukzn-bachelor-of-commerce-accounting-extended-curriculum",
+      "name": "Bachelor of Commerce Accounting (Extended Curriculum)",
+      "short": "Bachelor of Commerce Accounting (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Law and Management Studies",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Howard College / Pietermaritzburg / Westville"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    }
+  ]
+}

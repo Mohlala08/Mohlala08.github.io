@@ -1,0 +1,3213 @@
+{
+  "university": "univen",
+  "intake": 2027,
+  "apsRule": "univen",
+  "source": {
+    "title": "University of Venda 2027 Undergraduate Prospectus",
+    "url": "https://www.univen.ac.za/wp-content/uploads/2026/09/2027-Univen-Undergraduate-Prospectus.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "univen-bachelor-of-arts-media-studies",
+      "name": "Bachelor of Arts (Media Studies)",
+      "short": "Bachelor of Arts (Media Studies)",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-arts",
+      "name": "Bachelor of Arts",
+      "short": "Bachelor of Arts",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-arts-development-studies",
+      "name": "Bachelor of Arts (Development Studies)",
+      "short": "Bachelor of Arts (Development Studies)",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-indigenous-knowledge-systems",
+      "name": "Bachelor of Indigenous Knowledge Systems",
+      "short": "Bachelor of Indigenous Knowledge Systems",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-arts-in-language-practice",
+      "name": "Bachelor of Arts in Language Practice",
+      "short": "Bachelor of Arts in Language Practice",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-arts-english-language-and-literature",
+      "name": "Bachelor of Arts (English Language and Literature)",
+      "short": "Bachelor of Arts (English Language and Literature)",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-arts-in-international-relations",
+      "name": "Bachelor of Arts in International Relations",
+      "short": "Bachelor of Arts in International Relations",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "History",
+                "Economics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-arts-in-youth-development",
+      "name": "Bachelor of Arts in Youth Development",
+      "short": "Bachelor of Arts in Youth Development",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-arts-history",
+      "name": "Bachelor of Arts (History)",
+      "short": "Bachelor of Arts (History)",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "History"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-theology",
+      "name": "Bachelor of Theology",
+      "short": "Bachelor of Theology",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": []
+        }
+      ],
+      "note": "Recognition of Prior Learning (RPL) is also possible.",
+      "page": 13
+    },
+    {
+      "id": "univen-higher-certificate-in-music",
+      "name": "Higher Certificate in Music",
+      "short": "Higher Certificate in Music",
+      "type": "higher-certificate",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-education-in-senior-phase-and-fet-teaching",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History",
+                "Geography",
+                "Sepedi",
+                "Tshivenda",
+                "Xitsonga"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History",
+                "Geography",
+                "Sepedi",
+                "Tshivenda",
+                "Xitsonga"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Needs two subjects at 50% from one of the three groups shown in the prospectus.",
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Humanities, Social Sciences and Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Tshivenda",
+                "Sepedi",
+                "Xitsonga"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Tshivenda",
+                "Sepedi",
+                "Xitsonga"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "univen-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "univen-bachelor-of-science-in-nutrition",
+      "name": "Bachelor of Science in Nutrition",
+      "short": "Bachelor of Science in Nutrition",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "univen-bachelor-of-science-in-sports-and-exercise-science",
+      "name": "Bachelor of Science in Sports and Exercise Science",
+      "short": "Bachelor of Science in Sports and Exercise Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "univen-bachelor-of-science-in-biokinetics",
+      "name": "Bachelor of Science in Biokinetics",
+      "short": "Bachelor of Science in Biokinetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "univen-bachelor-of-science-in-recreation-and-leisure-studies",
+      "name": "Bachelor of Science in Recreation and Leisure Studies",
+      "short": "Bachelor of Science in Recreation and Leisure Studies",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "univen-bachelor-of-psychology",
+      "name": "Bachelor of Psychology",
+      "short": "Bachelor of Psychology",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Also requires a selection test.",
+      "page": 15
+    },
+    {
+      "id": "univen-diploma-in-nursing",
+      "name": "Diploma in Nursing",
+      "short": "Diploma in Nursing",
+      "type": "diploma",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "univen-bachelor-of-administration-in-public-administration",
+      "name": "Bachelor of Administration in Public Administration",
+      "short": "Bachelor of Administration in Public Administration",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-accounting-sciences",
+      "name": "Bachelor of Commerce in Accounting Sciences",
+      "short": "Bachelor of Commerce in Accounting Sciences",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-tourism-management",
+      "name": "Bachelor of Commerce in Tourism Management",
+      "short": "Bachelor of Commerce in Tourism Management",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Geography",
+                "Tourism"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Geography",
+                "Tourism"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Geography",
+                "Tourism"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Geography",
+                "Tourism"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-accounting",
+      "name": "Bachelor of Commerce in Accounting",
+      "short": "Bachelor of Commerce in Accounting",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-business-information-systems",
+      "name": "Bachelor of Commerce in Business Information Systems",
+      "short": "Bachelor of Commerce in Business Information Systems",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Computer Applications Technology"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Computer Applications Technology"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Computer Applications Technology"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Computer Applications Technology"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "With Mathematical Literacy you need 75% (level 6 starts at 70%).",
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-business-management",
+      "name": "Bachelor of Commerce in Business Management",
+      "short": "Bachelor of Commerce in Business Management",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Business Studies"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Economics",
+                "Information Technology",
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Economics",
+                "Information Technology",
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-cost-and-management-accounting",
+      "name": "Bachelor of Commerce in Cost and Management Accounting",
+      "short": "Bachelor of Commerce in Cost and Management Accounting",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-economics",
+      "name": "Bachelor of Commerce in Economics",
+      "short": "Bachelor of Commerce in Economics",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Economics",
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Information Technology"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Information Technology"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-human-resource-management",
+      "name": "Bachelor of Commerce in Human Resource Management",
+      "short": "Bachelor of Commerce in Human Resource Management",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-commerce-in-industrial-psychology",
+      "name": "Bachelor of Commerce in Industrial Psychology",
+      "short": "Bachelor of Commerce in Industrial Psychology",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics",
+                "Information Technology",
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "univen-bachelor-of-laws",
+      "name": "Bachelor of Laws",
+      "short": "Bachelor of Laws",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "univen-bachelor-of-arts-in-criminal-justice",
+      "name": "Bachelor of Arts in Criminal Justice",
+      "short": "Bachelor of Arts in Criminal Justice",
+      "type": "degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "univen-extended-bachelor-of-administration",
+      "name": "Extended Bachelor of Administration",
+      "short": "Extended Bachelor of Administration",
+      "type": "extended-degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": []
+        }
+      ],
+      "note": "For applicants with a Bachelor's pass and APS 28-31 who do not qualify for the mainstream degree.",
+      "page": 19
+    },
+    {
+      "id": "univen-extended-bachelor-of-commerce-accounting",
+      "name": "Extended Bachelor of Commerce (Accounting)",
+      "short": "Extended Bachelor of Commerce (Accounting)",
+      "type": "extended-degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": []
+        }
+      ],
+      "note": "For applicants with a Bachelor's pass and APS 28-31 who do not qualify for the mainstream degree.",
+      "page": 19
+    },
+    {
+      "id": "univen-extended-bachelor-of-commerce-business-information-systems",
+      "name": "Extended Bachelor of Commerce (Business Information Systems)",
+      "short": "Extended Bachelor of Commerce (Business Information Systems)",
+      "type": "extended-degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": []
+        }
+      ],
+      "note": "For applicants with a Bachelor's pass and APS 28-31 who do not qualify for the mainstream degree.",
+      "page": 19
+    },
+    {
+      "id": "univen-extended-bachelor-of-commerce-business-management",
+      "name": "Extended Bachelor of Commerce (Business Management)",
+      "short": "Extended Bachelor of Commerce (Business Management)",
+      "type": "extended-degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": []
+        }
+      ],
+      "note": "For applicants with a Bachelor's pass and APS 28-31 who do not qualify for the mainstream degree.",
+      "page": 19
+    },
+    {
+      "id": "univen-extended-bachelor-of-commerce-cost-and-management-accounting",
+      "name": "Extended Bachelor of Commerce (Cost and Management Accounting)",
+      "short": "Extended Bachelor of Commerce (Cost and Management Accounting)",
+      "type": "extended-degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": []
+        }
+      ],
+      "note": "For applicants with a Bachelor's pass and APS 28-31 who do not qualify for the mainstream degree.",
+      "page": 19
+    },
+    {
+      "id": "univen-extended-bachelor-of-commerce-economics",
+      "name": "Extended Bachelor of Commerce (Economics)",
+      "short": "Extended Bachelor of Commerce (Economics)",
+      "type": "extended-degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": []
+        }
+      ],
+      "note": "For applicants with a Bachelor's pass and APS 28-31 who do not qualify for the mainstream degree.",
+      "page": 19
+    },
+    {
+      "id": "univen-extended-bachelor-of-commerce-human-resources-management",
+      "name": "Extended Bachelor of Commerce (Human Resources Management)",
+      "short": "Extended Bachelor of Commerce (Human Resources Management)",
+      "type": "extended-degree",
+      "faculty": "Management, Commerce and Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": []
+        }
+      ],
+      "note": "For applicants with a Bachelor's pass and APS 28-31 who do not qualify for the mainstream degree.",
+      "page": 19
+    },
+    {
+      "id": "univen-diploma-in-freshwater-technology",
+      "name": "Diploma in Freshwater Technology",
+      "short": "Diploma in Freshwater Technology",
+      "type": "diploma",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-biochemistry-and-microbiology",
+      "name": "Bachelor of Science (Biochemistry and Microbiology)",
+      "short": "Bachelor of Science (Biochemistry and Microbiology)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-biochemistry-and-biology",
+      "name": "Bachelor of Science (Biochemistry and Biology)",
+      "short": "Bachelor of Science (Biochemistry and Biology)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-microbiology-and-botany",
+      "name": "Bachelor of Science (Microbiology and Botany)",
+      "short": "Bachelor of Science (Microbiology and Botany)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-mathematics-and-applied-mathematics",
+      "name": "Bachelor of Science (Mathematics and Applied Mathematics)",
+      "short": "Bachelor of Science (Mathematics and Applied Mathematics)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-mathematics-and-physics",
+      "name": "Bachelor of Science (Mathematics and Physics)",
+      "short": "Bachelor of Science (Mathematics and Physics)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-mathematics-and-statistics",
+      "name": "Bachelor of Science (Mathematics and Statistics)",
+      "short": "Bachelor of Science (Mathematics and Statistics)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-physics-and-chemistry",
+      "name": "Bachelor of Science (Physics and Chemistry)",
+      "short": "Bachelor of Science (Physics and Chemistry)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-chemistry-and-mathematics",
+      "name": "Bachelor of Science (Chemistry and Mathematics)",
+      "short": "Bachelor of Science (Chemistry and Mathematics)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-chemistry-and-biochemistry",
+      "name": "Bachelor of Science (Chemistry and Biochemistry)",
+      "short": "Bachelor of Science (Chemistry and Biochemistry)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-chemistry-and-applied-chemistry",
+      "name": "Bachelor of Science (Chemistry and Applied Chemistry)",
+      "short": "Bachelor of Science (Chemistry and Applied Chemistry)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "univen-bachelor-of-science-botany-and-zoology",
+      "name": "Bachelor of Science (Botany and Zoology)",
+      "short": "Bachelor of Science (Botany and Zoology)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-computer-science",
+      "name": "Bachelor of Science (Computer Science)",
+      "short": "Bachelor of Science (Computer Science)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-computer-science-and-mathematics",
+      "name": "Bachelor of Science (Computer Science and Mathematics)",
+      "short": "Bachelor of Science (Computer Science and Mathematics)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-environmental-sciences",
+      "name": "Bachelor of Environmental Sciences",
+      "short": "Bachelor of Environmental Sciences",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "As printed: level 4 in English, Mathematics, Physical Sciences, Life Sciences, Geography or Agricultural Sciences - confirm with Univen.",
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-earth-sciences-in-mining-and-environmental-geology",
+      "name": "Bachelor of Earth Sciences in Mining and Environmental Geology",
+      "short": "Bachelor of Earth Sciences in Mining and Environmental Geology",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Accounting",
+                "Life Sciences",
+                "Economics",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Accounting",
+                "Life Sciences",
+                "Economics",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Accounting",
+                "Life Sciences",
+                "Economics",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-earth-sciences-in-hydrology-and-water-resources",
+      "name": "Bachelor of Earth Sciences in Hydrology and Water Resources",
+      "short": "Bachelor of Earth Sciences in Hydrology and Water Resources",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Accounting",
+                "Life Sciences",
+                "Economics",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Accounting",
+                "Life Sciences",
+                "Economics",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Accounting",
+                "Life Sciences",
+                "Economics",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-urban-and-regional-planning",
+      "name": "Bachelor of Urban and Regional Planning",
+      "short": "Bachelor of Urban and Regional Planning",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "The printed requirements are unclear (they also mention Technical Drawing and three more subjects) - confirm with Univen.",
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-environmental-sciences-in-disaster-risk-reduction",
+      "name": "Bachelor of Environmental Sciences in Disaster Risk Reduction",
+      "short": "Bachelor of Environmental Sciences in Disaster Risk Reduction",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-in-agriculture-agricultural-economics",
+      "name": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "short": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-in-agriculture-agribusiness-management",
+      "name": "Bachelor of Science in Agriculture (Agribusiness Management)",
+      "short": "Bachelor of Science in Agriculture (Agribusiness Management)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-in-agriculture-animal-science",
+      "name": "Bachelor of Science in Agriculture (Animal Science)",
+      "short": "Bachelor of Science in Agriculture (Animal Science)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-in-agriculture-horticultural-sciences",
+      "name": "Bachelor of Science in Agriculture (Horticultural Sciences)",
+      "short": "Bachelor of Science in Agriculture (Horticultural Sciences)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-in-agriculture-plant-production",
+      "name": "Bachelor of Science in Agriculture (Plant Production)",
+      "short": "Bachelor of Science in Agriculture (Plant Production)",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-in-soil-science",
+      "name": "Bachelor of Science in Soil Science",
+      "short": "Bachelor of Science in Soil Science",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-in-forestry",
+      "name": "Bachelor of Science in Forestry",
+      "short": "Bachelor of Science in Forestry",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-bachelor-of-science-in-food-science-and-technology",
+      "name": "Bachelor of Science in Food Science and Technology",
+      "short": "Bachelor of Science in Food Science and Technology",
+      "type": "degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-biochemistry-and-microbiology",
+      "name": "Extended Bachelor of Science (Biochemistry and Microbiology)",
+      "short": "Extended Bachelor of Science (Biochemistry and Microbiology)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-biochemistry-and-biology",
+      "name": "Extended Bachelor of Science (Biochemistry and Biology)",
+      "short": "Extended Bachelor of Science (Biochemistry and Biology)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-microbiology-and-botany",
+      "name": "Extended Bachelor of Science (Microbiology and Botany)",
+      "short": "Extended Bachelor of Science (Microbiology and Botany)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-mathematics-and-applied-mathematics",
+      "name": "Extended Bachelor of Science (Mathematics and Applied Mathematics)",
+      "short": "Extended Bachelor of Science (Mathematics and Applied Mathematics)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-computer-science-and-mathematics",
+      "name": "Extended Bachelor of Science (Computer Science and Mathematics)",
+      "short": "Extended Bachelor of Science (Computer Science and Mathematics)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-chemistry-and-applied-chemistry",
+      "name": "Extended Bachelor of Science (Chemistry and Applied Chemistry)",
+      "short": "Extended Bachelor of Science (Chemistry and Applied Chemistry)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-botany-and-zoology",
+      "name": "Extended Bachelor of Science (Botany and Zoology)",
+      "short": "Extended Bachelor of Science (Botany and Zoology)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-computer-science",
+      "name": "Extended Bachelor of Science (Computer Science)",
+      "short": "Extended Bachelor of Science (Computer Science)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-mathematics-and-physics",
+      "name": "Extended Bachelor of Science (Mathematics and Physics)",
+      "short": "Extended Bachelor of Science (Mathematics and Physics)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Printed as NSC with a Diploma pass and APS 24 - confirm with Univen.",
+      "passType": "diploma",
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-mathematics-and-statistics",
+      "name": "Extended Bachelor of Science (Mathematics and Statistics)",
+      "short": "Extended Bachelor of Science (Mathematics and Statistics)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Printed as NSC with a Diploma pass and APS 24 - confirm with Univen.",
+      "passType": "diploma",
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-physics-and-chemistry",
+      "name": "Extended Bachelor of Science (Physics and Chemistry)",
+      "short": "Extended Bachelor of Science (Physics and Chemistry)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Printed as NSC with a Diploma pass and APS 24 - confirm with Univen.",
+      "passType": "diploma",
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-chemistry-and-mathematics",
+      "name": "Extended Bachelor of Science (Chemistry and Mathematics)",
+      "short": "Extended Bachelor of Science (Chemistry and Mathematics)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Printed as NSC with a Diploma pass and APS 24 - confirm with Univen.",
+      "passType": "diploma",
+      "page": 25
+    },
+    {
+      "id": "univen-extended-bachelor-of-science-chemistry-and-biochemistry",
+      "name": "Extended Bachelor of Science (Chemistry and Biochemistry)",
+      "short": "Extended Bachelor of Science (Chemistry and Biochemistry)",
+      "type": "extended-degree",
+      "faculty": "Science, Engineering and Agriculture",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Thohoyandou"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Printed as NSC with a Diploma pass and APS 24 - confirm with Univen.",
+      "passType": "diploma",
+      "page": 25
+    }
+  ]
+}

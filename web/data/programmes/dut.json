@@ -1,0 +1,4613 @@
+{
+  "university": "dut",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "DUT Study Opportunities 2027 (May 2026)",
+    "url": "https://www.dut.ac.za/wp-content/uploads/2026/06/Study-Opportunities-2027.pdf",
+    "checked": "2026-11-29",
+    "notes": "Apply through CAO by 30 September."
+  },
+  "programmes": [
+    {
+      "id": "dut-accounting-bridging-course",
+      "name": "Accounting Bridging Course",
+      "short": "Accounting Bridging Course",
+      "type": "access-programme",
+      "faculty": "Accounting and Informatics",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "One-year course that gives access to the Diploma in Accounting. Not NSFAS funded.",
+      "page": 13
+    },
+    {
+      "id": "dut-bachelor-of-information-and-communication-technology",
+      "name": "Bachelor of Information and Communication Technology",
+      "short": "Bachelor of Information and Communication Technology",
+      "type": "degree",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "dut-bachelor-of-information-and-communication-technology-internet-of-things",
+      "name": "Bachelor of Information and Communication Technology (Internet of Things)",
+      "short": "Bachelor of Information and Communication Technology (Internet of Things)",
+      "type": "degree",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "dut-diploma-in-accounting",
+      "name": "Diploma in Accounting",
+      "short": "Diploma in Accounting",
+      "type": "diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "26+ points: 3-year diploma. 24-25 points: 4-year extended programme. A pass in the DUT Accounting Bridging Course also gives access.",
+      "page": 17
+    },
+    {
+      "id": "dut-diploma-in-accounting-extended-curriculum-programme",
+      "name": "Diploma in Accounting (Extended Curriculum Programme)",
+      "short": "Diploma in Accounting (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban",
+        "Pietermaritzburg"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "For applicants with 24-25 points.",
+      "page": 17
+    },
+    {
+      "id": "dut-diploma-in-business-and-information-management",
+      "name": "Diploma in Business and Information Management",
+      "short": "Diploma in Business and Information Management",
+      "type": "diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "dut-diploma-in-business-and-information-management-extended-curriculum-programme",
+      "name": "Diploma in Business and Information Management (Extended Curriculum Programme)",
+      "short": "Diploma in Business and Information Management (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Applicants who meet the minimum but whose points put them at risk are placed on the 4-year programme.",
+      "page": 19
+    },
+    {
+      "id": "dut-diploma-in-ict-applications-development",
+      "name": "Diploma in ICT: Applications Development",
+      "short": "Diploma in ICT: Applications Development",
+      "type": "diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "dut-diploma-in-ict-applications-development-extended-curriculum-programme",
+      "name": "Diploma in ICT: Applications Development (Extended Curriculum Programme)",
+      "short": "Diploma in ICT: Applications Development (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 22
+    },
+    {
+      "id": "dut-diploma-in-ict-business-analysis",
+      "name": "Diploma in ICT: Business Analysis",
+      "short": "Diploma in ICT: Business Analysis",
+      "type": "diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 24
+    },
+    {
+      "id": "dut-diploma-in-internal-auditing",
+      "name": "Diploma in Internal Auditing",
+      "short": "Diploma in Internal Auditing",
+      "type": "diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "dut-diploma-in-internal-auditing-extended-curriculum-programme",
+      "name": "Diploma in Internal Auditing (Extended Curriculum Programme)",
+      "short": "Diploma in Internal Auditing (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "dut-diploma-in-library-and-information-studies",
+      "name": "Diploma in Library and Information Studies",
+      "short": "Diploma in Library and Information Studies",
+      "type": "diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Also requires an English test, aptitude test and interview.",
+      "page": 27
+    },
+    {
+      "id": "dut-diploma-in-management-accounting",
+      "name": "Diploma in Management Accounting",
+      "short": "Diploma in Management Accounting",
+      "type": "diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 29
+    },
+    {
+      "id": "dut-diploma-in-taxation",
+      "name": "Diploma in Taxation",
+      "short": "Diploma in Taxation",
+      "type": "diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 30
+    },
+    {
+      "id": "dut-diploma-in-taxation-extended-curriculum-programme",
+      "name": "Diploma in Taxation (Extended Curriculum Programme)",
+      "short": "Diploma in Taxation (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Accounting and Informatics",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 31
+    },
+    {
+      "id": "dut-bachelor-of-applied-science-in-biotechnology",
+      "name": "Bachelor of Applied Science in Biotechnology",
+      "short": "Bachelor of Applied Science in Biotechnology",
+      "type": "degree",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 33
+    },
+    {
+      "id": "dut-bachelor-of-applied-science-in-food-science-and-technology",
+      "name": "Bachelor of Applied Science in Food Science and Technology",
+      "short": "Bachelor of Applied Science in Food Science and Technology",
+      "type": "degree",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 35
+    },
+    {
+      "id": "dut-bachelor-of-applied-science-in-industrial-chemistry",
+      "name": "Bachelor of Applied Science in Industrial Chemistry",
+      "short": "Bachelor of Applied Science in Industrial Chemistry",
+      "type": "degree",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 36
+    },
+    {
+      "id": "dut-bachelor-of-sport-science-and-management",
+      "name": "Bachelor of Sport Science and Management",
+      "short": "Bachelor of Sport Science and Management",
+      "type": "degree",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Sport and Exercise Science"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 38
+    },
+    {
+      "id": "dut-bachelor-of-applied-science-in-textile-technology",
+      "name": "Bachelor of Applied Science in Textile Technology",
+      "short": "Bachelor of Applied Science in Textile Technology",
+      "type": "degree",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Includes an interview.",
+      "page": 39
+    },
+    {
+      "id": "dut-diploma-in-analytical-chemistry",
+      "name": "Diploma in Analytical Chemistry",
+      "short": "Diploma in Analytical Chemistry",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 41
+    },
+    {
+      "id": "dut-diploma-in-clothing-management",
+      "name": "Diploma in Clothing Management",
+      "short": "Diploma in Clothing Management",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Also requires DUT English literacy and numeracy assessments.",
+      "page": 43
+    },
+    {
+      "id": "dut-diploma-in-consumer-sciences-in-food-and-nutrition",
+      "name": "Diploma in Consumer Sciences in Food and Nutrition",
+      "short": "Diploma in Consumer Sciences in Food and Nutrition",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Accounting",
+                "Business Studies",
+                "Consumer Studies",
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Accounting",
+                "Business Studies",
+                "Consumer Studies",
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Also requires suitability and selection tests.",
+      "page": 45
+    },
+    {
+      "id": "dut-diploma-in-nautical-studies-sea-going",
+      "name": "Diploma in Nautical Studies (Sea Going)",
+      "short": "Diploma in Nautical Studies (Sea Going)",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "SAMSA eyesight test after an offer.",
+      "page": 47
+    },
+    {
+      "id": "dut-diploma-in-shipping-and-logistics-shore-based",
+      "name": "Diploma in Shipping and Logistics (Shore-based)",
+      "short": "Diploma in Shipping and Logistics (Shore-based)",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Economics",
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Selection also uses DUT English and numeracy tests.",
+      "page": 48
+    },
+    {
+      "id": "dut-diploma-in-sustainable-horticulture-and-landscaping",
+      "name": "Diploma in Sustainable Horticulture and Landscaping",
+      "short": "Diploma in Sustainable Horticulture and Landscaping",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 50
+    },
+    {
+      "id": "dut-higher-certificate-in-applied-sciences",
+      "name": "Higher Certificate in Applied Sciences",
+      "short": "Higher Certificate in Applied Sciences",
+      "type": "higher-certificate",
+      "faculty": "Applied Sciences",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 51
+    },
+    {
+      "id": "dut-higher-certificate-in-sport-management-science",
+      "name": "Higher Certificate in Sport Management Science",
+      "short": "Higher Certificate in Sport Management Science",
+      "type": "higher-certificate",
+      "faculty": "Applied Sciences",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Mathematics",
+                "Physical Sciences",
+                "Sport and Exercise Science"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 53
+    },
+    {
+      "id": "dut-bachelor-of-applied-arts-in-commercial-photography",
+      "name": "Bachelor of Applied Arts in Commercial Photography",
+      "short": "Bachelor of Applied Arts in Commercial Photography",
+      "type": "degree",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Also requires a photography test and a portfolio of 3 images.",
+      "page": 57
+    },
+    {
+      "id": "dut-bachelor-of-applied-arts-in-screen-arts-and-technology",
+      "name": "Bachelor of Applied Arts in Screen Arts and Technology",
+      "short": "Bachelor of Applied Arts in Screen Arts and Technology",
+      "type": "degree",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Also requires an interview and at least 36 weighted points (see prospectus).",
+      "page": 59
+    },
+    {
+      "id": "dut-bachelor-of-design-in-visual-communication-design",
+      "name": "Bachelor of Design in Visual Communication Design",
+      "short": "Bachelor of Design in Visual Communication Design",
+      "type": "degree",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Also requires an entrance test and a portfolio.",
+      "page": 62
+    },
+    {
+      "id": "dut-bachelor-of-education-in-senior-phase-and-fet-teaching-natural-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Natural Sciences)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Natural Sciences)",
+      "type": "degree",
+      "faculty": "Arts and Design",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 64
+    },
+    {
+      "id": "dut-bachelor-of-education-in-senior-phase-and-fet-teaching-languages",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Languages)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Languages)",
+      "type": "degree",
+      "faculty": "Arts and Design",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "IsiZulu",
+                "IsiXhosa"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 65
+    },
+    {
+      "id": "dut-bachelor-of-journalism",
+      "name": "Bachelor of Journalism",
+      "short": "Bachelor of Journalism",
+      "type": "degree",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 69
+    },
+    {
+      "id": "dut-diploma-in-drama",
+      "name": "Diploma in Drama",
+      "short": "Diploma in Drama",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 71
+    },
+    {
+      "id": "dut-diploma-in-fashion-design",
+      "name": "Diploma in Fashion Design",
+      "short": "Diploma in Fashion Design",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Selection also considers interest in and knowledge of the fashion profession.",
+      "page": 74
+    },
+    {
+      "id": "dut-diploma-in-fashion-design-extended-curriculum-programme",
+      "name": "Diploma in Fashion Design (Extended Curriculum Programme)",
+      "short": "Diploma in Fashion Design (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Arts and Design",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 74
+    },
+    {
+      "id": "dut-diploma-in-fine-art",
+      "name": "Diploma in Fine Art",
+      "short": "Diploma in Fine Art",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 76
+    },
+    {
+      "id": "dut-diploma-in-fine-art-extended-curriculum-programme",
+      "name": "Diploma in Fine Art (Extended Curriculum Programme)",
+      "short": "Diploma in Fine Art (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Arts and Design",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 76
+    },
+    {
+      "id": "dut-diploma-in-interior-design",
+      "name": "Diploma in Interior Design",
+      "short": "Diploma in Interior Design",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 77
+    },
+    {
+      "id": "dut-diploma-in-interior-design-extended-curriculum-programme",
+      "name": "Diploma in Interior Design (Extended Curriculum Programme)",
+      "short": "Diploma in Interior Design (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Arts and Design",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 77
+    },
+    {
+      "id": "dut-diploma-in-jewellery-design-and-manufacture",
+      "name": "Diploma in Jewellery Design and Manufacture",
+      "short": "Diploma in Jewellery Design and Manufacture",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 79
+    },
+    {
+      "id": "dut-diploma-in-jewellery-design-and-manufacture-extended-curriculum-programme",
+      "name": "Diploma in Jewellery Design and Manufacture (Extended Curriculum Programme)",
+      "short": "Diploma in Jewellery Design and Manufacture (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Arts and Design",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 79
+    },
+    {
+      "id": "dut-diploma-in-language-practice",
+      "name": "Diploma in Language Practice",
+      "short": "Diploma in Language Practice",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "IsiZulu",
+                "IsiXhosa"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "IsiZulu or IsiXhosa: Home Language level 4 or First Additional level 5.",
+      "page": 81
+    },
+    {
+      "id": "dut-higher-certificate-in-performing-arts-technology",
+      "name": "Higher Certificate in Performing Arts Technology",
+      "short": "Higher Certificate in Performing Arts Technology",
+      "type": "higher-certificate",
+      "faculty": "Arts and Design",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 83
+    },
+    {
+      "id": "dut-bachelor-of-engineering-technology-in-chemical-engineering",
+      "name": "Bachelor of Engineering Technology in Chemical Engineering",
+      "short": "Bachelor of Engineering Technology in Chemical Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematical Literacy is not accepted.",
+      "page": 87
+    },
+    {
+      "id": "dut-bachelor-of-engineering-technology-in-civil-engineering",
+      "name": "Bachelor of Engineering Technology in Civil Engineering",
+      "short": "Bachelor of Engineering Technology in Civil Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematical Literacy is not accepted.",
+      "page": 89
+    },
+    {
+      "id": "dut-bachelor-of-engineering-technology-in-electronic-engineering",
+      "name": "Bachelor of Engineering Technology in Electronic Engineering",
+      "short": "Bachelor of Engineering Technology in Electronic Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematical Literacy is not accepted.",
+      "page": 90
+    },
+    {
+      "id": "dut-bachelor-of-engineering-technology-in-industrial-engineering",
+      "name": "Bachelor of Engineering Technology in Industrial Engineering",
+      "short": "Bachelor of Engineering Technology in Industrial Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematical Literacy is not accepted.",
+      "page": 92
+    },
+    {
+      "id": "dut-bachelor-of-engineering-technology-in-mechanical-engineering",
+      "name": "Bachelor of Engineering Technology in Mechanical Engineering",
+      "short": "Bachelor of Engineering Technology in Mechanical Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematical Literacy is not accepted.",
+      "page": 94
+    },
+    {
+      "id": "dut-bachelor-of-engineering-technology-in-power-engineering",
+      "name": "Bachelor of Engineering Technology in Power Engineering",
+      "short": "Bachelor of Engineering Technology in Power Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematical Literacy is not accepted.",
+      "page": 96
+    },
+    {
+      "id": "dut-bachelor-of-the-built-environment-in-architecture",
+      "name": "Bachelor of the Built Environment in Architecture",
+      "short": "Bachelor of the Built Environment in Architecture",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "The top 300 applicants write a selection test. Mathematical Literacy is not accepted.",
+      "page": 99
+    },
+    {
+      "id": "dut-bachelor-of-the-built-environment-in-construction-studies",
+      "name": "Bachelor of the Built Environment in Construction Studies",
+      "short": "Bachelor of the Built Environment in Construction Studies",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 100
+    },
+    {
+      "id": "dut-bachelor-of-the-built-environment-in-geomatics",
+      "name": "Bachelor of the Built Environment in Geomatics",
+      "short": "Bachelor of the Built Environment in Geomatics",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 102
+    },
+    {
+      "id": "dut-bachelor-of-the-built-environment-in-urban-and-regional-planning",
+      "name": "Bachelor of the Built Environment in Urban and Regional Planning",
+      "short": "Bachelor of the Built Environment in Urban and Regional Planning",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "History",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "History",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Needs two of Geography, History, Life Sciences, Physical Sciences at level 4.",
+      "page": 104
+    },
+    {
+      "id": "dut-diploma-in-engineering-technology-in-civil-engineering",
+      "name": "Diploma in Engineering Technology in Civil Engineering",
+      "short": "Diploma in Engineering Technology in Civil Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 106
+    },
+    {
+      "id": "dut-diploma-in-the-built-environment-in-construction-studies",
+      "name": "Diploma in the Built Environment in Construction Studies",
+      "short": "Diploma in the Built Environment in Construction Studies",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 108
+    },
+    {
+      "id": "dut-diploma-in-pulp-and-paper-technology",
+      "name": "Diploma in Pulp and Paper Technology",
+      "short": "Diploma in Pulp and Paper Technology",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 110
+    },
+    {
+      "id": "dut-bachelor-of-child-and-youth-care",
+      "name": "Bachelor of Child and Youth Care",
+      "short": "Bachelor of Child and Youth Care",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 114
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-chiropractic",
+      "name": "Bachelor of Health Sciences in Chiropractic",
+      "short": "Bachelor of Health Sciences in Chiropractic",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 116
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-clinical-technology",
+      "name": "Bachelor of Health Sciences in Clinical Technology",
+      "short": "Bachelor of Health Sciences in Clinical Technology",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 118
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-emergency-medical-care-and-rescue",
+      "name": "Bachelor of Health Sciences in Emergency Medical Care and Rescue",
+      "short": "Bachelor of Health Sciences in Emergency Medical Care and Rescue",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 120
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-environmental-health",
+      "name": "Bachelor of Health Sciences in Environmental Health",
+      "short": "Bachelor of Health Sciences in Environmental Health",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 121
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-homoeopathy",
+      "name": "Bachelor of Health Sciences in Homoeopathy",
+      "short": "Bachelor of Health Sciences in Homoeopathy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 123
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-medical-laboratory-science",
+      "name": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "short": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 125
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-medical-orthotics-and-prosthetics",
+      "name": "Bachelor of Health Sciences in Medical Orthotics and Prosthetics",
+      "short": "Bachelor of Health Sciences in Medical Orthotics and Prosthetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Also includes an interview and placement test.",
+      "page": 127
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-diagnostic-radiography",
+      "name": "Bachelor of Health Sciences in Diagnostic Radiography",
+      "short": "Bachelor of Health Sciences in Diagnostic Radiography",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 129
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-diagnostic-sonography",
+      "name": "Bachelor of Health Sciences in Diagnostic Sonography",
+      "short": "Bachelor of Health Sciences in Diagnostic Sonography",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 129
+    },
+    {
+      "id": "dut-bachelor-of-health-sciences-in-radiotherapy",
+      "name": "Bachelor of Health Sciences in Radiotherapy",
+      "short": "Bachelor of Health Sciences in Radiotherapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 129
+    },
+    {
+      "id": "dut-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Printed as Mathematics (4) OR Mathematical Literacy (6) OR Physical Science (4) - confirm with DUT.",
+      "page": 133
+    },
+    {
+      "id": "dut-diploma-in-somatology",
+      "name": "Diploma in Somatology",
+      "short": "Diploma in Somatology",
+      "type": "diploma",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 135
+    },
+    {
+      "id": "dut-diploma-in-somatology-extended-curriculum-programme",
+      "name": "Diploma in Somatology (Extended Curriculum Programme)",
+      "short": "Diploma in Somatology (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 135
+    },
+    {
+      "id": "dut-higher-certificate-in-dental-assisting",
+      "name": "Higher Certificate in Dental Assisting",
+      "short": "Higher Certificate in Dental Assisting",
+      "type": "higher-certificate",
+      "faculty": "Health Sciences",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 137
+    },
+    {
+      "id": "dut-diploma-in-catering-management",
+      "name": "Diploma in Catering Management",
+      "short": "Diploma in Catering Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Accounting is compulsory.",
+      "page": 140
+    },
+    {
+      "id": "dut-diploma-in-ecotourism-management",
+      "name": "Diploma in Ecotourism Management",
+      "short": "Diploma in Ecotourism Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 142
+    },
+    {
+      "id": "dut-diploma-in-hospitality-management",
+      "name": "Diploma in Hospitality Management",
+      "short": "Diploma in Hospitality Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 144
+    },
+    {
+      "id": "dut-diploma-in-management-sciences-business-administration",
+      "name": "Diploma in Management Sciences: Business Administration",
+      "short": "Diploma in Management Sciences: Business Administration",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 145
+    },
+    {
+      "id": "dut-diploma-in-management-sciences-business-law",
+      "name": "Diploma in Management Sciences: Business Law",
+      "short": "Diploma in Management Sciences: Business Law",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 147
+    },
+    {
+      "id": "dut-diploma-in-management-sciences-human-resources-management",
+      "name": "Diploma in Management Sciences: Human Resources Management",
+      "short": "Diploma in Management Sciences: Human Resources Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 149
+    },
+    {
+      "id": "dut-diploma-in-management-sciences-marketing",
+      "name": "Diploma in Management Sciences: Marketing",
+      "short": "Diploma in Management Sciences: Marketing",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 151
+    },
+    {
+      "id": "dut-diploma-in-management-sciences-operations-management",
+      "name": "Diploma in Management Sciences: Operations Management",
+      "short": "Diploma in Management Sciences: Operations Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 153
+    },
+    {
+      "id": "dut-diploma-in-management-sciences-public-relations-and-communication-management",
+      "name": "Diploma in Management Sciences: Public Relations and Communication Management",
+      "short": "Diploma in Management Sciences: Public Relations and Communication Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 155
+    },
+    {
+      "id": "dut-diploma-in-public-administration",
+      "name": "Diploma in Public Administration",
+      "short": "Diploma in Public Administration",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 159
+    },
+    {
+      "id": "dut-diploma-in-tourism",
+      "name": "Diploma in Tourism",
+      "short": "Diploma in Tourism",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Durban"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 162
+    }
+  ]
+}

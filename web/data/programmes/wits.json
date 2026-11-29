@@ -1,0 +1,2614 @@
+{
+  "university": "wits",
+  "intake": 2027,
+  "apsRule": "wits",
+  "source": {
+    "title": "Wits course finder (undergraduate entry requirements)",
+    "url": "https://www.wits.ac.za/undergraduate/academic-programmes/",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "wits-bachelor-of-accounting-science",
+      "name": "Bachelor of Accounting Science",
+      "short": "Bachelor of Accounting Science",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 44,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 39-43 with English 6 and Maths 6.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/accounting-science-baccsc/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-accounting",
+      "name": "Bachelor of Commerce (Accounting)",
+      "short": "Bachelor of Commerce (Accounting)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-37 with English 6 and Maths 6.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/accounting/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-financial-sciences",
+      "name": "Bachelor of Commerce (Financial Sciences)",
+      "short": "Bachelor of Commerce (Financial Sciences)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 39-41 with English 5 and Maths 7.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/bcom-financial-sciences/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-general",
+      "name": "Bachelor of Commerce (General)",
+      "short": "Bachelor of Commerce (General)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-37 with English 6 and Maths 6.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/bcom/"
+    },
+    {
+      "id": "wits-bachelor-of-economic-science",
+      "name": "Bachelor of Economic Science",
+      "short": "Bachelor of Economic Science",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 39-41 with English 5 and Maths 7.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/economic-science/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-economics",
+      "name": "Bachelor of Commerce (Economics)",
+      "short": "Bachelor of Commerce (Economics)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-37.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/economics/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-finance",
+      "name": "Bachelor of Commerce (Finance)",
+      "short": "Bachelor of Commerce (Finance)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-37.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/finance/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-human-resource-management",
+      "name": "Bachelor of Commerce (Human Resource Management)",
+      "short": "Bachelor of Commerce (Human Resource Management)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-37.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/human-resource-management/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-information-systems",
+      "name": "Bachelor of Commerce (Information Systems)",
+      "short": "Bachelor of Commerce (Information Systems)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-37.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/information-systems/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-law",
+      "name": "Bachelor of Commerce (Law)",
+      "short": "Bachelor of Commerce (Law)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-42 with English 6 and Maths 6.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/law/"
+    },
+    {
+      "id": "wits-bachelor-of-laws-llb-four-year-stream",
+      "name": "Bachelor of Laws (LLB, four-year stream)",
+      "short": "Bachelor of Laws (LLB, four-year stream)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 46,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 46,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 40-45 with English 6 and Maths 5 or Maths Literacy 6.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/llb-law/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-management",
+      "name": "Bachelor of Commerce (Management)",
+      "short": "Bachelor of Commerce (Management)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-37.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/management/"
+    },
+    {
+      "id": "wits-bachelor-of-commerce-politics-philosophy-and-economics",
+      "name": "Bachelor of Commerce (Politics, Philosophy and Economics)",
+      "short": "Bachelor of Commerce (Politics, Philosophy and Economics)",
+      "type": "degree",
+      "faculty": "Commerce, Law and Management",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 35-37.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/clm/ppe/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-aeronautical",
+      "name": "Bachelor of Science in Engineering (Aeronautical)",
+      "short": "Bachelor of Science in Engineering (Aeronautical)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/aeronautical-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-biomedical",
+      "name": "Bachelor of Science in Engineering (Biomedical)",
+      "short": "Bachelor of Science in Engineering (Biomedical)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/biomedical-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-chemical",
+      "name": "Bachelor of Science in Engineering (Chemical)",
+      "short": "Bachelor of Science in Engineering (Chemical)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/chemical-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-civil",
+      "name": "Bachelor of Science in Engineering (Civil)",
+      "short": "Bachelor of Science in Engineering (Civil)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/civil-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-electrical",
+      "name": "Bachelor of Science in Engineering (Electrical)",
+      "short": "Bachelor of Science in Engineering (Electrical)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Common first year for all engineering degrees - same entry requirements as the other BSc(Eng) programmes.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/electrical-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-industrial",
+      "name": "Bachelor of Science in Engineering (Industrial)",
+      "short": "Bachelor of Science in Engineering (Industrial)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/industrial-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-information",
+      "name": "Bachelor of Science in Engineering (Information)",
+      "short": "Bachelor of Science in Engineering (Information)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/information-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-mechanical",
+      "name": "Bachelor of Science in Engineering (Mechanical)",
+      "short": "Bachelor of Science in Engineering (Mechanical)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/mechanical-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-metallurgy-and-materials",
+      "name": "Bachelor of Science in Engineering (Metallurgy and Materials)",
+      "short": "Bachelor of Science in Engineering (Metallurgy and Materials)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/metallurgy-and-materials-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-engineering-mining",
+      "name": "Bachelor of Science in Engineering (Mining)",
+      "short": "Bachelor of Science in Engineering (Mining)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: English, Maths and Physical Sciences at level 5; level 6 gives a better chance.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/mining-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-construction-studies",
+      "name": "Bachelor of Science in Construction Studies",
+      "short": "Bachelor of Science in Construction Studies",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-35.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/construction-studies/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-property-studies",
+      "name": "Bachelor of Science in Property Studies",
+      "short": "Bachelor of Science in Property Studies",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-35.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/property-studies/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-urban-and-regional-planning",
+      "name": "Bachelor of Science in Urban and Regional Planning",
+      "short": "Bachelor of Science in Urban and Regional Planning",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-35.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/urban-and-regional-planning/"
+    },
+    {
+      "id": "wits-bachelor-of-architectural-studies",
+      "name": "Bachelor of Architectural Studies",
+      "short": "Bachelor of Architectural Studies",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": []
+        }
+      ],
+      "note": "Selection by written and graphic exercise, interview and Wits APS - see the programme page for minimums.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/ebe/architectural-studies/"
+    },
+    {
+      "id": "wits-bachelor-of-health-sciences-biokinetics",
+      "name": "Bachelor of Health Sciences (Biokinetics)",
+      "short": "Bachelor of Health Sciences (Biokinetics)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/biokinetics/"
+    },
+    {
+      "id": "wits-bachelor-of-health-sciences-biomedical-sciences",
+      "name": "Bachelor of Health Sciences (Biomedical Sciences)",
+      "short": "Bachelor of Health Sciences (Biomedical Sciences)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/biomedical-sciences/"
+    },
+    {
+      "id": "wits-bachelor-of-clinical-medical-practice",
+      "name": "Bachelor of Clinical Medical Practice",
+      "short": "Bachelor of Clinical Medical Practice",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/clinical-medical-practice/"
+    },
+    {
+      "id": "wits-bachelor-of-dental-science",
+      "name": "Bachelor of Dental Science",
+      "short": "Bachelor of Dental Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 5,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/dental-science/"
+    },
+    {
+      "id": "wits-bachelor-of-health-sciences-health-systems-science",
+      "name": "Bachelor of Health Sciences (Health Systems Science)",
+      "short": "Bachelor of Health Sciences (Health Systems Science)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/health-systems-science/"
+    },
+    {
+      "id": "wits-bachelor-of-medicine-and-bachelor-of-surgery-mbbch",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBBCh)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBBCh)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 6,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/medicine-and-surgery/"
+    },
+    {
+      "id": "wits-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/nursing/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-occupational-therapy",
+      "name": "Bachelor of Science in Occupational Therapy",
+      "short": "Bachelor of Science in Occupational Therapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/occupational-therapy/"
+    },
+    {
+      "id": "wits-bachelor-of-oral-health-sciences",
+      "name": "Bachelor of Oral Health Sciences",
+      "short": "Bachelor of Oral Health Sciences",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/oral-health-sciences/"
+    },
+    {
+      "id": "wits-bachelor-of-pharmacy",
+      "name": "Bachelor of Pharmacy",
+      "short": "Bachelor of Pharmacy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/pharmacy/"
+    },
+    {
+      "id": "wits-bachelor-of-science-in-physiotherapy",
+      "name": "Bachelor of Science in Physiotherapy",
+      "short": "Bachelor of Science in Physiotherapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Parktown"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Health Sciences ranks applicants by a Composite Index (matric results, NBTs and more), not APS. Closes 30 June 2026.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/health/physiotherapy/"
+    },
+    {
+      "id": "wits-bachelor-of-arts-in-audiology",
+      "name": "Bachelor of Arts in Audiology",
+      "short": "Bachelor of Arts in Audiology",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-33.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/audiology/"
+    },
+    {
+      "id": "wits-bachelor-of-arts",
+      "name": "Bachelor of Arts",
+      "short": "Bachelor of Arts",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-35.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/ba/"
+    },
+    {
+      "id": "wits-bachelor-of-education-foundation-phase-teaching",
+      "name": "Bachelor of Education (Foundation Phase Teaching)",
+      "short": "Bachelor of Education (Foundation Phase Teaching)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 31-36.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/bed-foundation-phase-teaching/"
+    },
+    {
+      "id": "wits-bachelor-of-education-intermediate-phase-teaching",
+      "name": "Bachelor of Education (Intermediate Phase Teaching)",
+      "short": "Bachelor of Education (Intermediate Phase Teaching)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 31-36.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/bed-intermediate-phase-teaching/"
+    },
+    {
+      "id": "wits-bachelor-of-education-senior-phase-and-fet-teaching",
+      "name": "Bachelor of Education (Senior Phase and FET Teaching)",
+      "short": "Bachelor of Education (Senior Phase and FET Teaching)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 31-36.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/bed-senior-phase-teaching/"
+    },
+    {
+      "id": "wits-bachelor-of-arts-in-digital-arts",
+      "name": "Bachelor of Arts in Digital Arts",
+      "short": "Bachelor of Arts in Digital Arts",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-35.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/digital-arts/"
+    },
+    {
+      "id": "wits-bachelor-of-arts-in-film-and-television",
+      "name": "Bachelor of Arts in Film and Television",
+      "short": "Bachelor of Arts in Film and Television",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-33.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/film-and-television/"
+    },
+    {
+      "id": "wits-bachelor-of-arts-in-fine-arts",
+      "name": "Bachelor of Arts in Fine Arts",
+      "short": "Bachelor of Arts in Fine Arts",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-33. Portfolio required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/fine-arts/"
+    },
+    {
+      "id": "wits-bachelor-of-music",
+      "name": "Bachelor of Music",
+      "short": "Bachelor of Music",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-33. Audition required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/music/"
+    },
+    {
+      "id": "wits-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 34-35.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/social-work/"
+    },
+    {
+      "id": "wits-bachelor-of-arts-in-speech-language-pathology",
+      "name": "Bachelor of Arts in Speech-Language Pathology",
+      "short": "Bachelor of Arts in Speech-Language Pathology",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-33.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/speech-language-pathology/"
+    },
+    {
+      "id": "wits-bachelor-of-arts-in-theatre-and-performance",
+      "name": "Bachelor of Arts in Theatre and Performance",
+      "short": "Bachelor of Arts in Theatre and Performance",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 30-33.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/humanities/theatre-and-performance/"
+    },
+    {
+      "id": "wits-bachelor-of-science-actuarial-science",
+      "name": "Bachelor of Science (Actuarial Science)",
+      "short": "Bachelor of Science (Actuarial Science)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 44,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 44+ with English 6, Maths 7 and Physical Sciences 7. All Science applicants write the NBTs.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/actuarial-science/"
+    },
+    {
+      "id": "wits-bachelor-of-science-applied-bioinformatics",
+      "name": "Bachelor of Science (Applied Bioinformatics)",
+      "short": "Bachelor of Science (Applied Bioinformatics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-42. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/applied-bioinformatics/"
+    },
+    {
+      "id": "wits-bachelor-of-science-astronomy-and-astrophysics",
+      "name": "Bachelor of Science (Astronomy and Astrophysics)",
+      "short": "Bachelor of Science (Astronomy and Astrophysics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/astronomy-and-astrophysics/"
+    },
+    {
+      "id": "wits-bachelor-of-science-biochemistry-and-cell-biology",
+      "name": "Bachelor of Science (Biochemistry and Cell Biology)",
+      "short": "Bachelor of Science (Biochemistry and Cell Biology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-42. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/biochemistry-and-cell-biology/"
+    },
+    {
+      "id": "wits-bachelor-of-science-biodiversity",
+      "name": "Bachelor of Science (Biodiversity)",
+      "short": "Bachelor of Science (Biodiversity)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-42. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/biodiversity/"
+    },
+    {
+      "id": "wits-bachelor-of-science-chemistry-with-chemical-engineering",
+      "name": "Bachelor of Science (Chemistry with Chemical Engineering)",
+      "short": "Bachelor of Science (Chemistry with Chemical Engineering)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 40-42. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/chemistry-with-chemical-engineering/"
+    },
+    {
+      "id": "wits-bachelor-of-science-chemistry",
+      "name": "Bachelor of Science (Chemistry)",
+      "short": "Bachelor of Science (Chemistry)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 40-41. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/chemistry/"
+    },
+    {
+      "id": "wits-bachelor-of-science-computational-and-applied-mathematics",
+      "name": "Bachelor of Science (Computational and Applied Mathematics)",
+      "short": "Bachelor of Science (Computational and Applied Mathematics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 44,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-43. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/computational-and-applied-mathematics/"
+    },
+    {
+      "id": "wits-bachelor-of-science-computer-science",
+      "name": "Bachelor of Science (Computer Science)",
+      "short": "Bachelor of Science (Computer Science)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 44,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-43. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/computer-science/"
+    },
+    {
+      "id": "wits-bachelor-of-science-applied-ecology-and-global-change",
+      "name": "Bachelor of Science (Applied Ecology and Global Change)",
+      "short": "Bachelor of Science (Applied Ecology and Global Change)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-42. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/ecology-and-conservation/"
+    },
+    {
+      "id": "wits-bachelor-of-science-environmental-studies",
+      "name": "Bachelor of Science (Environmental Studies)",
+      "short": "Bachelor of Science (Environmental Studies)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 40-41. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/environmental-studies/"
+    },
+    {
+      "id": "wits-bachelor-of-science-genetics-and-developmental-biology",
+      "name": "Bachelor of Science (Genetics and Developmental Biology)",
+      "short": "Bachelor of Science (Genetics and Developmental Biology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-42. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/genetics-and-developmental-biology/"
+    },
+    {
+      "id": "wits-bachelor-of-science-geographical-and-archaeological-sciences",
+      "name": "Bachelor of Science (Geographical and Archaeological Sciences)",
+      "short": "Bachelor of Science (Geographical and Archaeological Sciences)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 40-41. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/geographical-and-archaeological-sciences/"
+    },
+    {
+      "id": "wits-bachelor-of-science-geological-sciences",
+      "name": "Bachelor of Science (Geological Sciences)",
+      "short": "Bachelor of Science (Geological Sciences)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 40-41. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/geological-sciences/"
+    },
+    {
+      "id": "wits-bachelor-of-science-geospatial-sciences",
+      "name": "Bachelor of Science (Geospatial Sciences)",
+      "short": "Bachelor of Science (Geospatial Sciences)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 40-41. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/geospatial-sciences/"
+    },
+    {
+      "id": "wits-bachelor-of-science-mathematical-sciences",
+      "name": "Bachelor of Science (Mathematical Sciences)",
+      "short": "Bachelor of Science (Mathematical Sciences)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 44,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "note": "NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/mathematical-sciences/"
+    },
+    {
+      "id": "wits-bachelor-of-science-microbiology-and-biotechnology",
+      "name": "Bachelor of Science (Microbiology and Biotechnology)",
+      "short": "Bachelor of Science (Microbiology and Biotechnology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-42. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/microbiology-and-biotechnology/"
+    },
+    {
+      "id": "wits-bachelor-of-science-organismal-biology",
+      "name": "Bachelor of Science (Organismal Biology)",
+      "short": "Bachelor of Science (Organismal Biology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 43,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 41-42. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/organismal-biology/"
+    },
+    {
+      "id": "wits-bachelor-of-science-physics",
+      "name": "Bachelor of Science (Physics)",
+      "short": "Bachelor of Science (Physics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Braamfontein"
+      ],
+      "routes": [
+        {
+          "aps": 42,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Waitlist: APS 40-41. NBTs required.",
+      "page": null,
+      "sourceUrl": "https://www.wits.ac.za/course-finder/undergraduate/science/physics/"
+    }
+  ]
+}

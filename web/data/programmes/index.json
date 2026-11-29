@@ -1,0 +1,160 @@
+[
+  {
+    "university": "tut",
+    "file": "tut.json",
+    "intake": 2027,
+    "coverage": "All first-year programmes from the official 2027 First Year Course Information brochure"
+  },
+  {
+    "university": "mut",
+    "file": "mut.json",
+    "intake": 2027,
+    "coverage": "All first-year programmes in the MUT Undergraduate Prospectus (May 2026), incl. engineering access courses"
+  },
+  {
+    "university": "dut",
+    "file": "dut.json",
+    "intake": 2027,
+    "coverage": "All undergraduate programmes in DUT Study Opportunities 2027, incl. extended programmes and the Accounting Bridging Course"
+  },
+  {
+    "university": "vut",
+    "file": "vut.json",
+    "intake": 2027,
+    "coverage": "Programmes and minimum requirements listed on VUT faculty pages"
+  },
+  {
+    "university": "cput",
+    "file": "cput.json",
+    "intake": 2027,
+    "partial": true,
+    "coverage": "Partial: CPUT programmes whose requirements are published as text in the online prospectus"
+  },
+  {
+    "university": "cut",
+    "file": "cut.json",
+    "intake": 2027,
+    "partial": true,
+    "coverage": "Partial: CUT programmes whose requirements are published on cut.ac.za"
+  },
+  {
+    "university": "univen",
+    "file": "univen.json",
+    "intake": 2027,
+    "coverage": "All undergraduate programmes in the Univen 2027 prospectus"
+  },
+  {
+    "university": "su",
+    "file": "su.json",
+    "intake": 2027,
+    "coverage": "Programmes in the Stellenbosch 2027 NSC/IEB admissions booklet (selection uses the NSC average)"
+  },
+  {
+    "university": "ufs",
+    "file": "ufs.json",
+    "intake": 2027,
+    "coverage": "All first-year programmes in the UFS 2027 prospectus (BSc majors grouped by application code)"
+  },
+  {
+    "university": "uct",
+    "file": "uct.json",
+    "intake": 2027,
+    "coverage": "UCT 2027 prospectus: programme groups with their Band A (guaranteed admission) scores"
+  },
+  {
+    "university": "up",
+    "file": "up.json",
+    "intake": 2027,
+    "coverage": "All programmes in UP's 2027 application requirements tables"
+  },
+  {
+    "university": "wits",
+    "file": "wits.json",
+    "intake": 2027,
+    "coverage": "All full-time programmes on the Wits course finder"
+  },
+  {
+    "university": "nwu",
+    "file": "nwu.json",
+    "intake": 2027,
+    "coverage": "NWU 2027 undergraduate study pages (all campuses)"
+  },
+  {
+    "university": "nmu",
+    "file": "nmu.json",
+    "intake": 2027,
+    "coverage": "All first-year programmes in the NMU 2027 Undergraduate Guide (Gqeberha and George)"
+  },
+  {
+    "university": "wsu",
+    "file": "wsu.json",
+    "intake": 2027,
+    "coverage": "All programmes in the WSU 2027 admission requirements brochure"
+  },
+  {
+    "university": "ru",
+    "file": "ru.json",
+    "intake": 2027,
+    "coverage": "All undergraduate degrees in the Rhodes RU READY prospectus (March 2026)"
+  },
+  {
+    "university": "ump",
+    "file": "ump.json",
+    "intake": 2027,
+    "coverage": "UMP undergraduate programme pages (Mbombela and Siyabuswa)"
+  },
+  {
+    "university": "ul",
+    "file": "ul.json",
+    "intake": 2027,
+    "coverage": "All programmes in the University of Limpopo Undergraduate Prospectus 2027"
+  },
+  {
+    "university": "ukzn",
+    "file": "ukzn.json",
+    "intake": 2027,
+    "coverage": "All programmes in the UKZN 2027 undergraduate prospectus (final)"
+  },
+  {
+    "university": "unisa",
+    "file": "unisa.json",
+    "intake": 2027,
+    "coverage": "All entry-level qualifications (higher certificates, diplomas, degrees) from each UNISA qualification page; BA major combinations grouped; Diploma in Explosives Management left out (employer pre-approval)"
+  },
+  {
+    "university": "ufh",
+    "file": "ufh.json",
+    "intake": 2027,
+    "coverage": "All undergraduate courses on UFH's live course pages (no 2027 prospectus PDF published); same course on both campuses merged"
+  },
+  {
+    "university": "smu",
+    "file": "smu.json",
+    "intake": 2027,
+    "coverage": "All undergraduate programmes for school leavers in the SMU Prospectus 2026/2027 Booklet (Higher Certificate in Vaccinology left out - for qualified health workers only)"
+  },
+  {
+    "university": "uj",
+    "file": "uj.json",
+    "intake": 2027,
+    "coverage": "All NSC first-year programmes in the UJ 2027 Undergraduate Prospectus (degrees, extended degrees, diplomas, extended diplomas and online programmes)"
+  },
+  {
+    "university": "uwc",
+    "file": "uwc.json",
+    "intake": 2027,
+    "coverage": "All programmes in the UWC Admissions Criteria for 2027 brochure (UWC points from UWC's own points table and online calculator)"
+  },
+  {
+    "university": "spu",
+    "file": "spu.json",
+    "intake": 2026,
+    "coverage": "All first-year programmes in SPU's 2026 Undergraduate Prospectus (2027 not yet published). APS shown as a note - SPU does not say how many subjects its points use."
+  },
+  {
+    "university": "unizulu",
+    "file": "unizulu.json",
+    "intake": 2026,
+    "coverage": "All first-year programmes in the UNIZULU 2026 undergraduate brochure (2027 not yet published)"
+  }
+]

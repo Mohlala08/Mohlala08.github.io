@@ -1,0 +1,2132 @@
+{
+  "university": "vut",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "VUT admission requirements (vut.ac.za faculty programme pages)",
+    "url": "https://vut.ac.za/admission-requirements/",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "vut-diploma-in-analytical-chemistry",
+      "name": "Diploma in Analytical Chemistry",
+      "short": "Diploma in Analytical Chemistry",
+      "type": "diploma",
+      "faculty": "Applied and Computer Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/applied-and-computer-sciences-programme/"
+    },
+    {
+      "id": "vut-diploma-in-biotechnology",
+      "name": "Diploma in Biotechnology",
+      "short": "Diploma in Biotechnology",
+      "type": "diploma",
+      "faculty": "Applied and Computer Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/applied-and-computer-sciences-programme/"
+    },
+    {
+      "id": "vut-diploma-in-agricultural-management",
+      "name": "Diploma in Agricultural Management",
+      "short": "Diploma in Agricultural Management",
+      "type": "diploma",
+      "faculty": "Applied and Computer Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Business Studies",
+        "Economics",
+        "Geography"
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/applied-and-computer-sciences-programme/"
+    },
+    {
+      "id": "vut-diploma-in-environmental-science",
+      "name": "Diploma in Environmental Science",
+      "short": "Diploma in Environmental Science",
+      "type": "diploma",
+      "faculty": "Applied and Computer Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/applied-and-computer-sciences-programme/"
+    },
+    {
+      "id": "vut-diploma-in-information-technology",
+      "name": "Diploma in Information Technology",
+      "short": "Diploma in Information Technology",
+      "type": "diploma",
+      "faculty": "Applied and Computer Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/applied-and-computer-sciences-programme/"
+    },
+    {
+      "id": "vut-diploma-in-information-technology-extended-programme",
+      "name": "Diploma in Information Technology (Extended Programme)",
+      "short": "Diploma in Information Technology (Extended Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied and Computer Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/applied-and-computer-sciences-programme/"
+    },
+    {
+      "id": "vut-diploma-in-non-destructive-testing",
+      "name": "Diploma in Non-Destructive Testing",
+      "short": "Diploma in Non-Destructive Testing",
+      "type": "diploma",
+      "faculty": "Applied and Computer Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/applied-and-computer-sciences-programme/"
+    },
+    {
+      "id": "vut-bachelor-of-health-sciences-in-medical-laboratory-science",
+      "name": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "short": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "type": "degree",
+      "faculty": "Applied and Computer Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "May need job-shadowing experience and placement testing.",
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/applied-and-computer-sciences-programme/"
+    },
+    {
+      "id": "vut-diploma-in-chemical-engineering",
+      "name": "Diploma in Chemical Engineering",
+      "short": "Diploma in Chemical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-civil-engineering",
+      "name": "Diploma in Civil Engineering",
+      "short": "Diploma in Civil Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-industrial-engineering",
+      "name": "Diploma in Industrial Engineering",
+      "short": "Diploma in Industrial Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-mechanical-engineering",
+      "name": "Diploma in Mechanical Engineering",
+      "short": "Diploma in Mechanical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-metallurgical-engineering",
+      "name": "Diploma in Metallurgical Engineering",
+      "short": "Diploma in Metallurgical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-electronic-engineering",
+      "name": "Diploma in Electronic Engineering",
+      "short": "Diploma in Electronic Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-power-engineering",
+      "name": "Diploma in Power Engineering",
+      "short": "Diploma in Power Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-process-control-engineering",
+      "name": "Diploma in Process Control Engineering",
+      "short": "Diploma in Process Control Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-computer-systems-engineering",
+      "name": "Diploma in Computer Systems Engineering",
+      "short": "Diploma in Computer Systems Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-operations-management",
+      "name": "Diploma in Operations Management",
+      "short": "Diploma in Operations Management",
+      "type": "diploma",
+      "faculty": "Engineering and Technology",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-engineering-extended-programme",
+      "name": "Diploma in Engineering (Extended Programme)",
+      "short": "Diploma in Engineering (Extended Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering and Technology",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "4-year extended engineering diplomas - ask VUT which disciplines are offered on the extended programme.",
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/engineering-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-fashion",
+      "name": "Diploma in Fashion",
+      "short": "Diploma in Fashion",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Also requires a practical interview and portfolio.",
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-photography",
+      "name": "Diploma in Photography",
+      "short": "Diploma in Photography",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Also requires a practical interview and portfolio.",
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-graphic-design",
+      "name": "Diploma in Graphic Design",
+      "short": "Diploma in Graphic Design",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Also requires a practical interview and portfolio.",
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-fine-art",
+      "name": "Diploma in Fine Art",
+      "short": "Diploma in Fine Art",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Also requires a practical interview and portfolio.",
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-food-service-management",
+      "name": "Diploma in Food Service Management",
+      "short": "Diploma in Food Service Management",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Hospitality Studies",
+                "Tourism",
+                "Accounting",
+                "Business Studies",
+                "Consumer Studies"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Hospitality Studies",
+                "Tourism",
+                "Accounting",
+                "Business Studies",
+                "Consumer Studies"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-tourism-management",
+      "name": "Diploma in Tourism Management",
+      "short": "Diploma in Tourism Management",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Tourism",
+                "Geography",
+                "Business Studies",
+                "History"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Tourism",
+                "Geography",
+                "Business Studies",
+                "History"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-public-relations-management",
+      "name": "Diploma in Public Relations Management",
+      "short": "Diploma in Public Relations Management",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-ecotourism-management",
+      "name": "Diploma in Ecotourism Management",
+      "short": "Diploma in Ecotourism Management",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-legal-assistance",
+      "name": "Diploma in Legal Assistance",
+      "short": "Diploma in Legal Assistance",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-labour-law",
+      "name": "Diploma in Labour Law",
+      "short": "Diploma in Labour Law",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-safety-management",
+      "name": "Diploma in Safety Management",
+      "short": "Diploma in Safety Management",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-policing",
+      "name": "Diploma in Policing",
+      "short": "Diploma in Policing",
+      "type": "diploma",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-bachelor-of-education-in-senior-phase-and-fet-teaching",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching",
+      "type": "degree",
+      "faculty": "Human Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "The language requirement is the language of teaching and learning (level 4).",
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-bachelor-of-communication-studies",
+      "name": "Bachelor of Communication Studies",
+      "short": "Bachelor of Communication Studies",
+      "type": "degree",
+      "faculty": "Human Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/human-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-financial-information-systems",
+      "name": "Diploma in Financial Information Systems",
+      "short": "Diploma in Financial Information Systems",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/management-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-cost-and-management-accounting",
+      "name": "Diploma in Cost and Management Accounting",
+      "short": "Diploma in Cost and Management Accounting",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/management-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-internal-auditing",
+      "name": "Diploma in Internal Auditing",
+      "short": "Diploma in Internal Auditing",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/management-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-human-resources-management",
+      "name": "Diploma in Human Resources Management",
+      "short": "Diploma in Human Resources Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/management-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-logistics-and-supply-chain-management",
+      "name": "Diploma in Logistics and Supply Chain Management",
+      "short": "Diploma in Logistics and Supply Chain Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/management-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-marketing",
+      "name": "Diploma in Marketing",
+      "short": "Diploma in Marketing",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/management-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-retail-business-management",
+      "name": "Diploma in Retail Business Management",
+      "short": "Diploma in Retail Business Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/management-sciences-programmes-vaal-university-of-technology/"
+    },
+    {
+      "id": "vut-diploma-in-sport-management",
+      "name": "Diploma in Sport Management",
+      "short": "Diploma in Sport Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Vanderbijlpark"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://vut.ac.za/management-sciences-programmes-vaal-university-of-technology/"
+    }
+  ]
+}

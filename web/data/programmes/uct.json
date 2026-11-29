@@ -1,0 +1,976 @@
+{
+  "university": "uct",
+  "intake": 2027,
+  "apsRule": "uct",
+  "source": {
+    "title": "UCT 2027 Undergraduate Prospectus",
+    "url": "https://uct.ac.za/media/685611",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "uct-bachelor-of-business-science-bachelor-of-commerce-most-specialisations",
+      "name": "Bachelor of Commerce (most specialisations)",
+      "short": "Bachelor of Business Science / Bachelor of Commerce (most specialisations)",
+      "type": "degree",
+      "faculty": "Commerce",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 435,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 435+ guaranteed. Band B: WPS 470+. Band C (redress, Education Development Unit): FPS 430-434. NBT AL and QL at Upper Intermediate. BBusSc is 4 years.",
+      "page": 27
+    },
+    {
+      "id": "uct-bachelor-of-business-science-bachelor-of-commerce-computer-science-statistics-and-data-science",
+      "name": "Bachelor of Commerce (Computer Science, Statistics and Data Science)",
+      "short": "Bachelor of Business Science / Bachelor of Commerce (Computer Science, Statistics and Data Science)",
+      "type": "degree",
+      "faculty": "Commerce",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 435,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 435+ guaranteed. Band B: WPS 470+. Band C: FPS 430-434. NBT AL and QL at Upper Intermediate.",
+      "page": 28
+    },
+    {
+      "id": "uct-bachelor-of-business-science-bachelor-of-commerce-actuarial-science-quantitative-finance",
+      "name": "Bachelor of Commerce (Actuarial Science, Quantitative Finance)",
+      "short": "Bachelor of Business Science / Bachelor of Commerce (Actuarial Science, Quantitative Finance)",
+      "type": "degree",
+      "faculty": "Commerce",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 500,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 80
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 80,
+              "homeLanguageMinMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 500+ guaranteed. Band B: WPS 525+. Band C: FPS 475-479. English FAL candidates also need a Proficient NBT AL score.",
+      "page": 28
+    },
+    {
+      "id": "uct-bachelor-of-science-in-engineering-in-civil-engineering",
+      "name": "Bachelor of Science in Engineering in Civil Engineering",
+      "short": "Bachelor of Science in Engineering in Civil Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 500,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 80
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 500+. Band B: WPS 480+. Band C: FPS 420+.",
+      "page": 36
+    },
+    {
+      "id": "uct-bachelor-of-science-in-engineering-in-electrical-electrical-and-computer-or-mechatronics-engineering",
+      "name": "Bachelor of Science in Engineering in Electrical, Electrical and Computer, or Mechatronics Engineering",
+      "short": "Bachelor of Science in Engineering in Electrical, Electrical and Computer, or Mechatronics Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 500,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 80
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 75
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 500+. Band B: WPS 480+. Band C: FPS 420+.",
+      "page": 36
+    },
+    {
+      "id": "uct-bachelor-of-science-in-construction-studies",
+      "name": "Bachelor of Science in Construction Studies",
+      "short": "Bachelor of Science in Construction Studies",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 450,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 450+ (Band B: WPS 420+, Band C: FPS 390+). A second subject at 55-60% is also required - see prospectus.",
+      "page": 36
+    },
+    {
+      "id": "uct-bachelor-of-science-in-property-studies",
+      "name": "Bachelor of Science in Property Studies",
+      "short": "Bachelor of Science in Property Studies",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 450,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 450+. Band B: WPS 420+. Band C: FPS 390+.",
+      "page": 36
+    },
+    {
+      "id": "uct-bachelor-of-architectural-studies",
+      "name": "Bachelor of Architectural Studies",
+      "short": "Bachelor of Architectural Studies",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 450,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 450+ and a portfolio score of 75%+ (Band B: WPS 408+ and 68%; Band C: FPS 348+ and 50%). A second subject at 50% is also required - see prospectus.",
+      "page": 36
+    },
+    {
+      "id": "uct-bachelor-of-science-in-engineering-in-chemical-engineering",
+      "name": "Bachelor of Science in Engineering in Chemical Engineering",
+      "short": "Bachelor of Science in Engineering in Chemical Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 500,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 80
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 75
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 500+. Band B: WPS 480+ (Physical Sciences 70%). Band C: FPS 420+.",
+      "page": 37
+    },
+    {
+      "id": "uct-bachelor-of-science-in-engineering-in-mechanical-and-mechanical-and-mechatronic-engineering",
+      "name": "Bachelor of Science in Engineering in Mechanical, and Mechanical and Mechatronic Engineering",
+      "short": "Bachelor of Science in Engineering in Mechanical, and Mechanical and Mechatronic Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 500,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 80
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 75
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 500+. Band B: WPS 480+. Band C: FPS 420+.",
+      "page": 37
+    },
+    {
+      "id": "uct-bachelor-of-science-in-geomatics",
+      "name": "Bachelor of Science in Geomatics",
+      "short": "Bachelor of Science in Geomatics",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 450,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 75
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 450+. Band B: WPS 420+ (Maths 65%, Physical Sciences 60%). Band C: FPS 390+.",
+      "page": 37
+    },
+    {
+      "id": "uct-bachelor-of-medicine-and-bachelor-of-surgery-mbchb",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 6,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Observatory"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "UCT Health FPS includes your NBT scores (out of 900): Band A 810+, Band C 644+. Also 70% in your next three best subjects, and a sub-minimum APS of 450.",
+      "page": 43
+    },
+    {
+      "id": "uct-bachelor-of-science-in-physiotherapy",
+      "name": "Bachelor of Science in Physiotherapy",
+      "short": "Bachelor of Science in Physiotherapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Observatory"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Health FPS (includes NBT): Band A 730+. Also 60% in your next three best subjects; sub-minimum APS 360.",
+      "page": 43
+    },
+    {
+      "id": "uct-bachelor-of-science-in-occupational-therapy",
+      "name": "Bachelor of Science in Occupational Therapy",
+      "short": "Bachelor of Science in Occupational Therapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Observatory"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Health FPS (includes NBT): Band A 730+. Also 60% in your next three best subjects; sub-minimum APS 340.",
+      "page": 44
+    },
+    {
+      "id": "uct-bachelor-of-science-in-audiology",
+      "name": "Bachelor of Science in Audiology",
+      "short": "Bachelor of Science in Audiology",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Observatory"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Health FPS (includes NBT): Band A 720+. Also 60% in your next three best subjects; sub-minimum APS 340.",
+      "page": 44
+    },
+    {
+      "id": "uct-bachelor-of-science-in-speech-language-pathology",
+      "name": "Bachelor of Science in Speech-Language Pathology",
+      "short": "Bachelor of Science in Speech-Language Pathology",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Observatory"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Health FPS (includes NBT): Band A 715+. Also 60% in your next three best subjects; sub-minimum APS 340.",
+      "page": 45
+    },
+    {
+      "id": "uct-bachelor-of-arts-bachelor-of-social-science",
+      "name": "Bachelor of Social Science",
+      "short": "Bachelor of Arts / Bachelor of Social Science",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 450,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 450+. Band B: WPS 450+. Band C: FPS 380+ with NBT Academic Literacy at Intermediate.",
+      "page": 55
+    },
+    {
+      "id": "uct-bachelor-of-social-science-in-philosophy-politics-and-economics-ppe",
+      "name": "Bachelor of Social Science in Philosophy, Politics and Economics (PPE)",
+      "short": "Bachelor of Social Science in Philosophy, Politics and Economics (PPE)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 450,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "FPS 450+ with NBT Academic Literacy at Upper Intermediate.",
+      "page": 55
+    },
+    {
+      "id": "uct-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 450,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Band A: FPS 450+ (NBT AL Proficient). Band B: WPS 450+. Band C: FPS 380+.",
+      "page": 55
+    },
+    {
+      "id": "uct-bachelor-of-arts-in-fine-art",
+      "name": "Bachelor of Arts in Fine Art",
+      "short": "Bachelor of Arts in Fine Art",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 380,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Portfolio required.",
+      "page": 55
+    },
+    {
+      "id": "uct-bachelor-of-arts-in-theatre-and-performance",
+      "name": "Bachelor of Arts in Theatre and Performance",
+      "short": "Bachelor of Arts in Theatre and Performance",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 380,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Audition/selection required.",
+      "page": 55
+    },
+    {
+      "id": "uct-bachelor-of-music",
+      "name": "Bachelor of Music",
+      "short": "Bachelor of Music",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 380,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            },
+            {
+              "anyOf": [
+                "Music"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Audition required.",
+      "page": 56
+    },
+    {
+      "id": "uct-diploma-in-music-performance",
+      "name": "Diploma in Music Performance",
+      "short": "Diploma in Music Performance",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Satisfactory audition required.",
+      "page": 56
+    },
+    {
+      "id": "uct-diploma-in-theatre-and-performance",
+      "name": "Diploma in Theatre and Performance",
+      "short": "Diploma in Theatre and Performance",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Audition/selection required.",
+      "page": 56
+    },
+    {
+      "id": "uct-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 500,
+          "subjects": []
+        }
+      ],
+      "note": "Band A: FPS 500+. Band B: WPS 500+. Band C: FPS 470+.",
+      "page": 62
+    },
+    {
+      "id": "uct-bachelor-of-science",
+      "name": "Bachelor of Science",
+      "short": "Bachelor of Science",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Rondebosch"
+      ],
+      "routes": [
+        {
+          "aps": 660,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Science FPS (out of 800, Maths and Physical Sciences doubled): Band A 660+. Band B: WPS 640+. Band C: FPS 550+. Some majors accept Information Technology or Life Sciences instead of Physical Sciences.",
+      "apsRule": "uct-science",
+      "page": 69
+    }
+  ]
+}

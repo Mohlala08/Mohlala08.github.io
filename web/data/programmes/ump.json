@@ -1,0 +1,1338 @@
+{
+  "university": "ump",
+  "intake": 2027,
+  "apsRule": "ump",
+  "source": {
+    "title": "University of Mpumalanga programme pages",
+    "url": "https://www.ump.ac.za/Study-with-us/Faculties-and-Schools",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "ump-diploma-in-agriculture-in-plant-production",
+      "name": "Diploma in Agriculture in Plant Production",
+      "short": "Diploma in Agriculture in Plant Production",
+      "type": "diploma",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Geography",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Geography",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-diploma-in-animal-production",
+      "name": "Diploma in Animal Production",
+      "short": "Diploma in Animal Production",
+      "type": "diploma",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-agriculture-in-agricultural-extension",
+      "name": "Bachelor of Agriculture in Agricultural Extension",
+      "short": "Bachelor of Agriculture in Agricultural Extension",
+      "type": "degree",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 4,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Printed as Mathematics level 4, and APS 28 with Mathematical Literacy - confirm the Maths Literacy level with UMP.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-science-in-agriculture",
+      "name": "Bachelor of Science in Agriculture",
+      "short": "Bachelor of Science in Agriculture",
+      "type": "degree",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 4,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Maths Literacy level 6+ may be considered, with a supporting maths module.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-science-in-forestry",
+      "name": "Bachelor of Science in Forestry",
+      "short": "Bachelor of Science in Forestry",
+      "type": "degree",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 4,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-diploma-in-nature-conservation",
+      "name": "Diploma in Nature Conservation",
+      "short": "Diploma in Nature Conservation",
+      "type": "diploma",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-science",
+      "name": "Bachelor of Science",
+      "short": "Bachelor of Science",
+      "type": "degree",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-science-in-environmental-science",
+      "name": "Bachelor of Science in Environmental Science",
+      "short": "Bachelor of Science in Environmental Science",
+      "type": "degree",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-diploma-in-ict-in-applications-development",
+      "name": "Diploma in ICT in Applications Development",
+      "short": "Diploma in ICT in Applications Development",
+      "type": "diploma",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 1
+            },
+            {
+              "anyOther": 4,
+              "level": 1
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "otherLanguage": true,
+              "level": 1
+            },
+            {
+              "anyOther": 4,
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "note": "English Home Language level 4 is printed; FAL learners should confirm with UMP.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-information-and-communication-technology",
+      "name": "Bachelor of Information and Communication Technology",
+      "short": "Bachelor of Information and Communication Technology",
+      "type": "degree",
+      "faculty": "Agriculture, Health and Natural Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Siyabuswa"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 1
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "note": "Also needs a home language and other subjects from the programme's Group A/B table - see the programme page.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-administration",
+      "name": "Bachelor of Administration",
+      "short": "Bachelor of Administration",
+      "type": "degree",
+      "faculty": "Economics, Development and Business Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Economics as an elective needs Mathematics level 4.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-commerce",
+      "name": "Bachelor of Commerce",
+      "short": "Bachelor of Commerce",
+      "type": "degree",
+      "faculty": "Economics, Development and Business Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Mathematical Literacy is not accepted.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-development-studies",
+      "name": "Bachelor of Development Studies",
+      "short": "Bachelor of Development Studies",
+      "type": "degree",
+      "faculty": "Economics, Development and Business Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "History"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "History"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Plus one other social or commercial sciences subject at level 4.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-laws",
+      "name": "Bachelor of Laws",
+      "short": "Bachelor of Laws",
+      "type": "degree",
+      "faculty": "Economics, Development and Business Sciences",
+      "years": 4,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-diploma-in-entrepreneurship",
+      "name": "Diploma in Entrepreneurship",
+      "short": "Diploma in Entrepreneurship",
+      "type": "diploma",
+      "faculty": "Economics, Development and Business Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Economics",
+                "Accounting",
+                "Tourism"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Business Studies",
+                "Economics",
+                "Accounting",
+                "Tourism"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-diploma-in-hospitality-management",
+      "name": "Diploma in Hospitality Management",
+      "short": "Diploma in Hospitality Management",
+      "type": "diploma",
+      "faculty": "Economics, Development and Business Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 1
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "note": "Revised curriculum figures (APS 26 Maths / 27 Maths Literacy); the older page shows 24/25.",
+      "page": null
+    },
+    {
+      "id": "ump-diploma-in-culinary-arts",
+      "name": "Diploma in Culinary Arts",
+      "short": "Diploma in Culinary Arts",
+      "type": "diploma",
+      "faculty": "Economics, Development and Business Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 1
+            }
+          ]
+        },
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-higher-certificate-in-event-management",
+      "name": "Higher Certificate in Event Management",
+      "short": "Higher Certificate in Event Management",
+      "type": "higher-certificate",
+      "faculty": "Economics, Development and Business Sciences",
+      "years": 1,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 3,
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 1
+            },
+            {
+              "anyOther": 3,
+              "level": 2
+            }
+          ]
+        }
+      ],
+      "note": "Recommended: Business Studies, Hospitality Studies, Tourism.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-arts-general",
+      "name": "Bachelor of Arts (General)",
+      "short": "Bachelor of Arts (General)",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 4,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Police clearance certificate required.",
+      "page": null
+    },
+    {
+      "id": "ump-bachelor-of-arts-in-media-communication-and-culture",
+      "name": "Bachelor of Arts in Media, Communication and Culture",
+      "short": "Bachelor of Arts in Media, Communication and Culture",
+      "type": "degree",
+      "faculty": "Humanities and Social Sciences",
+      "years": 3,
+      "closing": "2026-11-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": null
+    }
+  ]
+}

@@ -1,0 +1,4382 @@
+{
+  "university": "wsu",
+  "intake": 2027,
+  "apsRule": "mut",
+  "source": {
+    "title": "WSU 2027 Undergraduate Information Brochure & Admission Requirements",
+    "url": "https://www.wsu.ac.za/media/attachments/2026/05/27/2027-information-brochure-admission-requirements.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "wsu-diploma-in-accountancy",
+      "name": "Diploma in Accountancy",
+      "short": "Diploma in Accountancy",
+      "type": "diploma",
+      "faculty": "Economic and Financial Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-diploma-in-financial-information-systems",
+      "name": "Diploma in Financial Information Systems",
+      "short": "Diploma in Financial Information Systems",
+      "type": "diploma",
+      "faculty": "Economic and Financial Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-diploma-in-internal-auditing",
+      "name": "Diploma in Internal Auditing",
+      "short": "Diploma in Internal Auditing",
+      "type": "diploma",
+      "faculty": "Economic and Financial Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-diploma-in-internal-auditing-extended-curriculum-programme",
+      "name": "Diploma in Internal Auditing (Extended Curriculum Programme)",
+      "short": "Diploma in Internal Auditing (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Economic and Financial Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-bachelor-of-accounting",
+      "name": "Bachelor of Accounting",
+      "short": "Bachelor of Accounting",
+      "type": "degree",
+      "faculty": "Economic and Financial Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-bachelor-of-accounting-science",
+      "name": "Bachelor of Accounting Science",
+      "short": "Bachelor of Accounting Science",
+      "type": "degree",
+      "faculty": "Economic and Financial Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-bachelor-of-commerce",
+      "name": "Bachelor of Commerce",
+      "short": "Bachelor of Commerce",
+      "type": "degree",
+      "faculty": "Economic and Financial Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-bachelor-of-commerce-in-business-management",
+      "name": "Bachelor of Commerce in Business Management",
+      "short": "Bachelor of Commerce in Business Management",
+      "type": "degree",
+      "faculty": "Economic and Financial Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-bachelor-of-commerce-in-economics",
+      "name": "Bachelor of Commerce in Economics",
+      "short": "Bachelor of Commerce in Economics",
+      "type": "degree",
+      "faculty": "Economic and Financial Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "IsiXhosa"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "IsiXhosa"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "IsiXhosa must be your Home Language; plus two other subjects totalling 8 APS.",
+      "page": 9
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-creative-arts-history",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Creative Arts, History)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Creative Arts, History)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Music",
+                "Dance Studies",
+                "Dramatic Arts",
+                "Visual Arts"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Plus three other subjects totalling 8 APS.",
+      "page": 9
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-creative-arts-english",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Creative Arts, English)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Creative Arts, English)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Music",
+                "Dance Studies",
+                "Dramatic Arts",
+                "Visual Arts"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Plus three other subjects totalling 7 APS.",
+      "page": 9
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-creative-arts-english-extended-curriculum-programme",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Creative Arts, English) (Extended Curriculum Programme)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Creative Arts, English) (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Education",
+      "years": 5,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Music",
+                "Dance Studies",
+                "Dramatic Arts",
+                "Visual Arts"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 9
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-consumer-and-management-science",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Consumer and Management Science)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Consumer and Management Science)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Consumer Studies",
+                "Hospitality Studies",
+                "Tourism"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Consumer Studies",
+                "Hospitality Studies",
+                "Tourism"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Plus two other subjects totalling 10 points.",
+      "page": 9
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-economic-and-management-science",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Economic and Management Science)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Economic and Management Science)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Business Studies"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Economics"
+              ],
+              "level": 1
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Business Studies"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Economics"
+              ],
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "note": "Accounting, Business Studies and Economics must be school subjects; plus two others totalling 6 points.",
+      "page": 9
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-humanities",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Humanities)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Humanities)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Plus three other subjects totalling 8 points.",
+      "page": 9
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-languages",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Languages)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Languages)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "IsiXhosa"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Plus three other subjects totalling 7 APS.",
+      "page": 10
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-maths-science-and-technology",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Maths, Science and Technology)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Maths, Science and Technology)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Plus two other subjects totalling 8 APS.",
+      "page": 10
+    },
+    {
+      "id": "wsu-bachelor-of-education-in-senior-phase-and-fet-teaching-technical-and-vocational-education",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Technical and Vocational Education)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Technical and Vocational Education)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha / Komani"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics",
+                "Technical Sciences",
+                "Engineering Graphics & Design",
+                "Civil Technology",
+                "Electrical Technology",
+                "Mechanical Technology",
+                "Mathematics",
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics",
+                "Technical Sciences",
+                "Engineering Graphics & Design",
+                "Civil Technology",
+                "Electrical Technology",
+                "Mechanical Technology",
+                "Mathematics",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "wsu-diploma-in-building-technology",
+      "name": "Diploma in Building Technology",
+      "short": "Diploma in Building Technology",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "wsu-diploma-in-building-technology-extended-curriculum-programme",
+      "name": "Diploma in Building Technology (Extended Curriculum Programme)",
+      "short": "Diploma in Building Technology (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Extended stream: applicants one level below the mainstream requirement may be considered.",
+      "page": 13
+    },
+    {
+      "id": "wsu-diploma-in-civil-engineering",
+      "name": "Diploma in Civil Engineering",
+      "short": "Diploma in Civil Engineering",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "wsu-diploma-in-civil-engineering-extended-curriculum-programme",
+      "name": "Diploma in Civil Engineering (Extended Curriculum Programme)",
+      "short": "Diploma in Civil Engineering (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Extended stream: applicants one level below the mainstream requirement may be considered.",
+      "page": 13
+    },
+    {
+      "id": "wsu-diploma-in-electrical-engineering",
+      "name": "Diploma in Electrical Engineering",
+      "short": "Diploma in Electrical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "wsu-diploma-in-electrical-engineering-extended-curriculum-programme",
+      "name": "Diploma in Electrical Engineering (Extended Curriculum Programme)",
+      "short": "Diploma in Electrical Engineering (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Extended stream: applicants one level below the mainstream requirement may be considered.",
+      "page": 13
+    },
+    {
+      "id": "wsu-diploma-in-mechanical-engineering",
+      "name": "Diploma in Mechanical Engineering",
+      "short": "Diploma in Mechanical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-mechanical-engineering-extended-curriculum-programme",
+      "name": "Diploma in Mechanical Engineering (Extended Curriculum Programme)",
+      "short": "Diploma in Mechanical Engineering (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Extended stream: applicants one level below the mainstream requirement may be considered.",
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-ict-in-applications-development",
+      "name": "Diploma in ICT in Applications Development",
+      "short": "Diploma in ICT in Applications Development",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-ict-in-applications-development-extended-curriculum-programme",
+      "name": "Diploma in ICT in Applications Development (Extended Curriculum Programme)",
+      "short": "Diploma in ICT in Applications Development (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Extended stream: applicants one level below the mainstream requirement may be considered.",
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-ict-in-business-analysis",
+      "name": "Diploma in ICT in Business Analysis",
+      "short": "Diploma in ICT in Business Analysis",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-ict-in-business-analysis-extended-curriculum-programme",
+      "name": "Diploma in ICT in Business Analysis (Extended Curriculum Programme)",
+      "short": "Diploma in ICT in Business Analysis (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Extended stream: applicants one level below the mainstream requirement may be considered.",
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-ict-in-communication-networks",
+      "name": "Diploma in ICT in Communication Networks",
+      "short": "Diploma in ICT in Communication Networks",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-ict-in-communication-networks-extended-curriculum-programme",
+      "name": "Diploma in ICT in Communication Networks (Extended Curriculum Programme)",
+      "short": "Diploma in ICT in Communication Networks (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Extended stream: applicants one level below the mainstream requirement may be considered.",
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-ict-in-support-services",
+      "name": "Diploma in ICT in Support Services",
+      "short": "Diploma in ICT in Support Services",
+      "type": "diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-ict-in-support-services-extended-curriculum-programme",
+      "name": "Diploma in ICT in Support Services (Extended Curriculum Programme)",
+      "short": "Diploma in ICT in Support Services (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Buffalo City / Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Extended stream: applicants one level below the mainstream requirement may be considered.",
+      "page": 14
+    },
+    {
+      "id": "wsu-diploma-in-fashion",
+      "name": "Diploma in Fashion",
+      "short": "Diploma in Fashion",
+      "type": "diploma",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha",
+        "Buffalo",
+        "City"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Accounting"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "wsu-diploma-in-fine-art",
+      "name": "Diploma in Fine Art",
+      "short": "Diploma in Fine Art",
+      "type": "diploma",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha",
+        "Buffalo",
+        "City"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "wsu-bachelor-of-arts",
+      "name": "Bachelor of Arts",
+      "short": "Bachelor of Arts",
+      "type": "degree",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiXhosa",
+                "Sesotho",
+                "Geography",
+                "History"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiXhosa",
+                "Sesotho",
+                "Geography",
+                "History"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "wsu-bachelor-of-arts-english",
+      "name": "Bachelor of Arts (English)",
+      "short": "Bachelor of Arts (English)",
+      "type": "degree",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "wsu-bachelor-of-social-science-anthropology-criminology-philosophy-political-studies-population-studies-psychology-or-sociology",
+      "name": "Bachelor of Social Science (Anthropology, Criminology, Philosophy, Political Studies, Population Studies, Psychology or Sociology)",
+      "short": "Bachelor of Social Science (Anthropology, Criminology, Philosophy, Political Studies, Population Studies, Psychology or Sociology)",
+      "type": "degree",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "wsu-bachelor-of-social-science-extended-curriculum-programme",
+      "name": "Bachelor of Social Science (Extended Curriculum Programme)",
+      "short": "Bachelor of Social Science (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "wsu-bachelor-of-laws",
+      "name": "Bachelor of Laws",
+      "short": "Bachelor of Laws",
+      "type": "degree",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "wsu-bachelor-of-psychology",
+      "name": "Bachelor of Psychology",
+      "short": "Bachelor of Psychology",
+      "type": "degree",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Needs any two of: English 50%, another African language 50%, Life Sciences 50%.",
+      "page": 17
+    },
+    {
+      "id": "wsu-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Law, Humanities and Social Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "wsu-higher-certificate-in-versatile-broadcasting",
+      "name": "Higher Certificate in Versatile Broadcasting",
+      "short": "Higher Certificate in Versatile Broadcasting",
+      "type": "higher-certificate",
+      "faculty": "Management Sciences",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Butterworth",
+        "Buffalo",
+        "City"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-administrative-management",
+      "name": "Diploma in Administrative Management",
+      "short": "Diploma in Administrative Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-hospitality-management",
+      "name": "Diploma in Hospitality Management",
+      "short": "Diploma in Hospitality Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-human-resources-management",
+      "name": "Diploma in Human Resources Management",
+      "short": "Diploma in Human Resources Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth",
+        "Komani"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-human-resources-management-extended-curriculum-programme",
+      "name": "Diploma in Human Resources Management (Extended Curriculum Programme)",
+      "short": "Diploma in Human Resources Management (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Management Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Butterworth",
+        "Komani"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-journalism",
+      "name": "Diploma in Journalism",
+      "short": "Diploma in Journalism",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth",
+        "Buffalo",
+        "City"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-local-government-finance",
+      "name": "Diploma in Local Government Finance",
+      "short": "Diploma in Local Government Finance",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth",
+        "Komani"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-local-government-finance-extended-curriculum-programme",
+      "name": "Diploma in Local Government Finance (Extended Curriculum Programme)",
+      "short": "Diploma in Local Government Finance (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Management Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Butterworth",
+        "Komani"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-management",
+      "name": "Diploma in Management",
+      "short": "Diploma in Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-management-extended-curriculum-programme",
+      "name": "Diploma in Management (Extended Curriculum Programme)",
+      "short": "Diploma in Management (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Management Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-marketing-management",
+      "name": "Diploma in Marketing Management",
+      "short": "Diploma in Marketing Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-policing",
+      "name": "Diploma in Policing",
+      "short": "Diploma in Policing",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "wsu-diploma-in-office-management-and-technology",
+      "name": "Diploma in Office Management and Technology",
+      "short": "Diploma in Office Management and Technology",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-diploma-in-office-management-and-technology-extended-curriculum-programme",
+      "name": "Diploma in Office Management and Technology (Extended Curriculum Programme)",
+      "short": "Diploma in Office Management and Technology (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Management Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-diploma-in-public-management",
+      "name": "Diploma in Public Management",
+      "short": "Diploma in Public Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth",
+        "Komani"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-diploma-in-public-relations-management",
+      "name": "Diploma in Public Relations Management",
+      "short": "Diploma in Public Relations Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-diploma-in-public-relations-management-extended-curriculum-programme",
+      "name": "Diploma in Public Relations Management (Extended Curriculum Programme)",
+      "short": "Diploma in Public Relations Management (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Management Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-diploma-in-small-business-management",
+      "name": "Diploma in Small Business Management",
+      "short": "Diploma in Small Business Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Accounting"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-diploma-in-sport-management",
+      "name": "Diploma in Sport Management",
+      "short": "Diploma in Sport Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-diploma-in-tourism-management",
+      "name": "Diploma in Tourism Management",
+      "short": "Diploma in Tourism Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-bachelor-of-administration",
+      "name": "Bachelor of Administration",
+      "short": "Bachelor of Administration",
+      "type": "degree",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Butterworth"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "wsu-bachelor-of-medical-sciences",
+      "name": "Bachelor of Medical Sciences",
+      "short": "Bachelor of Medical Sciences",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "wsu-bachelor-of-medicine-in-clinical-practice",
+      "name": "Bachelor of Medicine in Clinical Practice",
+      "short": "Bachelor of Medicine in Clinical Practice",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "wsu-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "wsu-bachelor-of-health-sciences-in-medical-orthotics-and-prosthetics",
+      "name": "Bachelor of Health Sciences in Medical Orthotics and Prosthetics",
+      "short": "Bachelor of Health Sciences in Medical Orthotics and Prosthetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "wsu-bachelor-of-medicine-and-bachelor-of-surgery-mbchb",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 6,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 1,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 23
+    },
+    {
+      "id": "wsu-diploma-in-analytical-chemistry",
+      "name": "Diploma in Analytical Chemistry",
+      "short": "Diploma in Analytical Chemistry",
+      "type": "diploma",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha",
+        "Buffalo",
+        "City"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-diploma-in-analytical-chemistry-extended-curriculum-programme",
+      "name": "Diploma in Analytical Chemistry (Extended Curriculum Programme)",
+      "short": "Diploma in Analytical Chemistry (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha",
+        "Buffalo",
+        "City"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-diploma-in-consumer-science-in-food-and-nutrition",
+      "name": "Diploma in Consumer Science in Food and Nutrition",
+      "short": "Diploma in Consumer Science in Food and Nutrition",
+      "type": "diploma",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha",
+        "Buffalo",
+        "City"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-diploma-in-consumer-science-in-food-and-nutrition-extended-curriculum-programme",
+      "name": "Diploma in Consumer Science in Food and Nutrition (Extended Curriculum Programme)",
+      "short": "Diploma in Consumer Science in Food and Nutrition (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha",
+        "Buffalo",
+        "City"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-diploma-in-pest-management",
+      "name": "Diploma in Pest Management",
+      "short": "Diploma in Pest Management",
+      "type": "diploma",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 2
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-applied-mathematics",
+      "name": "Bachelor of Science in Applied Mathematics",
+      "short": "Bachelor of Science in Applied Mathematics",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-applied-mathematics-extended-curriculum-programme",
+      "name": "Bachelor of Science in Applied Mathematics (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Applied Mathematics (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-applied-statistical-sciences",
+      "name": "Bachelor of Science in Applied Statistical Sciences",
+      "short": "Bachelor of Science in Applied Statistical Sciences",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-applied-statistical-sciences-extended-curriculum-programme",
+      "name": "Bachelor of Science in Applied Statistical Sciences (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Applied Statistical Sciences (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-biological-sciences",
+      "name": "Bachelor of Science in Biological Sciences",
+      "short": "Bachelor of Science in Biological Sciences",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-biological-sciences-extended-curriculum-programme",
+      "name": "Bachelor of Science in Biological Sciences (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Biological Sciences (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics, Physical Sciences and Life Sciences required (levels not stated).",
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-chemistry",
+      "name": "Bachelor of Science in Chemistry",
+      "short": "Bachelor of Science in Chemistry",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-chemistry-extended-curriculum-programme",
+      "name": "Bachelor of Science in Chemistry (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Chemistry (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-computer-science",
+      "name": "Bachelor of Science in Computer Science",
+      "short": "Bachelor of Science in Computer Science",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-computer-science-extended-curriculum-programme",
+      "name": "Bachelor of Science in Computer Science (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Computer Science (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-environmental-studies",
+      "name": "Bachelor of Science in Environmental Studies",
+      "short": "Bachelor of Science in Environmental Studies",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences",
+                "Tourism"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-environmental-studies-extended-curriculum-programme",
+      "name": "Bachelor of Science in Environmental Studies (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Environmental Studies (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics, Physical Sciences and Life Sciences required (levels not stated).",
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-mathematics",
+      "name": "Bachelor of Science in Mathematics",
+      "short": "Bachelor of Science in Mathematics",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-mathematics-extended-curriculum-programme",
+      "name": "Bachelor of Science in Mathematics (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Mathematics (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-pest-management",
+      "name": "Bachelor of Science in Pest Management",
+      "short": "Bachelor of Science in Pest Management",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 27
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-pest-management-extended-curriculum-programme",
+      "name": "Bachelor of Science in Pest Management (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Pest Management (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 1
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics, Physical Sciences and Life Sciences required (levels not stated).",
+      "page": 28
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-physics",
+      "name": "Bachelor of Science in Physics",
+      "short": "Bachelor of Science in Physics",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "wsu-bachelor-of-science-in-physics-extended-curriculum-programme",
+      "name": "Bachelor of Science in Physics (Extended Curriculum Programme)",
+      "short": "Bachelor of Science in Physics (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Mthatha"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 28
+    }
+  ]
+}

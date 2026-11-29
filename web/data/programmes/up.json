@@ -1,0 +1,2657 @@
+{
+  "university": "up",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "UP application requirements for undergraduate programmes 2027",
+    "url": "https://drupalwebprod-files.up.ac.za/Public/2026-03/UP_DESA_Application%20requirements%20tables_2027_web.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "up-bachelor-of-administration-public-administration-and-international-relations",
+      "name": "Bachelor of Administration (Public Administration and International Relations)",
+      "short": "Bachelor of Administration (Public Administration and International Relations)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-in-accounting-sciences",
+      "name": "Bachelor of Commerce in Accounting Sciences",
+      "short": "Bachelor of Commerce in Accounting Sciences",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce",
+      "name": "Bachelor of Commerce",
+      "short": "Bachelor of Commerce",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-four-year-programme",
+      "name": "Bachelor of Commerce (Four-year programme)",
+      "short": "Bachelor of Commerce (Four-year programme)",
+      "type": "extended-degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - additional selection criteria apply.",
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-investment-management",
+      "name": "Bachelor of Commerce (Investment Management)",
+      "short": "Bachelor of Commerce (Investment Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-econometrics",
+      "name": "Bachelor of Commerce (Econometrics)",
+      "short": "Bachelor of Commerce (Econometrics)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-economics",
+      "name": "Bachelor of Commerce (Economics)",
+      "short": "Bachelor of Commerce (Economics)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-financial-management-sciences",
+      "name": "Bachelor of Commerce (Financial Management Sciences)",
+      "short": "Bachelor of Commerce (Financial Management Sciences)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-law",
+      "name": "Bachelor of Commerce (Law)",
+      "short": "Bachelor of Commerce (Law)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-statistics-and-data-science",
+      "name": "Bachelor of Commerce (Statistics and Data Science)",
+      "short": "Bachelor of Commerce (Statistics and Data Science)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-agribusiness-management",
+      "name": "Bachelor of Commerce (Agribusiness Management)",
+      "short": "Bachelor of Commerce (Agribusiness Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-information-systems",
+      "name": "Bachelor of Commerce (Information Systems)",
+      "short": "Bachelor of Commerce (Information Systems)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-business-management",
+      "name": "Bachelor of Commerce (Business Management)",
+      "short": "Bachelor of Commerce (Business Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-supply-chain-management",
+      "name": "Bachelor of Commerce (Supply Chain Management)",
+      "short": "Bachelor of Commerce (Supply Chain Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-marketing-management",
+      "name": "Bachelor of Commerce (Marketing Management)",
+      "short": "Bachelor of Commerce (Marketing Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-commerce-human-resource-management",
+      "name": "Bachelor of Commerce (Human Resource Management)",
+      "short": "Bachelor of Commerce (Human Resource Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-education-in-early-childhood-care-and-education",
+      "name": "Bachelor of Education in Early Childhood Care and Education",
+      "short": "Bachelor of Education in Early Childhood Care and Education",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Groenkloof)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Groenkloof)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-education-in-intermediate-phase-teaching",
+      "name": "Bachelor of Education in Intermediate Phase Teaching",
+      "short": "Bachelor of Education in Intermediate Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Groenkloof)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-education-in-senior-phase-and-fet-teaching",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Groenkloof)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - additional selection criteria apply.",
+      "page": 1
+    },
+    {
+      "id": "up-higher-certificate-in-sports-sciences",
+      "name": "Higher Certificate in Sports Sciences",
+      "short": "Higher Certificate in Sports Sciences",
+      "type": "higher-certificate",
+      "faculty": "Education",
+      "years": 1,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Groenkloof)"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme. Also offered as a two-year part-time online programme.",
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "up-bachelor-of-engineering-chemical-civil-computer-electrical-electronic-industrial-mechanical-metallurgical-or-mining",
+      "name": "Bachelor of Engineering (Chemical, Civil, Computer, Electrical, Electronic, Industrial, Mechanical, Metallurgical or Mining)",
+      "short": "Bachelor of Engineering (Chemical, Civil, Computer, Electrical, Electronic, Industrial, Mechanical, Metallurgical or Mining)",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-engineering-engage-five-year-programme",
+      "name": "Bachelor of Engineering (ENGAGE five-year programme)",
+      "short": "Bachelor of Engineering (ENGAGE five-year programme)",
+      "type": "extended-degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 5,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Previously called ENGAGE. The first year offers foundation modules, for all engineering disciplines.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-science-in-architecture",
+      "name": "Bachelor of Science in Architecture",
+      "short": "Bachelor of Science in Architecture",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - additional selection criteria apply.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-science-in-construction-management",
+      "name": "Bachelor of Science in Construction Management",
+      "short": "Bachelor of Science in Construction Management",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Accounting"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-science-in-real-estate",
+      "name": "Bachelor of Science in Real Estate",
+      "short": "Bachelor of Science in Real Estate",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Accounting"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-science-in-quantity-surveying",
+      "name": "Bachelor of Science in Quantity Surveying",
+      "short": "Bachelor of Science in Quantity Surveying",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Accounting"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-town-and-regional-planning",
+      "name": "Bachelor of Town and Regional Planning",
+      "short": "Bachelor of Town and Regional Planning",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-science-in-computer-science",
+      "name": "Bachelor of Science in Computer Science",
+      "short": "Bachelor of Science in Computer Science",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-science-in-information-technology-information-and-knowledge-systems",
+      "name": "Bachelor of Science in Information Technology (Information and Knowledge Systems)",
+      "short": "Bachelor of Science in Information Technology (Information and Knowledge Systems)",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-information-technology-in-information-systems",
+      "name": "Bachelor of Information Technology in Information Systems",
+      "short": "Bachelor of Information Technology in Information Systems",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-information-science",
+      "name": "Bachelor of Information Science",
+      "short": "Bachelor of Information Science",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-information-science-multimedia",
+      "name": "Bachelor of Information Science (Multimedia)",
+      "short": "Bachelor of Information Science (Multimedia)",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-information-science-publishing",
+      "name": "Bachelor of Information Science (Publishing)",
+      "short": "Bachelor of Information Science (Publishing)",
+      "type": "degree",
+      "faculty": "Engineering, Built Environment and IT",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-dental-surgery",
+      "name": "Bachelor of Dental Surgery",
+      "short": "Bachelor of Dental Surgery",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 5,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-oral-hygiene",
+      "name": "Bachelor of Oral Hygiene",
+      "short": "Bachelor of Oral Hygiene",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-occupational-therapy",
+      "name": "Bachelor of Occupational Therapy",
+      "short": "Bachelor of Occupational Therapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-physiotherapy",
+      "name": "Bachelor of Physiotherapy",
+      "short": "Bachelor of Physiotherapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-radiography-in-diagnostics",
+      "name": "Bachelor of Radiography in Diagnostics",
+      "short": "Bachelor of Radiography in Diagnostics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-dietetics",
+      "name": "Bachelor of Dietetics",
+      "short": "Bachelor of Dietetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-nursing-science",
+      "name": "Bachelor of Nursing Science",
+      "short": "Bachelor of Nursing Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme. Life Sciences (not Physical Sciences) is required.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-medicine-and-surgery-mbchb",
+      "name": "Bachelor of Medicine and Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 6,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-sports-science",
+      "name": "Bachelor of Sports Science",
+      "short": "Bachelor of Sports Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-clinical-medical-practice",
+      "name": "Bachelor of Clinical Medical Practice",
+      "short": "Bachelor of Clinical Medical Practice",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Prinshof)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 2
+    },
+    {
+      "id": "up-bachelor-of-arts",
+      "name": "Bachelor of Arts",
+      "short": "Bachelor of Arts",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-in-audiology",
+      "name": "Bachelor of Arts in Audiology",
+      "short": "Bachelor of Arts in Audiology",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-in-speech-language-pathology",
+      "name": "Bachelor of Arts in Speech-Language Pathology",
+      "short": "Bachelor of Arts in Speech-Language Pathology",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-in-fine-arts",
+      "name": "Bachelor of Arts in Fine Arts",
+      "short": "Bachelor of Arts in Fine Arts",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-in-fine-arts-five-year-programme",
+      "name": "Bachelor of Arts in Fine Arts (Five-year programme)",
+      "short": "Bachelor of Arts in Fine Arts (Five-year programme)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 5,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-in-information-design",
+      "name": "Bachelor of Arts in Information Design",
+      "short": "Bachelor of Arts in Information Design",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-languages",
+      "name": "Bachelor of Arts (Languages)",
+      "short": "Bachelor of Arts (Languages)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-law",
+      "name": "Bachelor of Arts (Law)",
+      "short": "Bachelor of Arts (Law)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-philosophy-politics-and-economics",
+      "name": "Bachelor of Arts (Philosophy, Politics and Economics)",
+      "short": "Bachelor of Arts (Philosophy, Politics and Economics)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-arts-visual-studies",
+      "name": "Bachelor of Arts (Visual Studies)",
+      "short": "Bachelor of Arts (Visual Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-drama",
+      "name": "Bachelor of Drama",
+      "short": "Bachelor of Drama",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-drama-four-year-programme",
+      "name": "Bachelor of Drama (Four-year programme)",
+      "short": "Bachelor of Drama (Four-year programme)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-political-science-international-studies",
+      "name": "Bachelor of Political Science (International Studies)",
+      "short": "Bachelor of Political Science (International Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-political-science-political-studies",
+      "name": "Bachelor of Political Science (Political Studies)",
+      "short": "Bachelor of Political Science (Political Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-social-science-in-heritage-and-cultural-sciences",
+      "name": "Bachelor of Social Science in Heritage and Cultural Sciences",
+      "short": "Bachelor of Social Science in Heritage and Cultural Sciences",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-social-science-industrial-sociology-and-labour-studies",
+      "name": "Bachelor of Social Science (Industrial Sociology and Labour Studies)",
+      "short": "Bachelor of Social Science (Industrial Sociology and Labour Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-music",
+      "name": "Bachelor of Music",
+      "short": "Bachelor of Music",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Music"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Music level 4, OR Grade VII Practical and Grade V Theory, plus a practical audition and theory test (60%).",
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-music-five-year-programme",
+      "name": "Bachelor of Music (Five-year programme)",
+      "short": "Bachelor of Music (Five-year programme)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 5,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Music"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Music level 4, OR Grade V Practical and Grade III Theory, plus audition and test (50%).",
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-theology",
+      "name": "Bachelor of Theology",
+      "short": "Bachelor of Theology",
+      "type": "degree",
+      "faculty": "Theology and Religion",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-divinity",
+      "name": "Bachelor of Divinity",
+      "short": "Bachelor of Divinity",
+      "type": "degree",
+      "faculty": "Theology and Religion",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-diploma-in-theology",
+      "name": "Diploma in Theology",
+      "short": "Diploma in Theology",
+      "type": "diploma",
+      "faculty": "Theology and Religion",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-veterinary-science",
+      "name": "Bachelor of Veterinary Science",
+      "short": "Bachelor of Veterinary Science",
+      "type": "degree",
+      "faculty": "Veterinary Science",
+      "years": 6,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Onderstepoort"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme. Closes 31 May 2026.",
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-veterinary-nursing",
+      "name": "Bachelor of Veterinary Nursing",
+      "short": "Bachelor of Veterinary Nursing",
+      "type": "degree",
+      "faculty": "Veterinary Science",
+      "years": 2,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Onderstepoort"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme. Closes 31 May 2026.",
+      "page": 3
+    },
+    {
+      "id": "up-bachelor-of-science-biological-sciences",
+      "name": "Bachelor of Science (Biological Sciences)",
+      "short": "Bachelor of Science (Biological Sciences)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Biochemistry, Biotechnology, Ecology, Entomology, Genetics, Human Genetics, Human Physiology, Medical Sciences, Microbiology, Plant Science, Zoology and more.",
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-ecology-or-human-physiology-four-year-programme",
+      "name": "Bachelor of Science (Ecology or Human Physiology, four-year programme)",
+      "short": "Bachelor of Science (Ecology or Human Physiology, four-year programme)",
+      "type": "extended-degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 58
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 58
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 58
+            }
+          ]
+        }
+      ],
+      "note": "The first year offers foundation modules.",
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-in-agriculture-and-food-sciences",
+      "name": "Bachelor of Science in Agriculture and Food Sciences",
+      "short": "Bachelor of Science in Agriculture and Food Sciences",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Agribusiness Management, Animal Science, Applied Plant and Soil Sciences, Plant Pathology, Food Management (Culinary or Nutritional Science) and Food Science.",
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-in-agriculture-four-year-programme",
+      "name": "Bachelor of Science in Agriculture (four-year programme)",
+      "short": "Bachelor of Science in Agriculture (four-year programme)",
+      "type": "extended-degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 5,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 58
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 58
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 58
+            }
+          ]
+        }
+      ],
+      "note": "Applied Plant and Soil Sciences or Plant Pathology; the first year offers foundation modules.",
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-physical-sciences",
+      "name": "Bachelor of Science (Physical Sciences)",
+      "short": "Bachelor of Science (Physical Sciences)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Chemistry, Physics, Geography, Geoinformatics, Geology, Meteorology, Environmental and Engineering Geology.",
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-physical-sciences-four-year-programme",
+      "name": "Bachelor of Science (Physical Sciences, four-year programme)",
+      "short": "Bachelor of Science (Physical Sciences, four-year programme)",
+      "type": "extended-degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 58
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 58
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 58
+            }
+          ]
+        }
+      ],
+      "note": "Chemistry, Geoinformatics, Geology, Meteorology or Physics; the first year offers foundation modules.",
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-in-actuarial-and-financial-mathematics",
+      "name": "Bachelor of Science in Actuarial and Financial Mathematics",
+      "short": "Bachelor of Science in Actuarial and Financial Mathematics",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-in-mathematics",
+      "name": "Bachelor of Science in Mathematics",
+      "short": "Bachelor of Science in Mathematics",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-in-applied-mathematics",
+      "name": "Bachelor of Science in Applied Mathematics",
+      "short": "Bachelor of Science in Applied Mathematics",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-in-mathematical-statistics",
+      "name": "Bachelor of Science in Mathematical Statistics",
+      "short": "Bachelor of Science in Mathematical Statistics",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-science-in-mathematics-four-year-programme",
+      "name": "Bachelor of Science in Mathematics (four-year programme)",
+      "short": "Bachelor of Science in Mathematics (four-year programme)",
+      "type": "extended-degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 58
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 4
+    },
+    {
+      "id": "up-bachelor-of-consumer-science-clothing-retail-management-or-food-management",
+      "name": "Bachelor of Consumer Science (Clothing Retail Management or Food Management)",
+      "short": "Bachelor of Consumer Science (Clothing Retail Management or Food Management)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 4,
+      "closing": "2026-06-30",
+      "campuses": [
+        "Pretoria (Hatfield)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 4
+    }
+  ]
+}

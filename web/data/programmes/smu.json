@@ -1,0 +1,989 @@
+{
+  "university": "smu",
+  "intake": 2027,
+  "apsRule": "smu",
+  "source": {
+    "title": "Sefako Makgatho Health Sciences University Prospectus 2026/2027 Booklet",
+    "url": "https://www.smu.ac.za/wp-content/uploads/2026/04/Prospectus-2027-for-web.pdf",
+    "checked": "2026-11-30"
+  },
+  "programmes": [
+    {
+      "id": "smu-bachelor-of-medicine-and-bachelor-of-surgery-mbchb",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Medicine",
+      "years": 6,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Very competitive - admission may be at a much higher level than the minimum.",
+      "page": 13
+    },
+    {
+      "id": "smu-bachelor-of-medicine-and-bachelor-of-surgery-extended-curriculum-mbchb-ecp",
+      "name": "Bachelor of Medicine and Bachelor of Surgery Extended Curriculum (MBChB-ECP)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery Extended Curriculum (MBChB-ECP)",
+      "type": "extended-degree",
+      "faculty": "Medicine",
+      "years": 7,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Only for South African Black learners from Quintile 1 and 2 schools who have not studied at university before and did not get into the 6-year MBChB. 50 places.",
+      "page": 14
+    },
+    {
+      "id": "smu-diploma-in-emergency-medical-care",
+      "name": "Diploma in Emergency Medical Care",
+      "short": "Diploma in Emergency Medical Care",
+      "type": "diploma",
+      "faculty": "Medicine",
+      "years": 2,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Points are 6 subjects excluding Life Orientation. You must pass medical and physical fitness evaluations.",
+      "apsRule": "standard",
+      "page": 14
+    },
+    {
+      "id": "smu-higher-certificate-in-emergency-medical-care",
+      "name": "Higher Certificate in Emergency Medical Care",
+      "short": "Higher Certificate in Emergency Medical Care",
+      "type": "higher-certificate",
+      "faculty": "Medicine",
+      "years": 1,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 15,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "You must pass medical and physical fitness evaluations.",
+      "apsRule": "standard",
+      "page": 15
+    },
+    {
+      "id": "smu-bachelor-of-diagnostic-radiography",
+      "name": "Bachelor of Diagnostic Radiography",
+      "short": "Bachelor of Diagnostic Radiography",
+      "type": "degree",
+      "faculty": "Medicine",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Maths, Physical Sciences, Life Sciences and English at 4 each (16 points); the prospectus asks for Life Orientation 3 and 6 points from the remaining subjects.",
+      "page": 15
+    },
+    {
+      "id": "smu-bachelor-of-dental-surgery-bds",
+      "name": "Bachelor of Dental Surgery (BDS)",
+      "short": "Bachelor of Dental Surgery (BDS)",
+      "type": "degree",
+      "faculty": "Dentistry",
+      "years": 5,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 1,
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "smu-bachelor-of-dental-therapy-bdt",
+      "name": "Bachelor of Dental Therapy (BDT)",
+      "short": "Bachelor of Dental Therapy (BDT)",
+      "type": "degree",
+      "faculty": "Dentistry",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "smu-bachelor-of-oral-hygiene-boh",
+      "name": "Bachelor of Oral Hygiene (BOH)",
+      "short": "Bachelor of Oral Hygiene (BOH)",
+      "type": "degree",
+      "faculty": "Dentistry",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 31,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "smu-bachelor-of-pharmacy-bpharm",
+      "name": "Bachelor of Pharmacy (BPharm)",
+      "short": "Bachelor of Pharmacy (BPharm)",
+      "type": "degree",
+      "faculty": "Pharmacy",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Additional subjects preferably Accounting and Economics. BPharm must be your first choice; places are limited.",
+      "page": 20
+    },
+    {
+      "id": "smu-bachelor-of-nursing-and-midwifery",
+      "name": "Bachelor of Nursing and Midwifery",
+      "short": "Bachelor of Nursing and Midwifery",
+      "type": "degree",
+      "faculty": "Health Care Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "The points table asks for 4 in each of Maths, Physical Sciences, Life Sciences and English, but the text on the same page says Life Sciences and English at 5 - confirm with SMU.",
+      "page": 24
+    },
+    {
+      "id": "smu-bachelor-of-occupational-therapy",
+      "name": "Bachelor of Occupational Therapy",
+      "short": "Bachelor of Occupational Therapy",
+      "type": "degree",
+      "faculty": "Health Care Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 25
+    },
+    {
+      "id": "smu-bachelor-of-science-in-physiotherapy",
+      "name": "Bachelor of Science in Physiotherapy",
+      "short": "Bachelor of Science in Physiotherapy",
+      "type": "degree",
+      "faculty": "Health Care Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "smu-bachelor-of-audiology",
+      "name": "Bachelor of Audiology",
+      "short": "Bachelor of Audiology",
+      "type": "degree",
+      "faculty": "Health Care Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "You must observe an audiologist at work (hospital, practice or clinic) before selection.",
+      "page": 26
+    },
+    {
+      "id": "smu-bachelor-of-speech-language-pathology",
+      "name": "Bachelor of Speech-Language Pathology",
+      "short": "Bachelor of Speech-Language Pathology",
+      "type": "degree",
+      "faculty": "Health Care Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "You must observe a speech-language pathologist at work before selection.",
+      "page": 27
+    },
+    {
+      "id": "smu-bachelor-of-science-in-dietetics",
+      "name": "Bachelor of Science in Dietetics",
+      "short": "Bachelor of Science in Dietetics",
+      "type": "degree",
+      "faculty": "Health Care Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 28
+    },
+    {
+      "id": "smu-bachelor-of-science-bsc",
+      "name": "Bachelor of Science (BSc)",
+      "short": "Bachelor of Science (BSc)",
+      "type": "degree",
+      "faculty": "Science and Technology",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "No total APS is given; majors include Chemistry, Biochemistry, Mathematics, Statistics, Computer Science, Physiology, Psychology, Physics and Biology.",
+      "page": 29
+    },
+    {
+      "id": "smu-bachelor-of-science-extended-curriculum-programme-bsc-ecp",
+      "name": "Bachelor of Science Extended Curriculum Programme (BSc-ECP)",
+      "short": "Bachelor of Science Extended Curriculum Programme (BSc-ECP)",
+      "type": "extended-degree",
+      "faculty": "Science and Technology",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Ga-Rankuwa"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "No total APS is given.",
+      "page": 29
+    }
+  ]
+}

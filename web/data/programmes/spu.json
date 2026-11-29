@@ -1,0 +1,988 @@
+{
+  "university": "spu",
+  "intake": 2026,
+  "apsRule": "standard",
+  "source": {
+    "title": "Sol Plaatje University Undergraduate Prospectus 2026 (2027 edition not yet published)",
+    "url": "https://www.spu.ac.za/wp-content/uploads/2025/04/2026-Undergraduate-Prospectus.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "spu-bachelor-of-education-in-foundation-phase-teaching-grade-r-3",
+      "name": "Bachelor of Education in Foundation Phase Teaching (Grade R-3)",
+      "short": "Bachelor of Education in Foundation Phase Teaching (Grade R-3)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "Setswana",
+                "IsiXhosa"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "Setswana",
+                "IsiXhosa"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU). Applicants with a Diploma or Certificate pass need APS 25 plus a SAQA-accredited ECD Level 5 qualification.",
+      "page": 7
+    },
+    {
+      "id": "spu-bachelor-of-education-in-intermediate-phase-teaching-languages-mathematics-natural-science-and-technology",
+      "name": "Bachelor of Education in Intermediate Phase Teaching (Languages, Mathematics, Natural Science and Technology)",
+      "short": "Bachelor of Education in Intermediate Phase Teaching (Languages, Mathematics, Natural Science and Technology)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "Setswana",
+                "IsiXhosa"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU).",
+      "page": 7
+    },
+    {
+      "id": "spu-bachelor-of-education-in-intermediate-phase-teaching-languages-social-sciences-and-life-skills",
+      "name": "Bachelor of Education in Intermediate Phase Teaching (Languages, Social Sciences and Life Skills)",
+      "short": "Bachelor of Education in Intermediate Phase Teaching (Languages, Social Sciences and Life Skills)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "Setswana",
+                "IsiXhosa"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "History"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU).",
+      "page": 8
+    },
+    {
+      "id": "spu-bachelor-of-education-in-senior-phase-and-fet-teaching-life-sciences-natural-sciences-and-mathematics",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Life Sciences, Natural Sciences and Mathematics)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Life Sciences, Natural Sciences and Mathematics)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU).",
+      "page": 8
+    },
+    {
+      "id": "spu-bachelor-of-education-in-senior-phase-and-fet-teaching-languages-or-language-and-history",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Languages, or Language and History)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Languages, or Language and History)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "Setswana"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU). History 4 is needed only if you choose History as an elective.",
+      "page": 8
+    },
+    {
+      "id": "spu-bachelor-of-education-in-senior-phase-and-fet-teaching-history-social-sciences-and-language",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (History, Social Sciences and Language)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (History, Social Sciences and Language)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "Setswana"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU).",
+      "page": 9
+    },
+    {
+      "id": "spu-bachelor-of-education-in-senior-phase-and-fet-teaching-accounting-economics-business-studies-and-ems",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Accounting, Economics, Business Studies and EMS)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Accounting, Economics, Business Studies and EMS)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU). Any two of Accounting, Business Studies and Economics at level 4.",
+      "page": 9
+    },
+    {
+      "id": "spu-bachelor-of-commerce-in-accounting",
+      "name": "Bachelor of Commerce in Accounting",
+      "short": "Bachelor of Commerce in Accounting",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU).",
+      "page": 13
+    },
+    {
+      "id": "spu-bachelor-of-economics",
+      "name": "Bachelor of Economics",
+      "short": "Bachelor of Economics",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Economics",
+                "Business Studies"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU).",
+      "page": 14
+    },
+    {
+      "id": "spu-dip-retail-business-management",
+      "name": "Diploma in Retail Business Management",
+      "short": "Dip (Retail Business Management)",
+      "type": "diploma",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 25 (SPU's own points system - confirm your score with SPU).",
+      "page": 15
+    },
+    {
+      "id": "spu-hcert-entrepreneurship",
+      "name": "Higher Certificate in Entrepreneurship",
+      "short": "HCert (Entrepreneurship)",
+      "type": "higher-certificate",
+      "faculty": "Economic and Management Sciences",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 25 (SPU's own points system - confirm your score with SPU).",
+      "page": 16
+    },
+    {
+      "id": "spu-bachelor-of-arts-ba",
+      "name": "Bachelor of Arts (BA)",
+      "short": "Bachelor of Arts (BA)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU). A Geography major needs Geography 4. Majors include Afrikaans, English, Setswana, History, Heritage Studies, Geography, Mathematics and Sociology.",
+      "page": 18
+    },
+    {
+      "id": "spu-hcert-heritage-studies",
+      "name": "Higher Certificate in Heritage Studies",
+      "short": "HCert (Heritage Studies)",
+      "type": "higher-certificate",
+      "faculty": "Humanities",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 25 (SPU's own points system - confirm your score with SPU).",
+      "page": 19
+    },
+    {
+      "id": "spu-hcert-court-interpreting",
+      "name": "Higher Certificate in Court Interpreting",
+      "short": "HCert (Court Interpreting)",
+      "type": "higher-certificate",
+      "faculty": "Humanities",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 25 (SPU's own points system - confirm your score with SPU). You need another African language at Home Language level 4 or First Additional Language level 5.",
+      "page": 20
+    },
+    {
+      "id": "spu-bachelor-of-science-bsc",
+      "name": "Bachelor of Science (BSc)",
+      "short": "Bachelor of Science (BSc)",
+      "type": "degree",
+      "faculty": "Natural and Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU). Majors in Mathematical and Computer Sciences, Physical Sciences and Biological Sciences.",
+      "page": 22
+    },
+    {
+      "id": "spu-bsc-data-science",
+      "name": "Bachelor of Science in Data Science",
+      "short": "BSc (Data Science)",
+      "type": "degree",
+      "faculty": "Natural and Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU).",
+      "page": 23
+    },
+    {
+      "id": "spu-bachelor-of-science-in-environmental-science",
+      "name": "Bachelor of Science in Environmental Science",
+      "short": "Bachelor of Science in Environmental Science",
+      "type": "degree",
+      "faculty": "Natural and Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 30 (SPU's own points system - confirm your score with SPU).",
+      "page": 24
+    },
+    {
+      "id": "spu-dip-information-and-communication-technology-in-applications-development",
+      "name": "Diploma in Information and Communication Technology in Applications Development",
+      "short": "Dip (Information and Communication Technology in Applications Development)",
+      "type": "diploma",
+      "faculty": "Natural and Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 25 (SPU's own points system - confirm your score with SPU).",
+      "page": 26
+    },
+    {
+      "id": "spu-dip-agriculture",
+      "name": "Diploma in Agriculture",
+      "short": "Dip (Agriculture)",
+      "type": "diploma",
+      "faculty": "Natural and Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Kimberley"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "SPU minimum APS 25 (SPU's own points system - confirm your score with SPU).",
+      "page": 27
+    }
+  ]
+}

@@ -1,0 +1,5558 @@
+{
+  "university": "tut",
+  "intake": 2027,
+  "apsRule": "tut",
+  "source": {
+    "title": "TUT 2027 First Year Course Information",
+    "url": "https://www.tut.ac.za/media/tshwane-interim/site-content/documents/First-Year-Course_Information.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "tut-dip-commercial-photography",
+      "name": "Diploma in Commercial Photography",
+      "short": "Dip (Commercial Photography)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-fashion-design-and-technology",
+      "name": "Diploma in Fashion Design and Technology",
+      "short": "Dip (Fashion Design and Technology)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-fine-and-applied-arts",
+      "name": "Diploma in Fine and Applied Arts",
+      "short": "Dip (Fine and Applied Arts)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-integrated-communication-design",
+      "name": "Diploma in Integrated Communication Design",
+      "short": "Dip (Integrated Communication Design)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-interior-design",
+      "name": "Diploma in Interior Design",
+      "short": "Dip (Interior Design)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-jewellery-design-and-manufacture",
+      "name": "Diploma in Jewellery Design and Manufacture",
+      "short": "Dip (Jewellery Design and Manufacture)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-motion-picture-production",
+      "name": "Diploma in Motion Picture Production",
+      "short": "Dip (Motion Picture Production)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-performing-arts-dance",
+      "name": "Diploma in Performing Arts (Dance)",
+      "short": "Dip (Performing Arts) (Dance)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-performing-arts-jazz-music",
+      "name": "Diploma in Performing Arts (Jazz Music)",
+      "short": "Dip (Performing Arts) (Jazz Music)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-performing-arts-opera",
+      "name": "Diploma in Performing Arts (Opera)",
+      "short": "Dip (Performing Arts) (Opera)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-performing-arts-technical-theatre-and-design",
+      "name": "Diploma in Performing Arts (Technical Theatre and Design)",
+      "short": "Dip (Performing Arts) (Technical Theatre and Design)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-performing-arts-theatre-arts-and-performance",
+      "name": "Diploma in Performing Arts (Theatre Arts and Performance)",
+      "short": "Dip (Performing Arts) (Theatre Arts and Performance)",
+      "type": "diploma",
+      "faculty": "Arts and Design",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-hcert-music",
+      "name": "Higher Certificate in Music",
+      "short": "HCert (Music)",
+      "type": "higher-certificate",
+      "faculty": "Arts and Design",
+      "years": 1,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arts Campus, Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "tut-dip-accounting",
+      "name": "Diploma in Accounting",
+      "short": "Dip (Accounting)",
+      "type": "diploma",
+      "faculty": "Economics and Finance",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "GaRankuwa",
+        "Mbombela",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "tut-dip-economics",
+      "name": "Diploma in Economics",
+      "short": "Dip (Economics)",
+      "type": "diploma",
+      "faculty": "Economics and Finance",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "GaRankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "tut-dip-financial-management",
+      "name": "Diploma in Financial Management",
+      "short": "Dip (Financial Management)",
+      "type": "diploma",
+      "faculty": "Economics and Finance",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "GaRankuwa",
+        "Mbombela",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "tut-dip-financial-planning",
+      "name": "Diploma in Financial Planning",
+      "short": "Dip (Financial Planning)",
+      "type": "diploma",
+      "faculty": "Economics and Finance",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "GaRankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "tut-dip-internal-auditing",
+      "name": "Diploma in Internal Auditing",
+      "short": "Dip (Internal Auditing)",
+      "type": "diploma",
+      "faculty": "Economics and Finance",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "GaRankuwa",
+        "Mbombela",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "tut-dip-public-finance",
+      "name": "Diploma in Public Finance",
+      "short": "Dip (Public Finance)",
+      "type": "diploma",
+      "faculty": "Economics and Finance",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "GaRankuwa",
+        "Mbombela",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "tut-hcert-accounting",
+      "name": "Higher Certificate in Accounting",
+      "short": "HCert (Accounting)",
+      "type": "higher-certificate",
+      "faculty": "Economics and Finance",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "GaRankuwa"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "tut-barch-bachelor-of-architecture",
+      "name": "Bachelor of Architecture",
+      "short": "BArch/Bachelor of Architecture",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-barch-bachelor-of-architecture-extended",
+      "name": "Bachelor of Architecture (Extended)",
+      "short": "BArch/Bachelor of Architecture (Extended)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 5,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-bgeomatics",
+      "name": "Bachelor of Geomatics",
+      "short": "BGeomatics",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-bengtech-chemical-engineering",
+      "name": "Bachelor of Engineering Technology in Chemical Engineering",
+      "short": "BEngTech (Chemical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-bengtech-civil-engineering",
+      "name": "Bachelor of Engineering Technology in Civil Engineering",
+      "short": "BEngTech (Civil Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-bengtech-electrical-engineering",
+      "name": "Bachelor of Engineering Technology in Electrical Engineering",
+      "short": "BEngTech (Electrical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria",
+        "eMalahleni"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-bengtech-industrial-engineering",
+      "name": "Bachelor of Engineering Technology in Industrial Engineering",
+      "short": "BEngTech (Industrial Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-beng-materials-engineering-polymer-technology",
+      "name": "Bachelor of Engineering in Materials Engineering (Polymer Technology)",
+      "short": "BEng (Materials Engineering) (Polymer Technology)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-bengtech-mechanical-engineering",
+      "name": "Bachelor of Engineering Technology in Mechanical Engineering",
+      "short": "BEngTech (Mechanical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-bengtech-mechatronics-engineering",
+      "name": "Bachelor of Engineering Technology in Mechatronics Engineering",
+      "short": "BEngTech (Mechatronics Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-bengtech-metallurgical-engineering",
+      "name": "Bachelor of Engineering Technology in Metallurgical Engineering",
+      "short": "BEngTech (Metallurgical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-dip-building-science",
+      "name": "Diploma in Building Science",
+      "short": "Dip (Building Science)",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-dip-civil-engineering",
+      "name": "Diploma in Civil Engineering",
+      "short": "Dip (Civil Engineering)",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-dip-electrical-engineering",
+      "name": "Diploma in Electrical Engineering",
+      "short": "Dip (Electrical Engineering)",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria",
+        "eMalahleni"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 7
+    },
+    {
+      "id": "tut-dip-geomatics",
+      "name": "Diploma in Geomatics",
+      "short": "Dip (Geomatics)",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 8
+    },
+    {
+      "id": "tut-dip-industrial-design",
+      "name": "Diploma in Industrial Design",
+      "short": "Dip (Industrial Design)",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 8
+    },
+    {
+      "id": "tut-hcert-construction-engineering-material-test",
+      "name": "Higher Certificate in Construction Engineering: Material Test",
+      "short": "HCert (Construction Engineering: Material Test)",
+      "type": "higher-certificate",
+      "faculty": "Engineering and the Built Environment",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 8
+    },
+    {
+      "id": "tut-hcert-construction-engineering-water-and-waste",
+      "name": "Higher Certificate in Construction Engineering: Water and Waste",
+      "short": "HCert (Construction Engineering: Water and Waste)",
+      "type": "higher-certificate",
+      "faculty": "Engineering and the Built Environment",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 8
+    },
+    {
+      "id": "tut-hcert-electrical-engineering",
+      "name": "Higher Certificate in Electrical Engineering",
+      "short": "HCert (Electrical Engineering)",
+      "type": "higher-certificate",
+      "faculty": "Engineering and the Built Environment",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria",
+        "eMalahleni"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 8
+    },
+    {
+      "id": "tut-hcert-industrial-engineering",
+      "name": "Higher Certificate in Industrial Engineering",
+      "short": "HCert (Industrial Engineering)",
+      "type": "higher-certificate",
+      "faculty": "Engineering and the Built Environment",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 8
+    },
+    {
+      "id": "tut-hcert-mechanical-engineering",
+      "name": "Higher Certificate in Mechanical Engineering",
+      "short": "HCert (Mechanical Engineering)",
+      "type": "higher-certificate",
+      "faculty": "Engineering and the Built Environment",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 8
+    },
+    {
+      "id": "tut-bed-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "BEd (Foundation Phase Teaching)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Your home language must be one offered in this programme; English counts as first additional language.",
+      "page": 9
+    },
+    {
+      "id": "tut-bed-intermediate-phase-teaching",
+      "name": "Bachelor of Education in Intermediate Phase Teaching",
+      "short": "BEd (Intermediate Phase Teaching)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "History"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "History"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Needs a home language offered in the programme, plus Life Sciences & Physical Sciences OR History & Geography.",
+      "page": 9
+    },
+    {
+      "id": "tut-bed-senior-phase-and-fet-teaching-agriculture",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Agriculture)",
+      "short": "BEd (Senior Phase and FET Teaching) (Agriculture)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Technology",
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 9
+    },
+    {
+      "id": "tut-bed-senior-phase-and-fet-teaching-consumer-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Consumer Sciences)",
+      "short": "BEd (Senior Phase and FET Teaching) (Consumer Sciences)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Consumer Studies",
+                "Hospitality Studies",
+                "Tourism"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 9
+    },
+    {
+      "id": "tut-bed-senior-phase-and-fet-teaching-economic-and-management-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Economic and Management Sciences)",
+      "short": "BEd (Senior Phase and FET Teaching) (Economic and Management Sciences)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 9
+    },
+    {
+      "id": "tut-bed-senior-phase-and-fet-teaching-information-technology",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Information Technology)",
+      "short": "BEd (Senior Phase and FET Teaching) (Information Technology)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Information Technology"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 9
+    },
+    {
+      "id": "tut-bed-senior-phase-and-fet-teaching-mathematics",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Mathematics)",
+      "short": "BEd (Senior Phase and FET Teaching) (Mathematics)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 9
+    },
+    {
+      "id": "tut-bed-senior-phase-and-fet-teaching-physical-education",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Physical Education)",
+      "short": "BEd (Senior Phase and FET Teaching) (Physical Education)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 9
+    },
+    {
+      "id": "tut-bed-senior-phase-and-fet-teaching-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Sciences)",
+      "short": "BEd (Senior Phase and FET Teaching) (Sciences)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 9
+    },
+    {
+      "id": "tut-bed-senior-phase-and-fet-teaching-technology",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Technology)",
+      "short": "BEd (Senior Phase and FET Teaching) (Technology)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Civil Technology",
+                "Electrical Technology",
+                "Mechanical Technology",
+                "Engineering Graphics & Design",
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "tut-dip-adult-and-community-education-and-training-civil-technology",
+      "name": "Diploma in Adult and Community Education and Training (Civil Technology)",
+      "short": "Dip (Adult and Community Education and Training) (Civil Technology)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Engineering Graphics & Design",
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Civil Technology",
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "tut-dip-adult-and-community-education-and-training-consumer-sciences",
+      "name": "Diploma in Adult and Community Education and Training (Consumer Sciences)",
+      "short": "Dip (Adult and Community Education and Training) (Consumer Sciences)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "tut-dip-adult-and-community-education-and-training-electrical-and-mechanical",
+      "name": "Diploma in Adult and Community Education and Training (Electrical and Mechanical)",
+      "short": "Dip (Adult and Community Education and Training) (Electrical and Mechanical)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "tut-dip-correctional-and-rehabilitation-studies",
+      "name": "Diploma in Correctional and Rehabilitation Studies",
+      "short": "Dip (Correctional and Rehabilitation Studies)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-15",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "tut-dip-integrated-communication",
+      "name": "Diploma in Integrated Communication",
+      "short": "Dip (Integrated Communication)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Preference is given to applicants with level 5 or more for English.",
+      "page": 10
+    },
+    {
+      "id": "tut-dip-journalism",
+      "name": "Diploma in Journalism",
+      "short": "Dip (Journalism)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve North"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "tut-dip-language-practice",
+      "name": "Diploma in Language Practice",
+      "short": "Dip (Language Practice)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "The second language must be an official SA language offered in the programme.",
+      "page": 11
+    },
+    {
+      "id": "tut-dip-law",
+      "name": "Diploma in Law",
+      "short": "Dip (Law)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve South",
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 11
+    },
+    {
+      "id": "tut-dip-legal-support",
+      "name": "Diploma in Legal Support",
+      "short": "Dip (Legal Support)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 11
+    },
+    {
+      "id": "tut-dip-policing",
+      "name": "Diploma in Policing",
+      "short": "Dip (Policing)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Separate route for people employed in law enforcement (5 years' experience + relevant qualification) - see prospectus.",
+      "page": 11
+    },
+    {
+      "id": "tut-dip-public-affairs-admin-of-state",
+      "name": "Diploma in Public Affairs (Admin of State)",
+      "short": "Dip (Public Affairs) (Admin of State)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve South",
+        "Mbombela",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 11
+    },
+    {
+      "id": "tut-dip-public-affairs-local-government",
+      "name": "Diploma in Public Affairs (Local Government)",
+      "short": "Dip (Public Affairs) (Local Government)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Soshanguve South",
+        "Mbombela",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 11
+    },
+    {
+      "id": "tut-dip-traffic-safety-and-municipal-police-management",
+      "name": "Diploma in Traffic Safety and Municipal Police Management",
+      "short": "Dip (Traffic Safety and Municipal Police Management)",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-06-15",
+      "campuses": [
+        "Soshanguve South",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Separate route for people employed in law enforcement - see prospectus.",
+      "page": 12
+    },
+    {
+      "id": "tut-dip-administrative-information-management",
+      "name": "Diploma in Administrative Information Management",
+      "short": "Dip (Administrative Information Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria",
+        "eMalahleni",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-adventure-tourism-management",
+      "name": "Diploma in Adventure Tourism Management",
+      "short": "Dip (Adventure Tourism Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Only offered at Mbombela Campus.",
+      "page": 14
+    },
+    {
+      "id": "tut-dip-casino-resort-management",
+      "name": "Diploma in Casino Resort Management",
+      "short": "Dip (Casino Resort Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-contact-centre-management",
+      "name": "Diploma in Contact Centre Management",
+      "short": "Dip (Contact Centre Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-credit-management",
+      "name": "Diploma in Credit Management",
+      "short": "Dip (Credit Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-ecotourism-management",
+      "name": "Diploma in Ecotourism Management",
+      "short": "Dip (Ecotourism Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Only offered at Mbombela Campus.",
+      "page": 14
+    },
+    {
+      "id": "tut-dip-entrepreneurship",
+      "name": "Diploma in Entrepreneurship",
+      "short": "Dip (Entrepreneurship)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria",
+        "eMalahleni",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-event-management",
+      "name": "Diploma in Event Management",
+      "short": "Dip (Event Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-food-operations-management",
+      "name": "Diploma in Food Operations Management",
+      "short": "Dip (Food Operations Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-hospitality-management",
+      "name": "Diploma in Hospitality Management",
+      "short": "Dip (Hospitality Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-human-resource-management",
+      "name": "Diploma in Human Resource Management",
+      "short": "Dip (Human Resource Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria",
+        "eMalahleni",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-marketing",
+      "name": "Diploma in Marketing",
+      "short": "Dip (Marketing)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria",
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-operations-management",
+      "name": "Diploma in Operations Management",
+      "short": "Dip (Operations Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "tut-dip-computer-science",
+      "name": "Diploma in Computer Science",
+      "short": "Dip (Computer Science)",
+      "type": "diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South",
+        "eMalahleni",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Information Technology"
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-computer-science-extended",
+      "name": "Diploma in Computer Science (Extended)",
+      "short": "Dip (Computer Science) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South",
+        "eMalahleni",
+        "Polokwane"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Information Technology"
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-computer-systems-engineering",
+      "name": "Diploma in Computer Systems Engineering",
+      "short": "Dip (Computer Systems Engineering)",
+      "type": "diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-computer-systems-engineering-extended",
+      "name": "Diploma in Computer Systems Engineering (Extended)",
+      "short": "Dip (Computer Systems Engineering) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-informatics",
+      "name": "Diploma in Informatics",
+      "short": "Dip (Informatics)",
+      "type": "diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-informatics-extended",
+      "name": "Diploma in Informatics (Extended)",
+      "short": "Dip (Informatics) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-information-technology",
+      "name": "Diploma in Information Technology",
+      "short": "Dip (Information Technology)",
+      "type": "diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 7
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-information-technology-extended",
+      "name": "Diploma in Information Technology (Extended)",
+      "short": "Dip (Information Technology) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-multimedia-computing",
+      "name": "Diploma in Multimedia Computing",
+      "short": "Dip (Multimedia Computing)",
+      "type": "diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 7
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Information Technology"
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-multimedia-computing-extended",
+      "name": "Diploma in Multimedia Computing (Extended)",
+      "short": "Dip (Multimedia Computing) (Extended)",
+      "type": "extended-diploma",
+      "faculty": "Information and Communication Technology",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Soshanguve South"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Information Technology"
+      ],
+      "page": 13
+    },
+    {
+      "id": "tut-dip-retail-business-management",
+      "name": "Diploma in Retail Business Management",
+      "short": "Dip (Retail Business Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria",
+        "Online"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "tut-dip-sport-management",
+      "name": "Diploma in Sport Management",
+      "short": "Dip (Sport Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "tut-dip-supply-chain-management",
+      "name": "Diploma in Supply Chain Management",
+      "short": "Dip (Supply Chain Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "tut-dip-tourism-management",
+      "name": "Diploma in Tourism Management",
+      "short": "Dip (Tourism Management)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "tut-dip-work-study",
+      "name": "Diploma in Work Study",
+      "short": "Dip (Work Study)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "tut-hcert-administrative-information-management",
+      "name": "Higher Certificate in Administrative Information Management",
+      "short": "HCert (Administrative Information Management)",
+      "type": "higher-certificate",
+      "faculty": "Management Sciences",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Online presentation.",
+      "page": 15
+    },
+    {
+      "id": "tut-hcert-contact-centre-management",
+      "name": "Higher Certificate in Contact Centre Management",
+      "short": "HCert (Contact Centre Management)",
+      "type": "higher-certificate",
+      "faculty": "Management Sciences",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "Online"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Online presentation.",
+      "page": 15
+    },
+    {
+      "id": "tut-dip-animal-sciences",
+      "name": "Diploma in Animal Sciences",
+      "short": "Dip (Animal Sciences)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Agricultural Sciences",
+        "Life Sciences"
+      ],
+      "page": 16
+    },
+    {
+      "id": "tut-dip-crop-production",
+      "name": "Diploma in Crop Production",
+      "short": "Dip (Crop Production)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "tut-dip-equine-science",
+      "name": "Diploma in Equine Science",
+      "short": "Dip (Equine Science)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 19,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Agricultural Sciences",
+        "Life Sciences"
+      ],
+      "page": 16
+    },
+    {
+      "id": "tut-dip-horticulture",
+      "name": "Diploma in Horticulture",
+      "short": "Dip (Horticulture)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "tut-dip-landscape-technology",
+      "name": "Diploma in Landscape Technology",
+      "short": "Dip (Landscape Technology)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "tut-dip-nature-conservation",
+      "name": "Diploma in Nature Conservation",
+      "short": "Dip (Nature Conservation)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "tut-dip-wildlife-management",
+      "name": "Diploma in Wildlife Management",
+      "short": "Dip (Wildlife Management)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "tut-hcert-forestry-management",
+      "name": "Higher Certificate in Forestry Management",
+      "short": "HCert (Forestry Management)",
+      "type": "higher-certificate",
+      "faculty": "Science",
+      "years": 2,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Mbombela"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "Only offered at Mbombela Campus.",
+      "page": 17
+    },
+    {
+      "id": "tut-benvironmental-health",
+      "name": "Bachelor of Environmental Health",
+      "short": "BEnvironmental Health",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-bnursing",
+      "name": "Bachelor of Nursing",
+      "short": "BNursing",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-06-15",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-bpharm-bachelor-of-pharmacy",
+      "name": "Bachelor of Pharmacy",
+      "short": "BPharm / Bachelor of Pharmacy",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-06-15",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-brad-diagnostic-bachelor-of-radiography-in-diagnostics",
+      "name": "Bachelor of Radiography in Diagnostics",
+      "short": "BRad (Diagnostic) / Bachelor of Radiography in Diagnostics",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-06-15",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-bhsci-biokinetics",
+      "name": "Bachelor of Health Sciences in Biokinetics",
+      "short": "BHSci (Biokinetics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-bhsci-clinical-technology",
+      "name": "Bachelor of Health Sciences in Clinical Technology",
+      "short": "BHSci (Clinical Technology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-bhsci-medical-laboratory-science",
+      "name": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "short": "BHSci (Medical Laboratory Science)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-06-15",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-bhsci-medical-orthotics-and-prosthetics",
+      "name": "Bachelor of Health Sciences in Medical Orthotics and Prosthetics",
+      "short": "BHSci (Medical Orthotics and Prosthetics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-06-15",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-bhsci-veterinary-technology",
+      "name": "Bachelor of Health Sciences in Veterinary Technology",
+      "short": "BHSci (Veterinary Technology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 17
+    },
+    {
+      "id": "tut-dip-kinesiology-and-coaching-science",
+      "name": "Diploma in Kinesiology and Coaching Science",
+      "short": "Dip (Kinesiology and Coaching Science)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "tut-dip-somatic-therapy",
+      "name": "Diploma in Somatic Therapy",
+      "short": "Dip (Somatic Therapy)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "tut-hcert-dental-assisting",
+      "name": "Higher Certificate in Dental Assisting",
+      "short": "HCert (Dental Assisting)",
+      "type": "higher-certificate",
+      "faculty": "Science",
+      "years": 1,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Pretoria"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 1,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "tut-bsc-industrial-chemistry",
+      "name": "Bachelor of Science in Industrial Chemistry",
+      "short": "BSc (Industrial Chemistry)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "tut-dip-analytical-chemistry",
+      "name": "Diploma in Analytical Chemistry",
+      "short": "Dip (Analytical Chemistry)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "tut-dip-biotechnology",
+      "name": "Diploma in Biotechnology",
+      "short": "Dip (Biotechnology)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 18
+    },
+    {
+      "id": "tut-dip-environmental-sciences",
+      "name": "Diploma in Environmental Sciences",
+      "short": "Dip (Environmental Sciences)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Geography",
+        "Life Sciences"
+      ],
+      "page": 18
+    },
+    {
+      "id": "tut-dip-food-technology",
+      "name": "Diploma in Food Technology",
+      "short": "Dip (Food Technology)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "tut-dip-geology",
+      "name": "Diploma in Geology",
+      "short": "Dip (Geology)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "tut-dip-industrial-physics",
+      "name": "Diploma in Industrial Physics",
+      "short": "Dip (Industrial Physics)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "tut-dip-water-science-and-technology",
+      "name": "Diploma in Water Science and Technology",
+      "short": "Dip (Water Science and Technology)",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Life Sciences"
+      ],
+      "page": 19
+    },
+    {
+      "id": "tut-hcert-resource-and-waste-management",
+      "name": "Higher Certificate in Resource and Waste Management",
+      "short": "HCert (Resource and Waste Management)",
+      "type": "higher-certificate",
+      "faculty": "Science",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "tut-hcert-water-treatment",
+      "name": "Higher Certificate in Water Treatment",
+      "short": "HCert (Water Treatment)",
+      "type": "higher-certificate",
+      "faculty": "Science",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Arcadia"
+      ],
+      "routes": [
+        {
+          "aps": 18,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 21,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 19
+    }
+  ]
+}

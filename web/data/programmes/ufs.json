@@ -1,0 +1,2941 @@
+{
+  "university": "ufs",
+  "intake": 2027,
+  "apsRule": "ufs",
+  "source": {
+    "title": "UFS Undergraduate Prospectus 2027",
+    "url": "https://www.ufs.ac.za/docs/librariesprovider44/undergraduate/ufs---ug-prospectus-2027---jan.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "ufs-bachelor-of-commerce",
+      "name": "Bachelor of Commerce",
+      "short": "Bachelor of Commerce",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-economics",
+      "name": "Bachelor of Commerce (Economics)",
+      "short": "Bachelor of Commerce (Economics)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-finance",
+      "name": "Bachelor of Commerce (Finance)",
+      "short": "Bachelor of Commerce (Finance)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-business-analytics",
+      "name": "Bachelor of Commerce (Business Analytics)",
+      "short": "Bachelor of Commerce (Business Analytics)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-marketing",
+      "name": "Bachelor of Commerce (Marketing)",
+      "short": "Bachelor of Commerce (Marketing)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-business-management",
+      "name": "Bachelor of Commerce (Business Management)",
+      "short": "Bachelor of Commerce (Business Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-human-resource-management",
+      "name": "Bachelor of Commerce (Human Resource Management)",
+      "short": "Bachelor of Commerce (Human Resource Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-law",
+      "name": "Bachelor of Commerce (Law)",
+      "short": "Bachelor of Commerce (Law)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-administration",
+      "name": "Bachelor of Administration",
+      "short": "Bachelor of Administration",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein",
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-accounting",
+      "name": "Bachelor of Accounting",
+      "short": "Bachelor of Accounting",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-accounting",
+      "name": "Bachelor of Commerce (Accounting)",
+      "short": "Bachelor of Commerce (Accounting)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-commerce-management",
+      "name": "Bachelor of Commerce (Management)",
+      "short": "Bachelor of Commerce (Management)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein",
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Offered at Qwaqwa Campus.",
+      "page": 10
+    },
+    {
+      "id": "ufs-bachelor-of-education-in-foundation-phase-teaching-qwaqwa-campus",
+      "name": "Bachelor of Education in Foundation Phase Teaching (Qwaqwa Campus)",
+      "short": "Bachelor of Education in Foundation Phase Teaching (Qwaqwa Campus)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein / South Campus / Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Sesotho"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Specialisations in Afrikaans (South Campus), Sesotho (South/Qwaqwa) or isiZulu (Qwaqwa) Home Language - the language must be your Home Language.",
+      "page": 11
+    },
+    {
+      "id": "ufs-bachelor-of-education-in-intermediate-phase-teaching-qwaqwa-campus",
+      "name": "Bachelor of Education in Intermediate Phase Teaching (Qwaqwa Campus)",
+      "short": "Bachelor of Education in Intermediate Phase Teaching (Qwaqwa Campus)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein / South Campus / Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Sesotho"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Sesotho"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "The subjects needed depend on your specialisation (with/without Mathematics; Afrikaans, Sesotho or isiZulu Home Language).",
+      "page": 11
+    },
+    {
+      "id": "ufs-bachelor-of-education-in-senior-phase-and-fet-teaching-qwaqwa-campus",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Qwaqwa Campus)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Qwaqwa Campus)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein / South Campus / Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Engineering Graphics & Design"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Sesotho"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "IsiZulu"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Afrikaans"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Many specialisations (EMS & Accounting, Technology, Sciences, Mathematics, Languages, History, Geography) - each needs different subjects. Check the prospectus table.",
+      "page": 11
+    },
+    {
+      "id": "ufs-bachelor-of-medicine-and-bachelor-of-surgery-mbchb",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 6,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 36,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - it must be your first choice. Closes 31 May 2026.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-medical-science-radiation-science",
+      "name": "Bachelor of Medical Science (Radiation Science)",
+      "short": "Bachelor of Medical Science (Radiation Science)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - it must be your first choice.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-optometry",
+      "name": "Bachelor of Optometry",
+      "short": "Bachelor of Optometry",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - it must be your first choice.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-science-in-physiotherapy",
+      "name": "Bachelor of Science in Physiotherapy",
+      "short": "Bachelor of Science in Physiotherapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - it must be your first choice.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-science-in-dietetics",
+      "name": "Bachelor of Science in Dietetics",
+      "short": "Bachelor of Science in Dietetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - it must be your first choice.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-occupational-therapy",
+      "name": "Bachelor of Occupational Therapy",
+      "short": "Bachelor of Occupational Therapy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - it must be your first choice.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-biokinetics",
+      "name": "Bachelor of Biokinetics",
+      "short": "Bachelor of Biokinetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme - it must be your first choice.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-sport-coaching",
+      "name": "Bachelor of Sport Coaching",
+      "short": "Bachelor of Sport Coaching",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-05-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Selection programme. Closes 31 July 2026.",
+      "page": 12
+    },
+    {
+      "id": "ufs-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "ufs-bachelor-of-science-biological-sciences",
+      "name": "Bachelor of Science (Biological Sciences)",
+      "short": "Bachelor of Science (Biological Sciences)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Majors include Biochemistry, Botany, Entomology, Genetics, Microbiology, Physiology, Zoology, Plant Health and Biodiversity combinations.",
+      "page": 14
+    },
+    {
+      "id": "ufs-bachelor-of-science-forensic-science",
+      "name": "Bachelor of Science (Forensic Science)",
+      "short": "Bachelor of Science (Forensic Science)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection; cumulative AP of at least 17 for Mathematics, Life Sciences and Physical Sciences.",
+      "page": 14
+    },
+    {
+      "id": "ufs-bachelor-of-science-mathematical-sciences",
+      "name": "Bachelor of Science (Mathematical Sciences)",
+      "short": "Bachelor of Science (Mathematical Sciences)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Majors: Mathematics with Applied Mathematics, Chemistry, Mathematical Statistics or Physics.",
+      "page": 14
+    },
+    {
+      "id": "ufs-bachelor-of-science-actuarial-science",
+      "name": "Bachelor of Science (Actuarial Science)",
+      "short": "Bachelor of Science (Actuarial Science)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "ufs-bachelor-of-science-mathematical-statistics-and-related-majors",
+      "name": "Bachelor of Science (Mathematical Statistics and related majors)",
+      "short": "Bachelor of Science (Mathematical Statistics and related majors)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Climate Sciences needs Maths 70% + Physical Sciences 60%; Econometrics and Psychometrics need Maths 70%; Statistics with Economics or Psychology needs Maths 60%.",
+      "page": 15
+    },
+    {
+      "id": "ufs-bachelor-of-science-chemical-sciences",
+      "name": "Bachelor of Science (Chemical Sciences)",
+      "short": "Bachelor of Science (Chemical Sciences)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Chemistry with Biochemistry, Botany or Microbiology needs Life Sciences 60%; Chemistry and Physics does not.",
+      "page": 15
+    },
+    {
+      "id": "ufs-bachelor-of-science-physical-sciences",
+      "name": "Bachelor of Science (Physical Sciences)",
+      "short": "Bachelor of Science (Physical Sciences)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Physics and Agrometeorology, or Physics and Astrophysics (Maths 70%).",
+      "page": 15
+    },
+    {
+      "id": "ufs-bachelor-of-science-physics-and-engineering-subjects",
+      "name": "Bachelor of Science (Physics and Engineering Subjects)",
+      "short": "Bachelor of Science (Physics and Engineering Subjects)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection.",
+      "page": 15
+    },
+    {
+      "id": "ufs-bachelor-of-science-in-agricultural-and-biosystems-engineering",
+      "name": "Bachelor of Science in Agricultural and Biosystems Engineering",
+      "short": "Bachelor of Science in Agricultural and Biosystems Engineering",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection.",
+      "page": 15
+    },
+    {
+      "id": "ufs-bachelor-of-science-geography",
+      "name": "Bachelor of Science (Geography)",
+      "short": "Bachelor of Science (Geography)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Geography and Environmental Science, Geography, or Environmental Soil Science.",
+      "page": 16
+    },
+    {
+      "id": "ufs-bachelor-of-science-geology",
+      "name": "Bachelor of Science (Geology)",
+      "short": "Bachelor of Science (Geology)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "ufs-bachelor-of-science-agricultural-economics",
+      "name": "Bachelor of Science (Agricultural Economics)",
+      "short": "Bachelor of Science (Agricultural Economics)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "ufs-bachelor-of-science-computer-science",
+      "name": "Bachelor of Science (Computer Science)",
+      "short": "Bachelor of Science (Computer Science)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Computer Science with Chemistry or Physics (Maths 60%), with Mathematics, Mathematical Statistics or Data Science (Maths 70%), or with Business Management (Maths 60%, Physical Sciences 50%).",
+      "page": 16
+    },
+    {
+      "id": "ufs-bachelor-of-science-computer-information-systems",
+      "name": "Bachelor of Science (Computer Information Systems)",
+      "short": "Bachelor of Science (Computer Information Systems)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "ufs-bachelor-of-sustainable-food-systems",
+      "name": "Bachelor of Sustainable Food Systems",
+      "short": "Bachelor of Sustainable Food Systems",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        }
+      ],
+      "page": 16
+    },
+    {
+      "id": "ufs-bachelor-of-agriculture",
+      "name": "Bachelor of Agriculture",
+      "short": "Bachelor of Agriculture",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Agricultural Extension, Animal Production, Crop Production, Mixed Farming or Irrigation Management.",
+      "page": 17
+    },
+    {
+      "id": "ufs-bachelor-of-agriculture-agricultural-economics-and-management",
+      "name": "Bachelor of Agriculture (Agricultural Economics and Management)",
+      "short": "Bachelor of Agriculture (Agricultural Economics and Management)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Agricultural Economics needs Maths 50%; Agricultural Management needs Maths 40%.",
+      "page": 17
+    },
+    {
+      "id": "ufs-bachelor-of-science-in-agriculture",
+      "name": "Bachelor of Science in Agriculture",
+      "short": "Bachelor of Science in Agriculture",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Agricultural Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Animal Science, Agrometeorology, Agronomy, Plant Breeding, Plant Pathology or Soil Science.",
+      "page": 17
+    },
+    {
+      "id": "ufs-bachelor-of-architecture",
+      "name": "Bachelor of Architecture",
+      "short": "Bachelor of Architecture",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection - submit the selection form by 31 July 2026.",
+      "page": 18
+    },
+    {
+      "id": "ufs-bachelor-of-science-in-construction-economics-and-management",
+      "name": "Bachelor of Science in Construction Economics and Management",
+      "short": "Bachelor of Science in Construction Economics and Management",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Economics",
+                "Business Studies",
+                "Accounting",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection.",
+      "page": 18
+    },
+    {
+      "id": "ufs-bachelor-of-science-in-construction-management",
+      "name": "Bachelor of Science in Construction Management",
+      "short": "Bachelor of Science in Construction Management",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Economics",
+                "Business Studies",
+                "Accounting",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Compact learning; subject to selection.",
+      "page": 18
+    },
+    {
+      "id": "ufs-bachelor-of-science-in-quantity-surveying",
+      "name": "Bachelor of Science in Quantity Surveying",
+      "short": "Bachelor of Science in Quantity Surveying",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Economics",
+                "Business Studies",
+                "Accounting",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Compact learning; subject to selection.",
+      "page": 18
+    },
+    {
+      "id": "ufs-bachelor-of-science-life-sciences-qwaqwa-campus",
+      "name": "Bachelor of Science (Life Sciences) (Qwaqwa Campus)",
+      "short": "Bachelor of Science (Life Sciences) (Qwaqwa Campus)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "ufs-bachelor-of-science-chemistry-qwaqwa-campus",
+      "name": "Bachelor of Science (Chemistry) (Qwaqwa Campus)",
+      "short": "Bachelor of Science (Chemistry) (Qwaqwa Campus)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "ufs-bachelor-of-science-geography-qwaqwa-campus",
+      "name": "Bachelor of Science (Geography) (Qwaqwa Campus)",
+      "short": "Bachelor of Science (Geography) (Qwaqwa Campus)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "ufs-bachelor-of-science-computer-science-qwaqwa-campus",
+      "name": "Bachelor of Science (Computer Science) (Qwaqwa Campus)",
+      "short": "Bachelor of Science (Computer Science) (Qwaqwa Campus)",
+      "type": "degree",
+      "faculty": "Natural and Agricultural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 32,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 19
+    },
+    {
+      "id": "ufs-higher-certificate-in-music-performance",
+      "name": "Higher Certificate in Music Performance",
+      "short": "Higher Certificate in Music Performance",
+      "type": "higher-certificate",
+      "faculty": "The Humanities",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 20,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection; audition before 30 September 2026.",
+      "page": 20
+    },
+    {
+      "id": "ufs-diploma-in-music",
+      "name": "Diploma in Music",
+      "short": "Diploma in Music",
+      "type": "diploma",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection; audition before 30 September 2026.",
+      "page": 20
+    },
+    {
+      "id": "ufs-bachelor-of-arts-language-practice",
+      "name": "Bachelor of Arts (Language Practice)",
+      "short": "Bachelor of Arts (Language Practice)",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection.",
+      "page": 20
+    },
+    {
+      "id": "ufs-bachelor-of-arts-governance-and-political-transformation",
+      "name": "Bachelor of Arts (Governance and Political Transformation)",
+      "short": "Bachelor of Arts (Governance and Political Transformation)",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "ufs-bachelor-of-arts-integrated-organisational-communication",
+      "name": "Bachelor of Arts (Integrated Organisational Communication)",
+      "short": "Bachelor of Arts (Integrated Organisational Communication)",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "ufs-bachelor-of-arts-journalism",
+      "name": "Bachelor of Arts (Journalism)",
+      "short": "Bachelor of Arts (Journalism)",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "ufs-bachelor-of-arts-fine-arts",
+      "name": "Bachelor of Arts (Fine Arts)",
+      "short": "Bachelor of Arts (Fine Arts)",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection.",
+      "page": 20
+    },
+    {
+      "id": "ufs-bachelor-of-arts-general",
+      "name": "Bachelor of Arts (General)",
+      "short": "Bachelor of Arts (General)",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein",
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "ufs-bachelor-of-arts-languages",
+      "name": "Bachelor of Arts (Languages)",
+      "short": "Bachelor of Arts (Languages)",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "ufs-bachelor-of-music",
+      "name": "Bachelor of Music",
+      "short": "Bachelor of Music",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection; audition and aptitude test before 30 September 2026.",
+      "page": 21
+    },
+    {
+      "id": "ufs-bachelor-of-arts-music",
+      "name": "Bachelor of Arts (Music)",
+      "short": "Bachelor of Arts (Music)",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection; audition before 30 September 2026.",
+      "page": 21
+    },
+    {
+      "id": "ufs-bachelor-of-social-sciences",
+      "name": "Bachelor of Social Sciences",
+      "short": "Bachelor of Social Sciences",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein",
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 21
+    },
+    {
+      "id": "ufs-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Subject to selection.",
+      "page": 21
+    },
+    {
+      "id": "ufs-bachelor-of-community-development",
+      "name": "Bachelor of Community Development",
+      "short": "Bachelor of Community Development",
+      "type": "degree",
+      "faculty": "The Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein",
+        "Qwaqwa"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Offered at Qwaqwa; subject to selection.",
+      "page": 21
+    },
+    {
+      "id": "ufs-bachelor-of-divinity",
+      "name": "Bachelor of Divinity",
+      "short": "Bachelor of Divinity",
+      "type": "degree",
+      "faculty": "Theology and Religion",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bloemfontein"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 22
+    }
+  ]
+}

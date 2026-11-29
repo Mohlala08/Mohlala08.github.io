@@ -1,0 +1,2583 @@
+{
+  "university": "su",
+  "intake": 2027,
+  "apsRule": "average",
+  "source": {
+    "title": "Stellenbosch University undergraduate prospectus NSC/IEB 2027",
+    "url": "https://files.su.ac.za/public/undergraduate-maties/documents/2026-01/su-admissions-booklet-2027.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "su-bachelor-of-agriculture-in-agribusiness-management",
+      "name": "Bachelor of Agriculture in Agribusiness Management",
+      "short": "Bachelor of Agriculture in Agribusiness Management",
+      "type": "degree",
+      "faculty": "AgriSciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Also needs English or Afrikaans (Home or First Additional Language) - see prospectus.",
+      "page": 2
+    },
+    {
+      "id": "su-bachelor-of-science-in-agriculture-agricultural-economics",
+      "name": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "short": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "type": "degree",
+      "faculty": "AgriSciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Also needs English or Afrikaans (Home or First Additional Language) - see prospectus.",
+      "page": 2
+    },
+    {
+      "id": "su-diploma-in-agriculture-elsenburg",
+      "name": "Diploma in Agriculture (Elsenburg)",
+      "short": "Diploma in Agriculture (Elsenburg)",
+      "type": "diploma",
+      "faculty": "AgriSciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 55,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 55,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Offered at Elsenburg. Also needs English or Afrikaans - see prospectus.",
+      "page": 2
+    },
+    {
+      "id": "su-bachelor-of-science-in-agriculture-plant-and-soil-science",
+      "name": "Bachelor of Science in Agriculture (Plant and Soil Science)",
+      "short": "Bachelor of Science in Agriculture (Plant and Soil Science)",
+      "type": "degree",
+      "faculty": "AgriSciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "su-bachelor-of-science-in-agriculture-viticulture-and-oenology",
+      "name": "Bachelor of Science in Agriculture (Viticulture and Oenology)",
+      "short": "Bachelor of Science in Agriculture (Viticulture and Oenology)",
+      "type": "degree",
+      "faculty": "AgriSciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "su-bachelor-of-science-in-agriculture-animal-production-systems",
+      "name": "Bachelor of Science in Agriculture (Animal Production Systems)",
+      "short": "Bachelor of Science in Agriculture (Animal Production Systems)",
+      "type": "degree",
+      "faculty": "AgriSciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "su-bachelor-of-science-in-conservation-ecology",
+      "name": "Bachelor of Science in Conservation Ecology",
+      "short": "Bachelor of Science in Conservation Ecology",
+      "type": "degree",
+      "faculty": "AgriSciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "su-bachelor-of-science-in-food-science",
+      "name": "Bachelor of Science in Food Science",
+      "short": "Bachelor of Science in Food Science",
+      "type": "degree",
+      "faculty": "AgriSciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 3
+    },
+    {
+      "id": "su-bachelor-of-arts-in-humanities",
+      "name": "Bachelor of Arts in Humanities",
+      "short": "Bachelor of Arts in Humanities",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "su-bachelor-of-arts-in-language-and-culture",
+      "name": "Bachelor of Arts in Language and Culture",
+      "short": "Bachelor of Arts in Language and Culture",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "su-bachelor-of-arts-in-development-and-the-environment",
+      "name": "Bachelor of Arts in Development and the Environment",
+      "short": "Bachelor of Arts in Development and the Environment",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": 4
+    },
+    {
+      "id": "su-bachelor-of-arts-in-music",
+      "name": "Bachelor of Arts in Music",
+      "short": "Bachelor of Arts in Music",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "note": "Also needs Grade VII practical standard in your main instrument (or singing) and music theory.",
+      "page": 5
+    },
+    {
+      "id": "su-bachelor-of-music",
+      "name": "Bachelor of Music",
+      "short": "Bachelor of Music",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "note": "Also needs Grade VII practical standard in your main instrument (or singing) and music theory.",
+      "page": 5
+    },
+    {
+      "id": "su-diploma-in-practical-music",
+      "name": "Diploma in Practical Music",
+      "short": "Diploma in Practical Music",
+      "type": "diploma",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "40% in four subjects, plus Grade VII practical standard in your main instrument or singing.",
+      "page": 5
+    },
+    {
+      "id": "su-higher-certificate-in-music",
+      "name": "Higher Certificate in Music",
+      "short": "Higher Certificate in Music",
+      "type": "higher-certificate",
+      "faculty": "Arts and Social Sciences",
+      "years": 1,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": []
+        }
+      ],
+      "note": "Needs Grade V/VI practical standard in your main instrument or singing.",
+      "page": 5
+    },
+    {
+      "id": "su-bachelor-of-arts-in-drama-and-theatre-studies",
+      "name": "Bachelor of Arts in Drama and Theatre Studies",
+      "short": "Bachelor of Arts in Drama and Theatre Studies",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "su-bachelor-of-arts-in-human-resource-management",
+      "name": "Bachelor of Arts in Human Resource Management",
+      "short": "Bachelor of Arts in Human Resource Management",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": 5
+    },
+    {
+      "id": "su-bachelor-of-arts-in-international-studies",
+      "name": "Bachelor of Arts in International Studies",
+      "short": "Bachelor of Arts in International Studies",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "English Home Language 50% or English First Additional Language 60%.",
+      "page": 5
+    },
+    {
+      "id": "su-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "su-bachelor-of-arts-in-visual-arts",
+      "name": "Bachelor of Arts in Visual Arts",
+      "short": "Bachelor of Arts in Visual Arts",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "note": "Portfolio of art due by 1 September.",
+      "page": 6
+    },
+    {
+      "id": "su-bachelor-of-arts-in-political-philosophical-and-economic-studies-ppe",
+      "name": "Bachelor of Arts in Political, Philosophical and Economic Studies (PPE)",
+      "short": "Bachelor of Arts in Political, Philosophical and Economic Studies (PPE)",
+      "type": "degree",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 63,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": 6
+    },
+    {
+      "id": "su-diploma-in-sustainable-development",
+      "name": "Diploma in Sustainable Development",
+      "short": "Diploma in Sustainable Development",
+      "type": "diploma",
+      "faculty": "Arts and Social Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 55,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 55,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "English HL 50% or a higher mark as English FAL - see prospectus.",
+      "page": 6
+    },
+    {
+      "id": "su-bachelor-of-commerce-economic-sciences",
+      "name": "Bachelor of Commerce (Economic Sciences)",
+      "short": "Bachelor of Commerce (Economic Sciences)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language: English or Afrikaans Home Language 50%, or a higher mark as First Additional Language - see prospectus.",
+      "page": 6
+    },
+    {
+      "id": "su-bachelor-of-commerce-management-sciences",
+      "name": "Bachelor of Commerce (Management Sciences)",
+      "short": "Bachelor of Commerce (Management Sciences)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language: English or Afrikaans Home Language 50%, or a higher mark as First Additional Language - see prospectus.",
+      "page": 7
+    },
+    {
+      "id": "su-bachelor-of-commerce-management-sciences-extended-curriculum-programme",
+      "name": "Bachelor of Commerce (Management Sciences) (Extended Curriculum Programme)",
+      "short": "Bachelor of Commerce (Management Sciences) (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language: English or Afrikaans Home Language 50%, or a higher mark as First Additional Language - see prospectus.",
+      "page": 7
+    },
+    {
+      "id": "su-bachelor-of-commerce-mathematical-sciences",
+      "name": "Bachelor of Commerce (Mathematical Sciences)",
+      "short": "Bachelor of Commerce (Mathematical Sciences)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 75
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language: English or Afrikaans Home Language 50%, or a higher mark as First Additional Language - see prospectus.",
+      "page": 7
+    },
+    {
+      "id": "su-bachelor-of-commerce-actuarial-science",
+      "name": "Bachelor of Commerce (Actuarial Science)",
+      "short": "Bachelor of Commerce (Actuarial Science)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 80,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 80
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "If your Home Language is not English, you also need English First Additional Language 75%.",
+      "page": 8
+    },
+    {
+      "id": "su-bachelor-of-commerce-industrial-psychology",
+      "name": "Bachelor of Commerce (Industrial Psychology)",
+      "short": "Bachelor of Commerce (Industrial Psychology)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language: English or Afrikaans Home Language 50%, or a higher mark as First Additional Language - see prospectus.",
+      "page": 8
+    },
+    {
+      "id": "su-bachelor-of-accounting",
+      "name": "Bachelor of Accounting",
+      "short": "Bachelor of Accounting",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language: English or Afrikaans Home Language 50%, or a higher mark as First Additional Language - see prospectus.",
+      "page": 8
+    },
+    {
+      "id": "su-bachelor-of-commerce-international-business",
+      "name": "Bachelor of Commerce (International Business)",
+      "short": "Bachelor of Commerce (International Business)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 80,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "English Home Language 70% (or First Additional Language - see prospectus).",
+      "page": 8
+    },
+    {
+      "id": "su-bachelor-of-commerce-management-accounting",
+      "name": "Bachelor of Commerce (Management Accounting)",
+      "short": "Bachelor of Commerce (Management Accounting)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language: English or Afrikaans Home Language 50%, or a higher mark as First Additional Language - see prospectus.",
+      "page": 9
+    },
+    {
+      "id": "su-bachelor-of-commerce-financial-accounting",
+      "name": "Bachelor of Commerce (Financial Accounting)",
+      "short": "Bachelor of Commerce (Financial Accounting)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language: English or Afrikaans Home Language 50%, or a higher mark as First Additional Language - see prospectus.",
+      "page": 9
+    },
+    {
+      "id": "su-bachelor-of-data-science",
+      "name": "Bachelor of Data Science",
+      "short": "Bachelor of Data Science",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 80,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 80
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Afrikaans or English Home Language 60%.",
+      "page": 3
+    },
+    {
+      "id": "su-bachelor-of-engineering-chemical",
+      "name": "Bachelor of Engineering (Chemical)",
+      "short": "Bachelor of Engineering (Chemical)",
+      "type": "degree",
+      "faculty": "Engineering",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language requirement as in the prospectus (English Home Language 50%, or other combinations).",
+      "page": 10
+    },
+    {
+      "id": "su-bachelor-of-engineering-civil",
+      "name": "Bachelor of Engineering (Civil)",
+      "short": "Bachelor of Engineering (Civil)",
+      "type": "degree",
+      "faculty": "Engineering",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language requirement as in the prospectus (English Home Language 50%, or other combinations).",
+      "page": 10
+    },
+    {
+      "id": "su-bachelor-of-engineering-electrical-and-electronic",
+      "name": "Bachelor of Engineering (Electrical and Electronic)",
+      "short": "Bachelor of Engineering (Electrical and Electronic)",
+      "type": "degree",
+      "faculty": "Engineering",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language requirement as in the prospectus (English Home Language 50%, or other combinations).",
+      "page": 10
+    },
+    {
+      "id": "su-bachelor-of-engineering-electrical-and-electronic-data-engineering",
+      "name": "Bachelor of Engineering (Electrical and Electronic) (Data Engineering)",
+      "short": "Bachelor of Engineering (Electrical and Electronic) (Data Engineering)",
+      "type": "degree",
+      "faculty": "Engineering",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language requirement as in the prospectus (English Home Language 50%, or other combinations).",
+      "page": 10
+    },
+    {
+      "id": "su-bachelor-of-engineering-industrial",
+      "name": "Bachelor of Engineering (Industrial)",
+      "short": "Bachelor of Engineering (Industrial)",
+      "type": "degree",
+      "faculty": "Engineering",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language requirement as in the prospectus (English Home Language 50%, or other combinations).",
+      "page": 10
+    },
+    {
+      "id": "su-bachelor-of-engineering-mechanical",
+      "name": "Bachelor of Engineering (Mechanical)",
+      "short": "Bachelor of Engineering (Mechanical)",
+      "type": "degree",
+      "faculty": "Engineering",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language requirement as in the prospectus (English Home Language 50%, or other combinations).",
+      "page": 10
+    },
+    {
+      "id": "su-bachelor-of-engineering-mechatronic",
+      "name": "Bachelor of Engineering (Mechatronic)",
+      "short": "Bachelor of Engineering (Mechatronic)",
+      "type": "degree",
+      "faculty": "Engineering",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Language requirement as in the prospectus (English Home Language 50%, or other combinations).",
+      "page": 10
+    },
+    {
+      "id": "su-bachelor-of-commerce-law",
+      "name": "Bachelor of Commerce (Law)",
+      "short": "Bachelor of Commerce (Law)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Write the NBTs (AQL and MAT) before 31 July. Language: English/Afrikaans Home Language 60% or First Additional Language 70%.",
+      "page": 11
+    },
+    {
+      "id": "su-bachelor-of-accounting-and-laws-baccllb",
+      "name": "Bachelor of Accounting and Laws (BAccLLB)",
+      "short": "Bachelor of Accounting and Laws (BAccLLB)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 5,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 80,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        },
+        {
+          "aps": 80,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "Write the NBTs (AQL and MAT) before 31 July. Language: English/Afrikaans Home Language 60% or First Additional Language 70%.",
+      "page": 11
+    },
+    {
+      "id": "su-bachelor-of-arts-law",
+      "name": "Bachelor of Arts (Law)",
+      "short": "Bachelor of Arts (Law)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 70,
+          "subjects": [
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Write the NBT (AQL) before 31 July. Language: English/Afrikaans Home Language 60% or First Additional Language 70%.",
+      "page": 11
+    },
+    {
+      "id": "su-bachelor-of-occupational-therapy",
+      "name": "Bachelor of Occupational Therapy",
+      "short": "Bachelor of Occupational Therapy",
+      "type": "degree",
+      "faculty": "Medicine and Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Tygerberg"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 12
+    },
+    {
+      "id": "su-bachelor-of-science-in-physiotherapy",
+      "name": "Bachelor of Science in Physiotherapy",
+      "short": "Bachelor of Science in Physiotherapy",
+      "type": "degree",
+      "faculty": "Medicine and Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Tygerberg"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 12
+    },
+    {
+      "id": "su-bachelor-of-medicine-and-bachelor-of-surgery-mbchb",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Medicine and Health Sciences",
+      "years": 6,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Tygerberg"
+      ],
+      "routes": [
+        {
+          "aps": 75,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 12
+    },
+    {
+      "id": "su-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Medicine and Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Tygerberg"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 12
+    },
+    {
+      "id": "su-bachelor-of-science-in-dietetics",
+      "name": "Bachelor of Science in Dietetics",
+      "short": "Bachelor of Science in Dietetics",
+      "type": "degree",
+      "faculty": "Medicine and Health Sciences",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Tygerberg"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 12
+    },
+    {
+      "id": "su-bachelor-of-science-in-biodiversity-and-ecology",
+      "name": "Bachelor of Science in Biodiversity and Ecology",
+      "short": "Bachelor of Science in Biodiversity and Ecology",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "su-bachelor-of-science-in-human-life-sciences",
+      "name": "Bachelor of Science in Human Life Sciences",
+      "short": "Bachelor of Science in Human Life Sciences",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 60% or 70% depending on your first-year modules.",
+      "page": 13
+    },
+    {
+      "id": "su-bachelor-of-science-in-molecular-biology-and-biotechnology",
+      "name": "Bachelor of Science in Molecular Biology and Biotechnology",
+      "short": "Bachelor of Science in Molecular Biology and Biotechnology",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 60% or 70% depending on your first-year modules.",
+      "page": 13
+    },
+    {
+      "id": "su-bachelor-of-science-in-sport-science",
+      "name": "Bachelor of Science in Sport Science",
+      "short": "Bachelor of Science in Sport Science",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "su-bachelor-of-science-in-chemistry",
+      "name": "Bachelor of Science in Chemistry",
+      "short": "Bachelor of Science in Chemistry",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": 13
+    },
+    {
+      "id": "su-bachelor-of-science-in-earth-science",
+      "name": "Bachelor of Science in Earth Science",
+      "short": "Bachelor of Science in Earth Science",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics 60% or 70% depending on your first-year modules.",
+      "page": 14
+    },
+    {
+      "id": "su-bachelor-of-science-in-geoinformatics",
+      "name": "Bachelor of Science in GeoInformatics",
+      "short": "Bachelor of Science in GeoInformatics",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "su-bachelor-of-science-in-physics",
+      "name": "Bachelor of Science in Physics",
+      "short": "Bachelor of Science in Physics",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "su-bachelor-of-science-in-mathematical-sciences",
+      "name": "Bachelor of Science in Mathematical Sciences",
+      "short": "Bachelor of Science in Mathematical Sciences",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "su-bachelor-of-science-in-computer-science",
+      "name": "Bachelor of Science in Computer Science",
+      "short": "Bachelor of Science in Computer Science",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 14
+    },
+    {
+      "id": "su-bachelor-of-science-interdisciplinary",
+      "name": "Bachelor of Science (Interdisciplinary)",
+      "short": "Bachelor of Science (Interdisciplinary)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 65,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "su-bachelor-of-theology",
+      "name": "Bachelor of Theology",
+      "short": "Bachelor of Theology",
+      "type": "degree",
+      "faculty": "Theology",
+      "years": 3,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": []
+        }
+      ],
+      "page": 15
+    },
+    {
+      "id": "su-bachelor-of-divinity",
+      "name": "Bachelor of Divinity",
+      "short": "Bachelor of Divinity",
+      "type": "degree",
+      "faculty": "Theology",
+      "years": 4,
+      "closing": "2026-07-31",
+      "campuses": [
+        "Stellenbosch"
+      ],
+      "routes": [
+        {
+          "aps": 60,
+          "subjects": []
+        }
+      ],
+      "page": 15
+    }
+  ]
+}

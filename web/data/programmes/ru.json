@@ -1,0 +1,636 @@
+{
+  "university": "ru",
+  "intake": 2027,
+  "apsRule": "ru",
+  "source": {
+    "title": "Rhodes University RU READY Undergraduate Prospectus (March 2026)",
+    "url": "https://www.ru.ac.za/media/rhodesuniversity/content/registrar/documents/information/studentrecruitment/RU_READY_Undergraduate_Prospectus_2026_DIGITAL_A5_Landscape_24pp_18Mar2026.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "ru-bachelor-of-business-science",
+      "name": "Bachelor of Business Science",
+      "short": "Bachelor of Business Science",
+      "type": "degree",
+      "faculty": "Commerce",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 38-44.",
+      "page": 11
+    },
+    {
+      "id": "ru-bachelor-of-commerce",
+      "name": "Bachelor of Commerce",
+      "short": "Bachelor of Commerce",
+      "type": "degree",
+      "faculty": "Commerce",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 40,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 34-39.",
+      "page": 11
+    },
+    {
+      "id": "ru-bachelor-of-economics",
+      "name": "Bachelor of Economics",
+      "short": "Bachelor of Economics",
+      "type": "degree",
+      "faculty": "Commerce",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 40,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 34-39.",
+      "page": 11
+    },
+    {
+      "id": "ru-bachelor-of-commerce-extended-studies",
+      "name": "Bachelor of Commerce (Extended Studies)",
+      "short": "Bachelor of Commerce (Extended Studies)",
+      "type": "extended-degree",
+      "faculty": "Commerce",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "For APS 34-37; includes additional literacy and numeracy courses.",
+      "page": 11
+    },
+    {
+      "id": "ru-bachelor-of-arts",
+      "name": "Bachelor of Arts",
+      "short": "Bachelor of Arts",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 34-44.",
+      "page": 12
+    },
+    {
+      "id": "ru-bachelor-of-social-science",
+      "name": "Bachelor of Social Science",
+      "short": "Bachelor of Social Science",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 34-44.",
+      "page": 12
+    },
+    {
+      "id": "ru-bachelor-of-fine-arts",
+      "name": "Bachelor of Fine Arts",
+      "short": "Bachelor of Fine Arts",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 34-44.",
+      "page": 12
+    },
+    {
+      "id": "ru-bachelor-of-music",
+      "name": "Bachelor of Music",
+      "short": "Bachelor of Music",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 34-44.",
+      "page": 12
+    },
+    {
+      "id": "ru-bachelor-of-journalism",
+      "name": "Bachelor of Journalism",
+      "short": "Bachelor of Journalism",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 34-44.",
+      "page": 12
+    },
+    {
+      "id": "ru-bachelor-of-arts-bachelor-of-social-science-extended-studies",
+      "name": "Bachelor of Social Science (Extended Studies)",
+      "short": "Bachelor of Arts / Bachelor of Social Science (Extended Studies)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "For APS 34-37.",
+      "page": 12
+    },
+    {
+      "id": "ru-bachelor-of-education-foundation-phase-teaching",
+      "name": "Bachelor of Education (Foundation Phase Teaching)",
+      "short": "Bachelor of Education (Foundation Phase Teaching)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 44,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 44,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 39-43.",
+      "page": 14
+    },
+    {
+      "id": "ru-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 6,
+              "homeLanguageLevel": 5
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 40-44. Only a limited number of students enter LLB directly.",
+      "page": 16
+    },
+    {
+      "id": "ru-bachelor-of-pharmacy",
+      "name": "Bachelor of Pharmacy",
+      "short": "Bachelor of Pharmacy",
+      "type": "degree",
+      "faculty": "Pharmacy",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 40-44 with Maths, Life Sciences and Physical Sciences at level 5.",
+      "page": 17
+    },
+    {
+      "id": "ru-bachelor-of-science",
+      "name": "Bachelor of Science",
+      "short": "Bachelor of Science",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 39-44. Printed as Life Sciences level 5 OR Mathematics level 4, Physical Science level 5 - confirm subject combinations with Rhodes.",
+      "page": 19
+    },
+    {
+      "id": "ru-bachelor-of-science-in-information-systems",
+      "name": "Bachelor of Science in Information Systems",
+      "short": "Bachelor of Science in Information Systems",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Makhanda"
+      ],
+      "routes": [
+        {
+          "aps": 45,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Dean's discretion: APS 40-44.",
+      "page": 19
+    }
+  ]
+}

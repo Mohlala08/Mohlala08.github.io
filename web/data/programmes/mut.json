@@ -1,0 +1,1508 @@
+{
+  "university": "mut",
+  "intake": 2027,
+  "apsRule": "mut",
+  "source": {
+    "title": "MUT Undergraduate Prospectus (published May 2026)",
+    "url": "https://www.mut.ac.za/wp-content/uploads/2026/05/MUT-First-Year-Prospectus-2026.pdf",
+    "checked": "2026-11-29",
+    "notes": "Applications via CAO 1 March - 30 September; late applications until 30 November."
+  },
+  "programmes": [
+    {
+      "id": "mut-diploma-in-chemical-engineering",
+      "name": "Diploma in Chemical Engineering",
+      "short": "Diploma in Chemical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "mut-diploma-in-civil-engineering",
+      "name": "Diploma in Civil Engineering",
+      "short": "Diploma in Civil Engineering",
+      "type": "diploma",
+      "faculty": "Engineering",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "mut-diploma-in-surveying",
+      "name": "Diploma in Surveying",
+      "short": "Diploma in Surveying",
+      "type": "diploma",
+      "faculty": "Engineering",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "mut-diploma-in-building",
+      "name": "Diploma in Building",
+      "short": "Diploma in Building",
+      "type": "diploma",
+      "faculty": "Engineering",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "mut-diploma-in-electrical-engineering",
+      "name": "Diploma in Electrical Engineering",
+      "short": "Diploma in Electrical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 20
+    },
+    {
+      "id": "mut-diploma-in-mechanical-engineering",
+      "name": "Diploma in Mechanical Engineering",
+      "short": "Diploma in Mechanical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Engineering Graphics & Design"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Technical Drawing (EGD) or equivalent is required.",
+      "page": 20
+    },
+    {
+      "id": "mut-chemical-engineering-access-course",
+      "name": "Chemical Engineering Access Course",
+      "short": "Chemical Engineering Access Course",
+      "type": "access-programme",
+      "faculty": "Engineering",
+      "years": 0.5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "note": "6-month course for applicants who did not meet the diploma requirements.",
+      "page": 21
+    },
+    {
+      "id": "mut-civil-engineering-access-course",
+      "name": "Civil Engineering Access Course",
+      "short": "Civil Engineering Access Course",
+      "type": "access-programme",
+      "faculty": "Engineering",
+      "years": 0.5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "note": "6-month course for applicants who did not meet the diploma requirements.",
+      "page": 21
+    },
+    {
+      "id": "mut-electrical-engineering-access-course",
+      "name": "Electrical Engineering Access Course",
+      "short": "Electrical Engineering Access Course",
+      "type": "access-programme",
+      "faculty": "Engineering",
+      "years": 0.5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "note": "6-month course for applicants who did not meet the diploma requirements.",
+      "page": 21
+    },
+    {
+      "id": "mut-mechanical-engineering-access-course",
+      "name": "Mechanical Engineering Access Course",
+      "short": "Mechanical Engineering Access Course",
+      "type": "access-programme",
+      "faculty": "Engineering",
+      "years": 0.5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "note": "6-month course for applicants who did not meet the diploma requirements.",
+      "page": 21
+    },
+    {
+      "id": "mut-building-access-course",
+      "name": "Building Access Course",
+      "short": "Building Access Course",
+      "type": "access-programme",
+      "faculty": "Engineering",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "note": "1-year course for applicants who did not meet the diploma requirements.",
+      "page": 21
+    },
+    {
+      "id": "mut-surveying-access-course",
+      "name": "Surveying Access Course",
+      "short": "Surveying Access Course",
+      "type": "access-programme",
+      "faculty": "Engineering",
+      "years": 0.5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "note": "6-month course for applicants who did not meet the diploma requirements.",
+      "page": 21
+    },
+    {
+      "id": "mut-diploma-in-accounting",
+      "name": "Diploma in Accounting",
+      "short": "Diploma in Accounting",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "3 years, or 4 years on the extended route.",
+      "page": 26
+    },
+    {
+      "id": "mut-diploma-in-cost-and-management-accounting",
+      "name": "Diploma in Cost and Management Accounting",
+      "short": "Diploma in Cost and Management Accounting",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "mut-diploma-in-finance-and-accounting-public",
+      "name": "Diploma in Finance and Accounting (Public)",
+      "short": "Diploma in Finance and Accounting (Public)",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "mut-diploma-in-local-government-finance",
+      "name": "Diploma in Local Government Finance",
+      "short": "Diploma in Local Government Finance",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "mut-diploma-in-human-resource-management",
+      "name": "Diploma in Human Resource Management",
+      "short": "Diploma in Human Resource Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 26
+    },
+    {
+      "id": "mut-diploma-in-marketing",
+      "name": "Diploma in Marketing",
+      "short": "Diploma in Marketing",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 4,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "NCV Level 4 route also available - see prospectus.",
+      "page": 27
+    },
+    {
+      "id": "mut-diploma-in-office-management-and-technology",
+      "name": "Diploma in Office Management and Technology",
+      "short": "Diploma in Office Management and Technology",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            }
+          ]
+        }
+      ],
+      "note": "A pass in typing or Computer Studies is an added advantage.",
+      "page": 27
+    },
+    {
+      "id": "mut-diploma-in-public-management",
+      "name": "Diploma in Public Management",
+      "short": "Diploma in Public Management",
+      "type": "diploma",
+      "faculty": "Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4,
+              "homeLanguageLevel": 3
+            }
+          ]
+        }
+      ],
+      "note": "Applicants with a 60% average at N6 level (Public Admin / Public Management) will also be considered.",
+      "page": 27
+    },
+    {
+      "id": "mut-bachelor-of-science-in-environmental-health",
+      "name": "Bachelor of Science in Environmental Health",
+      "short": "Bachelor of Science in Environmental Health",
+      "type": "degree",
+      "faculty": "Applied and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Geography",
+        "Agricultural Sciences"
+      ],
+      "page": 32
+    },
+    {
+      "id": "mut-bachelor-of-health-science-in-medical-laboratory-sciences",
+      "name": "Bachelor of Health Science in Medical Laboratory Sciences",
+      "short": "Bachelor of Health Science in Medical Laboratory Sciences",
+      "type": "degree",
+      "faculty": "Applied and Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "homeLanguageLevel": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "The prospectus lists English Home Language only - confirm with MUT if you take English FAL.",
+      "page": 32
+    },
+    {
+      "id": "mut-diploma-in-agriculture-animal-production",
+      "name": "Diploma in Agriculture (Animal Production)",
+      "short": "Diploma in Agriculture (Animal Production)",
+      "type": "diploma",
+      "faculty": "Applied and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Printed as Mathematics (5) OR Physical Science (3), and Agricultural Science (4) OR Life Science (3) - confirm with MUT.",
+      "page": 32
+    },
+    {
+      "id": "mut-diploma-in-agriculture-crop-production",
+      "name": "Diploma in Agriculture (Crop Production)",
+      "short": "Diploma in Agriculture (Crop Production)",
+      "type": "diploma",
+      "faculty": "Applied and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Printed as Mathematics (5) OR Physical Science (3), and Agricultural Science (4) OR Life Science (3) - confirm with MUT.",
+      "page": 32
+    },
+    {
+      "id": "mut-diploma-in-analytical-chemistry",
+      "name": "Diploma in Analytical Chemistry",
+      "short": "Diploma in Analytical Chemistry",
+      "type": "diploma",
+      "faculty": "Applied and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "mut-diploma-in-community-extension",
+      "name": "Diploma in Community Extension",
+      "short": "Diploma in Community Extension",
+      "type": "diploma",
+      "faculty": "Applied and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Consumer Studies",
+                "Life Sciences",
+                "Geography",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 32
+    },
+    {
+      "id": "mut-diploma-in-nature-conservation",
+      "name": "Diploma in Nature Conservation",
+      "short": "Diploma in Nature Conservation",
+      "type": "diploma",
+      "faculty": "Applied and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences",
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Physical Sciences"
+      ],
+      "page": 33
+    },
+    {
+      "id": "mut-bachelor-of-applied-science-in-nature-conservation",
+      "name": "Bachelor of Applied Science in Nature Conservation",
+      "short": "Bachelor of Applied Science in Nature Conservation",
+      "type": "degree",
+      "faculty": "Applied and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Physical Sciences"
+      ],
+      "page": 33
+    },
+    {
+      "id": "mut-diploma-in-information-technology",
+      "name": "Diploma in Information Technology",
+      "short": "Diploma in Information Technology",
+      "type": "diploma",
+      "faculty": "Applied and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Preference may be given to applicants with Mathematics or Physics.",
+      "page": 33
+    },
+    {
+      "id": "mut-diploma-in-information-technology-extended-curriculum-programme",
+      "name": "Diploma in Information Technology (Extended Curriculum Programme)",
+      "short": "Diploma in Information Technology (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied and Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Umlazi"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 33
+    }
+  ]
+}

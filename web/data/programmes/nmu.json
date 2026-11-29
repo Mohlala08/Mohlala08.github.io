@@ -1,0 +1,6033 @@
+{
+  "university": "nmu",
+  "intake": 2027,
+  "apsRule": "nmu",
+  "source": {
+    "title": "Nelson Mandela University 2027 Undergraduate Guide",
+    "url": "https://www.mandela.ac.za/getmedia/c574ec69-1adc-42c0-9075-04525b58202e/MandelaUni-Undergraduate-Guide",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "nmu-higher-certificate-in-accountancy",
+      "name": "Higher Certificate in Accountancy",
+      "short": "Higher Certificate in Accountancy",
+      "type": "higher-certificate",
+      "faculty": "Business and Economic Sciences",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 305,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 22
+    },
+    {
+      "id": "nmu-higher-certificate-in-business-studies",
+      "name": "Higher Certificate in Business Studies",
+      "short": "Higher Certificate in Business Studies",
+      "type": "higher-certificate",
+      "faculty": "Business and Economic Sciences",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 305,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 22
+    },
+    {
+      "id": "nmu-diploma-in-accountancy",
+      "name": "Diploma in Accountancy",
+      "short": "Diploma in Accountancy",
+      "type": "diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Also: Higher Certificate in Accountancy with 50%+ in all modules. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 23
+    },
+    {
+      "id": "nmu-diploma-in-economics",
+      "name": "Diploma in Economics",
+      "short": "Diploma in Economics",
+      "type": "diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 23
+    },
+    {
+      "id": "nmu-diploma-in-economics-extended-curriculum",
+      "name": "Diploma in Economics (Extended Curriculum)",
+      "short": "Diploma in Economics (Extended Curriculum)",
+      "type": "extended-diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 325,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 24
+    },
+    {
+      "id": "nmu-diploma-in-human-resource-management",
+      "name": "Diploma in Human Resource Management",
+      "short": "Diploma in Human Resource Management",
+      "type": "diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 24
+    },
+    {
+      "id": "nmu-diploma-in-human-resource-management-extended-curriculum",
+      "name": "Diploma in Human Resource Management (Extended Curriculum)",
+      "short": "Diploma in Human Resource Management (Extended Curriculum)",
+      "type": "extended-diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 325,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 24
+    },
+    {
+      "id": "nmu-diploma-in-inventory-and-stores-management",
+      "name": "Diploma in Inventory and Stores Management",
+      "short": "Diploma in Inventory and Stores Management",
+      "type": "diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 305,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 25
+    },
+    {
+      "id": "nmu-diploma-in-logistics",
+      "name": "Diploma in Logistics",
+      "short": "Diploma in Logistics",
+      "type": "diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 25
+    },
+    {
+      "id": "nmu-diploma-in-logistics-extended-curriculum",
+      "name": "Diploma in Logistics (Extended Curriculum)",
+      "short": "Diploma in Logistics (Extended Curriculum)",
+      "type": "extended-diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 325,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 25
+    },
+    {
+      "id": "nmu-diploma-in-management",
+      "name": "Diploma in Management",
+      "short": "Diploma in Management",
+      "type": "diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 26
+    },
+    {
+      "id": "nmu-diploma-in-management-extended-curriculum",
+      "name": "Diploma in Management (Extended Curriculum)",
+      "short": "Diploma in Management (Extended Curriculum)",
+      "type": "extended-diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 325,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 26
+    },
+    {
+      "id": "nmu-diploma-in-marketing",
+      "name": "Diploma in Marketing",
+      "short": "Diploma in Marketing",
+      "type": "diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 27
+    },
+    {
+      "id": "nmu-diploma-in-marketing-extended-curriculum",
+      "name": "Diploma in Marketing (Extended Curriculum)",
+      "short": "Diploma in Marketing (Extended Curriculum)",
+      "type": "extended-diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 325,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 27
+    },
+    {
+      "id": "nmu-diploma-in-tourism-management",
+      "name": "Diploma in Tourism Management",
+      "short": "Diploma in Tourism Management",
+      "type": "diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 28
+    },
+    {
+      "id": "nmu-diploma-in-tourism-management-extended-curriculum",
+      "name": "Diploma in Tourism Management (Extended Curriculum)",
+      "short": "Diploma in Tourism Management (Extended Curriculum)",
+      "type": "extended-diploma",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 325,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 28
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-economics",
+      "name": "Bachelor of Commerce: General (Economics)",
+      "short": "Bachelor of Commerce: General (Economics)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 32
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-economics-extended-curriculum",
+      "name": "Bachelor of Commerce: General (Economics) (Extended Curriculum)",
+      "short": "Bachelor of Commerce: General (Economics) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 32
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-accounting",
+      "name": "Bachelor of Commerce: General (Accounting)",
+      "short": "Bachelor of Commerce: General (Accounting)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 33
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-accounting-extended-curriculum",
+      "name": "Bachelor of Commerce: General (Accounting) (Extended Curriculum)",
+      "short": "Bachelor of Commerce: General (Accounting) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 33
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-business-management",
+      "name": "Bachelor of Commerce: General (Business Management)",
+      "short": "Bachelor of Commerce: General (Business Management)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 34
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-business-management-extended-curriculum",
+      "name": "Bachelor of Commerce: General (Business Management) (Extended Curriculum)",
+      "short": "Bachelor of Commerce: General (Business Management) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 34
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-financial-planning",
+      "name": "Bachelor of Commerce (Financial Planning)",
+      "short": "Bachelor of Commerce (Financial Planning)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 34
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-financial-planning-extended-curriculum",
+      "name": "Bachelor of Commerce (Financial Planning) (Extended Curriculum)",
+      "short": "Bachelor of Commerce (Financial Planning) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 35
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-tourism",
+      "name": "Bachelor of Commerce: General (Tourism)",
+      "short": "Bachelor of Commerce: General (Tourism)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 405,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 36
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-tourism-extended-curriculum",
+      "name": "Bachelor of Commerce: General (Tourism) (Extended Curriculum)",
+      "short": "Bachelor of Commerce: General (Tourism) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 36
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-marketing-and-business-management",
+      "name": "Bachelor of Commerce (Marketing and Business Management)",
+      "short": "Bachelor of Commerce (Marketing and Business Management)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 36
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-hospitality-management",
+      "name": "Bachelor of Commerce (Hospitality Management)",
+      "short": "Bachelor of Commerce (Hospitality Management)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 405,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 37
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-statistics",
+      "name": "Bachelor of Commerce: General (Statistics)",
+      "short": "Bachelor of Commerce: General (Statistics)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 37
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-accounting",
+      "name": "Bachelor of Commerce (Accounting)",
+      "short": "Bachelor of Commerce (Accounting)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 38
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-computer-science-and-information-systems",
+      "name": "Bachelor of Commerce (Computer Science and Information Systems)",
+      "short": "Bachelor of Commerce (Computer Science and Information Systems)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 38
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-economics-and-statistics",
+      "name": "Bachelor of Commerce (Economics and Statistics)",
+      "short": "Bachelor of Commerce (Economics and Statistics)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 38
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-industrial-psychology-and-human-resource-management",
+      "name": "Bachelor of Commerce (Industrial Psychology and Human Resource Management)",
+      "short": "Bachelor of Commerce (Industrial Psychology and Human Resource Management)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 39
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-information-systems-business-management",
+      "name": "Bachelor of Commerce: Information Systems (Business Management)",
+      "short": "Bachelor of Commerce: Information Systems (Business Management)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 39
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-logistics-and-transport-economics",
+      "name": "Bachelor of Commerce (Logistics and Transport Economics)",
+      "short": "Bachelor of Commerce (Logistics and Transport Economics)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 39
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-food-service-management",
+      "name": "Bachelor of Commerce (Food Service Management)",
+      "short": "Bachelor of Commerce (Food Service Management)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 40
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-accounting-science-economics-or-business-management",
+      "name": "Bachelor of Commerce: Accounting Science (Economics or Business Management)",
+      "short": "Bachelor of Commerce: Accounting Science (Economics or Business Management)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 40
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-accounting-science-law",
+      "name": "Bachelor of Commerce: Accounting Science (Law)",
+      "short": "Bachelor of Commerce: Accounting Science (Law)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 70,
+              "homeLanguageMinMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Mathematics requirement assumed as for the other Accounting Science streams - confirm with NMU. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 41
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-accounting-science-computer-science-and-information-systems",
+      "name": "Bachelor of Commerce: Accounting Science (Computer Science and Information Systems)",
+      "short": "Bachelor of Commerce: Accounting Science (Computer Science and Information Systems)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 41
+    },
+    {
+      "id": "nmu-bachelor-of-arts-human-resource-management",
+      "name": "Bachelor of Arts (Human Resource Management)",
+      "short": "Bachelor of Arts (Human Resource Management)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 42
+    },
+    {
+      "id": "nmu-bachelor-of-arts-development-studies",
+      "name": "Bachelor of Arts (Development Studies)",
+      "short": "Bachelor of Arts (Development Studies)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 43
+    },
+    {
+      "id": "nmu-bachelor-of-education-foundation-phase-grades-r-3",
+      "name": "Bachelor of Education: Foundation Phase (Grades R-3)",
+      "short": "Bachelor of Education: Foundation Phase (Grades R-3)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 46
+    },
+    {
+      "id": "nmu-bachelor-of-education-intermediate-phase-grades-4-6",
+      "name": "Bachelor of Education: Intermediate Phase (Grades 4-6)",
+      "short": "Bachelor of Education: Intermediate Phase (Grades 4-6)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 46
+    },
+    {
+      "id": "nmu-bachelor-of-education-senior-phase-and-fet-commerce-stream",
+      "name": "Bachelor of Education: Senior Phase and FET (Commerce stream)",
+      "short": "Bachelor of Education: Senior Phase and FET (Commerce stream)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "FET specialisations need the subject passed at the level shown in the guide. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 47
+    },
+    {
+      "id": "nmu-bachelor-of-education-senior-phase-and-fet-science-stream",
+      "name": "Bachelor of Education: Senior Phase and FET (Science stream)",
+      "short": "Bachelor of Education: Senior Phase and FET (Science stream)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "FET specialisations need the subject passed at the level shown in the guide. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 48
+    },
+    {
+      "id": "nmu-bachelor-of-education-senior-phase-and-fet-humanities-stream",
+      "name": "Bachelor of Education: Senior Phase and FET (Humanities stream)",
+      "short": "Bachelor of Education: Senior Phase and FET (Humanities stream)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 405,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 405,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Afrikaans",
+                "IsiXhosa"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Geography specialisation needs Mathematics 60%. Languages, History, Geography specialisations need 55% in that subject. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 48
+    },
+    {
+      "id": "nmu-higher-certificate-in-mechatronic-engineering",
+      "name": "Higher Certificate in Mechatronic Engineering",
+      "short": "Higher Certificate in Mechatronic Engineering",
+      "type": "higher-certificate",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 54
+    },
+    {
+      "id": "nmu-higher-certificate-in-renewable-energy-engineering",
+      "name": "Higher Certificate in Renewable Energy Engineering",
+      "short": "Higher Certificate in Renewable Energy Engineering",
+      "type": "higher-certificate",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 54
+    },
+    {
+      "id": "nmu-bachelor-of-engineering-mechatronics",
+      "name": "Bachelor of Engineering (Mechatronics)",
+      "short": "Bachelor of Engineering (Mechatronics)",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 57
+    },
+    {
+      "id": "nmu-bachelor-of-engineering-technology-electrical-engineering",
+      "name": "Bachelor of Engineering Technology (Electrical Engineering)",
+      "short": "Bachelor of Engineering Technology (Electrical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 58
+    },
+    {
+      "id": "nmu-bachelor-of-engineering-technology-industrial-engineering",
+      "name": "Bachelor of Engineering Technology (Industrial Engineering)",
+      "short": "Bachelor of Engineering Technology (Industrial Engineering)",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 59
+    },
+    {
+      "id": "nmu-bachelor-of-engineering-technology-mechanical-engineering",
+      "name": "Bachelor of Engineering Technology (Mechanical Engineering)",
+      "short": "Bachelor of Engineering Technology (Mechanical Engineering)",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 59
+    },
+    {
+      "id": "nmu-bachelor-of-engineering-technology-marine-engineering",
+      "name": "Bachelor of Engineering Technology (Marine Engineering)",
+      "short": "Bachelor of Engineering Technology (Marine Engineering)",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 60
+    },
+    {
+      "id": "nmu-bachelor-of-engineering-technology-civil-engineering",
+      "name": "Bachelor of Engineering Technology (Civil Engineering)",
+      "short": "Bachelor of Engineering Technology (Civil Engineering)",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 70
+    },
+    {
+      "id": "nmu-diploma-in-architectural-technology",
+      "name": "Diploma in Architectural Technology",
+      "short": "Diploma in Architectural Technology",
+      "type": "diploma",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Portfolio and interview required. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 61
+    },
+    {
+      "id": "nmu-diploma-in-interior-design",
+      "name": "Diploma in Interior Design",
+      "short": "Diploma in Interior Design",
+      "type": "diploma",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 315,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 315,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Departmental selection with a creative portfolio and interview. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 62
+    },
+    {
+      "id": "nmu-bachelor-of-architectural-studies",
+      "name": "Bachelor of Architectural Studies",
+      "short": "Bachelor of Architectural Studies",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Selection by creative portfolio and interview. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 66
+    },
+    {
+      "id": "nmu-diploma-in-building",
+      "name": "Diploma in Building",
+      "short": "Diploma in Building",
+      "type": "diploma",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Departmental selection. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 67
+    },
+    {
+      "id": "nmu-bachelor-of-science-in-construction-economics",
+      "name": "Bachelor of Science in Construction Economics",
+      "short": "Bachelor of Science in Construction Economics",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Departmental selection on academic merit. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 69
+    },
+    {
+      "id": "nmu-bachelor-of-science-in-construction-management",
+      "name": "Bachelor of Science in Construction Management",
+      "short": "Bachelor of Science in Construction Management",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 69
+    },
+    {
+      "id": "nmu-bachelor-of-human-settlement-development",
+      "name": "Bachelor of Human Settlement Development",
+      "short": "Bachelor of Human Settlement Development",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 70
+    },
+    {
+      "id": "nmu-higher-certificate-in-it-user-support-services",
+      "name": "Higher Certificate in IT (User Support Services)",
+      "short": "Higher Certificate in IT (User Support Services)",
+      "type": "higher-certificate",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 305,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 71
+    },
+    {
+      "id": "nmu-diploma-in-it-software-development",
+      "name": "Diploma in IT (Software Development)",
+      "short": "Diploma in IT (Software Development)",
+      "type": "diploma",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 71
+    },
+    {
+      "id": "nmu-diploma-in-it-communication-networks",
+      "name": "Diploma in IT (Communication Networks)",
+      "short": "Diploma in IT (Communication Networks)",
+      "type": "diploma",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 71
+    },
+    {
+      "id": "nmu-diploma-in-it-support-services",
+      "name": "Diploma in IT (Support Services)",
+      "short": "Diploma in IT (Support Services)",
+      "type": "diploma",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 72
+    },
+    {
+      "id": "nmu-bachelor-of-information-technology",
+      "name": "Bachelor of Information Technology",
+      "short": "Bachelor of Information Technology",
+      "type": "degree",
+      "faculty": "Engineering, the Built Environment and Technology",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 72
+    },
+    {
+      "id": "nmu-bachelor-of-environmental-health",
+      "name": "Bachelor of Environmental Health",
+      "short": "Bachelor of Environmental Health",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Departmental selection. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 76
+    },
+    {
+      "id": "nmu-bachelor-of-arts-in-psychology",
+      "name": "Bachelor of Arts in Psychology",
+      "short": "Bachelor of Arts in Psychology",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 77
+    },
+    {
+      "id": "nmu-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Departmental selection. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 78
+    },
+    {
+      "id": "nmu-bachelor-of-science-in-dietetics",
+      "name": "Bachelor of Science in Dietetics",
+      "short": "Bachelor of Science in Dietetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 79
+    },
+    {
+      "id": "nmu-diploma-in-sport-management",
+      "name": "Diploma in Sport Management",
+      "short": "Diploma in Sport Management",
+      "type": "diploma",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Active participation in competitive sport required. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 80
+    },
+    {
+      "id": "nmu-bachelor-of-human-movement-science",
+      "name": "Bachelor of Human Movement Science",
+      "short": "Bachelor of Human Movement Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Medical examination required. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 80
+    },
+    {
+      "id": "nmu-bachelor-of-health-sciences-in-biokinetics",
+      "name": "Bachelor of Health Sciences in Biokinetics",
+      "short": "Bachelor of Health Sciences in Biokinetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Satisfactory medical report required. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 81
+    },
+    {
+      "id": "nmu-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 82
+    },
+    {
+      "id": "nmu-bachelor-of-nursing-extended-curriculum",
+      "name": "Bachelor of Nursing (Extended Curriculum)",
+      "short": "Bachelor of Nursing (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Health Sciences",
+      "years": 5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 82
+    },
+    {
+      "id": "nmu-bachelor-of-radiography-in-diagnostics",
+      "name": "Bachelor of Radiography in Diagnostics",
+      "short": "Bachelor of Radiography in Diagnostics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Departmental selection; physical fitness required. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 83
+    },
+    {
+      "id": "nmu-bachelor-of-emergency-medical-care",
+      "name": "Bachelor of Emergency Medical Care",
+      "short": "Bachelor of Emergency Medical Care",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 65
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Interview, medical and physical assessment. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 84
+    },
+    {
+      "id": "nmu-bachelor-of-health-sciences-in-medical-laboratory-science",
+      "name": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "short": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Departmental selection on merit. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 84
+    },
+    {
+      "id": "nmu-bachelor-of-pharmacy",
+      "name": "Bachelor of Pharmacy",
+      "short": "Bachelor of Pharmacy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Selection on merit; places limited. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 85
+    },
+    {
+      "id": "nmu-bachelor-of-medicine-and-bachelor-of-surgery-mbchb",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 6,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 430,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 86
+    },
+    {
+      "id": "nmu-bachelor-of-visual-art",
+      "name": "Bachelor of Visual Art",
+      "short": "Bachelor of Visual Art",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": []
+        }
+      ],
+      "note": "Portfolio and interview; the portfolio is the main factor. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 90
+    },
+    {
+      "id": "nmu-diploma-in-music",
+      "name": "Diploma in Music",
+      "short": "Diploma in Music",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 290,
+          "subjects": []
+        }
+      ],
+      "note": "Audition required. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 93
+    },
+    {
+      "id": "nmu-bachelor-of-music-school-music-performing-arts-music-technology-or-general",
+      "name": "Bachelor of Music (School Music, Performing Arts, Music Technology or General)",
+      "short": "Bachelor of Music (School Music, Performing Arts, Music Technology or General)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": []
+        }
+      ],
+      "note": "Grade 6 practical and Grade 5 theory, audition and theory test. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 94
+    },
+    {
+      "id": "nmu-bachelor-of-music-extended-curriculum",
+      "name": "Bachelor of Music (Extended Curriculum)",
+      "short": "Bachelor of Music (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": []
+        }
+      ],
+      "note": "Departmental selection. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 94
+    },
+    {
+      "id": "nmu-diploma-in-public-relations-management",
+      "name": "Diploma in Public Relations Management",
+      "short": "Diploma in Public Relations Management",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 98
+    },
+    {
+      "id": "nmu-bachelor-of-arts",
+      "name": "Bachelor of Arts",
+      "short": "Bachelor of Arts",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 99
+    },
+    {
+      "id": "nmu-bachelor-of-arts-media-communication-and-culture",
+      "name": "Bachelor of Arts (Media, Communication and Culture)",
+      "short": "Bachelor of Arts (Media, Communication and Culture)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 100
+    },
+    {
+      "id": "nmu-diploma-in-public-management",
+      "name": "Diploma in Public Management",
+      "short": "Diploma in Public Management",
+      "type": "diploma",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 325,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 325,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 101
+    },
+    {
+      "id": "nmu-diploma-in-public-management-extended-curriculum",
+      "name": "Diploma in Public Management (Extended Curriculum)",
+      "short": "Diploma in Public Management (Extended Curriculum)",
+      "type": "extended-diploma",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 290,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 30
+            }
+          ]
+        },
+        {
+          "aps": 305,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 305,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 101
+    },
+    {
+      "id": "nmu-bachelor-of-arts-politics-and-economics",
+      "name": "Bachelor of Arts (Politics and Economics)",
+      "short": "Bachelor of Arts (Politics and Economics)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English",
+                "Afrikaans",
+                "IsiZulu",
+                "IsiXhosa",
+                "Sepedi",
+                "Setswana",
+                "Sesotho",
+                "Xitsonga",
+                "Tshivenda",
+                "IsiNdebele",
+                "SiSwati"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 103
+    },
+    {
+      "id": "nmu-bachelor-of-administration-public-administration",
+      "name": "Bachelor of Administration (Public Administration)",
+      "short": "Bachelor of Administration (Public Administration)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 35
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 365,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 103
+    },
+    {
+      "id": "nmu-higher-certificate-in-law-enforcement",
+      "name": "Higher Certificate in Law Enforcement",
+      "short": "Higher Certificate in Law Enforcement",
+      "type": "higher-certificate",
+      "faculty": "Law",
+      "years": 1,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 310,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 55,
+              "homeLanguageMinMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 106
+    },
+    {
+      "id": "nmu-diploma-in-law-enforcement",
+      "name": "Diploma in Law Enforcement",
+      "short": "Diploma in Law Enforcement",
+      "type": "diploma",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 60,
+              "homeLanguageMinMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 106
+    },
+    {
+      "id": "nmu-bachelor-of-arts-law",
+      "name": "Bachelor of Arts (Law)",
+      "short": "Bachelor of Arts (Law)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 70,
+              "homeLanguageMinMark": 65
+            }
+          ]
+        },
+        {
+          "aps": 405,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 75
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 70,
+              "homeLanguageMinMark": 65
+            }
+          ]
+        },
+        {
+          "aps": 405,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 75
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 70,
+              "homeLanguageMinMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 107
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-law",
+      "name": "Bachelor of Commerce (Law)",
+      "short": "Bachelor of Commerce (Law)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 70,
+              "homeLanguageMinMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 107
+    },
+    {
+      "id": "nmu-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 70,
+              "homeLanguageMinMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 108
+    },
+    {
+      "id": "nmu-bachelor-of-laws-llb-extended-curriculum",
+      "name": "Bachelor of Laws (LLB) (Extended Curriculum)",
+      "short": "Bachelor of Laws (LLB) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Law",
+      "years": 5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            }
+          ]
+        },
+        {
+          "aps": 385,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 70
+            },
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": null,
+              "minMark": 65,
+              "homeLanguageMinMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 109
+    },
+    {
+      "id": "nmu-diploma-in-agricultural-management",
+      "name": "Diploma in Agricultural Management",
+      "short": "Diploma in Agricultural Management",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Also offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 112
+    },
+    {
+      "id": "nmu-diploma-in-analytical-chemistry",
+      "name": "Diploma in Analytical Chemistry",
+      "short": "Diploma in Analytical Chemistry",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 112
+    },
+    {
+      "id": "nmu-diploma-in-game-ranch-management",
+      "name": "Diploma in Game Ranch Management",
+      "short": "Diploma in Game Ranch Management",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 112
+    },
+    {
+      "id": "nmu-diploma-in-polymer-technology",
+      "name": "Diploma in Polymer Technology",
+      "short": "Diploma in Polymer Technology",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 113
+    },
+    {
+      "id": "nmu-diploma-in-chemical-process-technology",
+      "name": "Diploma in Chemical Process Technology",
+      "short": "Diploma in Chemical Process Technology",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 350,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 55
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Not suitable if you have a history of asthma or lung disease. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 113
+    },
+    {
+      "id": "nmu-bachelor-of-science-biological-sciences",
+      "name": "Bachelor of Science (Biological Sciences)",
+      "short": "Bachelor of Science (Biological Sciences)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 115
+    },
+    {
+      "id": "nmu-bachelor-of-science-biological-sciences-extended-curriculum",
+      "name": "Bachelor of Science (Biological Sciences) (Extended Curriculum)",
+      "short": "Bachelor of Science (Biological Sciences) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 115
+    },
+    {
+      "id": "nmu-bachelor-of-science-biochemistry-chemistry-microbiology-and-physiology",
+      "name": "Bachelor of Science (Biochemistry, Chemistry, Microbiology and Physiology)",
+      "short": "Bachelor of Science (Biochemistry, Chemistry, Microbiology and Physiology)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 116
+    },
+    {
+      "id": "nmu-bachelor-of-science-biochemistry-chemistry-microbiology-and-physiology-extended-curriculum",
+      "name": "Bachelor of Science (Biochemistry, Chemistry, Microbiology and Physiology) (Extended Curriculum)",
+      "short": "Bachelor of Science (Biochemistry, Chemistry, Microbiology and Physiology) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 116
+    },
+    {
+      "id": "nmu-bachelor-of-science-environmental-sciences",
+      "name": "Bachelor of Science (Environmental Sciences)",
+      "short": "Bachelor of Science (Environmental Sciences)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 116
+    },
+    {
+      "id": "nmu-bachelor-of-science-environmental-sciences-extended-curriculum",
+      "name": "Bachelor of Science (Environmental Sciences) (Extended Curriculum)",
+      "short": "Bachelor of Science (Environmental Sciences) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 116
+    },
+    {
+      "id": "nmu-bachelor-of-science-geosciences-geology-and-geography",
+      "name": "Bachelor of Science: Geosciences (Geology and Geography)",
+      "short": "Bachelor of Science: Geosciences (Geology and Geography)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 60
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 117
+    },
+    {
+      "id": "nmu-bachelor-of-science-geosciences-geology-and-geography-extended-curriculum",
+      "name": "Bachelor of Science: Geosciences (Geology and Geography) (Extended Curriculum)",
+      "short": "Bachelor of Science: Geosciences (Geology and Geography) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Science",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 117
+    },
+    {
+      "id": "nmu-bachelor-of-science-computer-science",
+      "name": "Bachelor of Science (Computer Science)",
+      "short": "Bachelor of Science (Computer Science)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 117
+    },
+    {
+      "id": "nmu-bachelor-of-science-physical-science-and-mathematics",
+      "name": "Bachelor of Science (Physical Science and Mathematics)",
+      "short": "Bachelor of Science (Physical Science and Mathematics)",
+      "type": "degree",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Gqeberha"
+      ],
+      "routes": [
+        {
+          "aps": 410,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 65
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 119
+    },
+    {
+      "id": "nmu-diploma-in-forestry",
+      "name": "Diploma in Forestry",
+      "short": "Diploma in Forestry",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "George"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Offered on the George Campus. Departmental selection. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 122
+    },
+    {
+      "id": "nmu-diploma-in-nature-conservation",
+      "name": "Diploma in Nature Conservation",
+      "short": "Diploma in Nature Conservation",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "George"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 123
+    },
+    {
+      "id": "nmu-diploma-in-wood-technology",
+      "name": "Diploma in Wood Technology",
+      "short": "Diploma in Wood Technology",
+      "type": "diploma",
+      "faculty": "Science",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "George"
+      ],
+      "routes": [
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 330,
+          "subjects": [
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": null,
+              "minMark": 40
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": null,
+              "minMark": 40
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        },
+        {
+          "aps": 345,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": null,
+              "minMark": 60
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": null,
+              "minMark": 55
+            }
+          ]
+        }
+      ],
+      "note": "Offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 123
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-george-campus",
+      "name": "Bachelor of Commerce: General (George Campus)",
+      "short": "Bachelor of Commerce: General (George Campus)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "George"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 130
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-george-campus-extended-curriculum",
+      "name": "Bachelor of Commerce: General (George Campus) (Extended Curriculum)",
+      "short": "Bachelor of Commerce: General (George Campus) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "George"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 130
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-accounting-george-campus",
+      "name": "Bachelor of Commerce (General Accounting) (George Campus)",
+      "short": "Bachelor of Commerce (General Accounting) (George Campus)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "George"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 132
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-accounting-george-campus-extended-curriculum",
+      "name": "Bachelor of Commerce (General Accounting) (George Campus) (Extended Curriculum)",
+      "short": "Bachelor of Commerce (General Accounting) (George Campus) (Extended Curriculum)",
+      "type": "extended-degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "George"
+      ],
+      "routes": [
+        {
+          "aps": 370,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 45
+            }
+          ]
+        }
+      ],
+      "note": "Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 132
+    },
+    {
+      "id": "nmu-bachelor-of-commerce-general-business-management-and-industrial-and-organisational-psychology",
+      "name": "Bachelor of Commerce: General (Business Management and Industrial and Organisational Psychology)",
+      "short": "Bachelor of Commerce: General (Business Management and Industrial and Organisational Psychology)",
+      "type": "degree",
+      "faculty": "Business and Economic Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "George"
+      ],
+      "routes": [
+        {
+          "aps": 390,
+          "subjects": [
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": null,
+              "minMark": 50
+            }
+          ]
+        }
+      ],
+      "note": "Offered on the George Campus. Quintile 1-3 schools: +7 AS if Life Orientation is 50%+.",
+      "page": 133
+    }
+  ]
+}

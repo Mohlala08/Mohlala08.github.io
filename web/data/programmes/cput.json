@@ -1,0 +1,3358 @@
+{
+  "university": "cput",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "CPUT online prospectus (partial - programmes with published NSC requirements)",
+    "url": "https://prospectus.cput.ac.za/",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "cput-bachelor-of-engineering-technology-in-chemical-engineering",
+      "name": "Bachelor of Engineering Technology in Chemical Engineering",
+      "short": "Bachelor of Engineering Technology in Chemical Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 36 (calculated with CPUT's Method 2 - confirm your score with CPUT).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPETCE&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-engineering-technology-in-computer-engineering",
+      "name": "Bachelor of Engineering Technology in Computer Engineering",
+      "short": "Bachelor of Engineering Technology in Computer Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Computer Applications Technology",
+        "Information Technology",
+        "Electrical Technology"
+      ],
+      "note": "CPUT minimum APS 36 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPETCP&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-engineering-technology-in-electrical-engineering",
+      "name": "Bachelor of Engineering Technology in Electrical Engineering",
+      "short": "Bachelor of Engineering Technology in Electrical Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Computer Applications Technology",
+        "Information Technology",
+        "Electrical Technology"
+      ],
+      "note": "CPUT minimum APS 36 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPETEE&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-engineering-technology-in-civil-engineering",
+      "name": "Bachelor of Engineering Technology in Civil Engineering",
+      "short": "Bachelor of Engineering Technology in Civil Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 36 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BGENCV&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-geomatics",
+      "name": "Bachelor of Geomatics",
+      "short": "Bachelor of Geomatics",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 36 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPGMTS&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-marine-engineering",
+      "name": "Bachelor of Marine Engineering",
+      "short": "Bachelor of Marine Engineering",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 36 (CPUT Method 2). SAMSA eyesight and medical required.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPMARE&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-marine-engineering-extended-curriculum-programme",
+      "name": "Bachelor of Marine Engineering (Extended Curriculum Programme)",
+      "short": "Bachelor of Marine Engineering (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 5,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 31-35 (Method 2); 28-30 may be waitlisted. SAMSA eyesight and medical required.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPMARX&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-nautical-science",
+      "name": "Bachelor of Nautical Science",
+      "short": "Bachelor of Nautical Science",
+      "type": "degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 36 (CPUT Method 2). SAMSA eyesight and medical required.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BGNSCI&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-nautical-science-extended-curriculum-programme",
+      "name": "Bachelor of Nautical Science (Extended Curriculum Programme)",
+      "short": "Bachelor of Nautical Science (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Engineering and the Built Environment",
+      "years": 5,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Technical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 31-35 (Method 2); 28-30 may be waitlisted.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BGNSCX&f=140"
+    },
+    {
+      "id": "cput-diploma-in-engineering-technology-in-electrical-engineering",
+      "name": "Diploma in Engineering Technology in Electrical Engineering",
+      "short": "Diploma in Engineering Technology in Electrical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 30 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D2ETEE&f=140"
+    },
+    {
+      "id": "cput-diploma-in-engineering-technology-in-electrical-engineering-extended-curriculum-programme",
+      "name": "Diploma in Engineering Technology in Electrical Engineering (Extended Curriculum Programme)",
+      "short": "Diploma in Engineering Technology in Electrical Engineering (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Space permitting, CPUT may admit to the ECP with English 50% and one of Maths/Physical Science at 50% and the other at 45%.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D2ETEX&f=140"
+    },
+    {
+      "id": "cput-diploma-in-engineering-technology-in-computer-engineering",
+      "name": "Diploma in Engineering Technology in Computer Engineering",
+      "short": "Diploma in Engineering Technology in Computer Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 30 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D2ENCE&f=140"
+    },
+    {
+      "id": "cput-diploma-in-engineering-technology-in-computer-engineering-extended-curriculum-programme",
+      "name": "Diploma in Engineering Technology in Computer Engineering (Extended Curriculum Programme)",
+      "short": "Diploma in Engineering Technology in Computer Engineering (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Electrical Technology"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Space permitting, CPUT may admit to the ECP with English 50% and one of Maths/Physical Science at 50% and the other at 45%.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D2ENCX&f=140"
+    },
+    {
+      "id": "cput-diploma-in-chemical-engineering",
+      "name": "Diploma in Chemical Engineering",
+      "short": "Diploma in Chemical Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 30 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3CHME&f=140"
+    },
+    {
+      "id": "cput-diploma-in-chemical-engineering-extended-curriculum-programme",
+      "name": "Diploma in Chemical Engineering (Extended Curriculum Programme)",
+      "short": "Diploma in Chemical Engineering (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Space permitting, CPUT may admit to the ECP with English 50% and one of Maths/Physical Science at 50% and the other at 45%.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3CHMX&f=140"
+    },
+    {
+      "id": "cput-diploma-in-civil-engineering",
+      "name": "Diploma in Civil Engineering",
+      "short": "Diploma in Civil Engineering",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 30 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3CIVL&f=140"
+    },
+    {
+      "id": "cput-diploma-in-civil-engineering-extended-curriculum-programme",
+      "name": "Diploma in Civil Engineering (Extended Curriculum Programme)",
+      "short": "Diploma in Civil Engineering (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Space permitting, CPUT may admit to the ECP with English 50% and one of Maths/Physical Science at 50% and the other at 45%.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3CIVX&f=140"
+    },
+    {
+      "id": "cput-diploma-in-geomatics",
+      "name": "Diploma in Geomatics",
+      "short": "Diploma in Geomatics",
+      "type": "diploma",
+      "faculty": "Engineering and the Built Environment",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Technical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 30 (CPUT Method 2).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3GMTS&f=140"
+    },
+    {
+      "id": "cput-bachelor-of-health-sciences-in-medical-laboratory-science",
+      "name": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "short": "Bachelor of Health Sciences in Medical Laboratory Science",
+      "type": "degree",
+      "faculty": "Health and Wellness Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 38+ (preference to higher APS).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPMLSC&f=180"
+    },
+    {
+      "id": "cput-bachelor-of-health-sciences-in-medical-laboratory-science-extended-curriculum-programme",
+      "name": "Bachelor of Health Sciences in Medical Laboratory Science (Extended Curriculum Programme)",
+      "short": "Bachelor of Health Sciences in Medical Laboratory Science (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Health and Wellness Sciences",
+      "years": 5,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 30-37. Level 3 (48%+) in Maths or Physical Science may be considered, space permitting.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPMLSX&f=180"
+    },
+    {
+      "id": "cput-higher-certificate-in-dental-assisting",
+      "name": "Higher Certificate in Dental Assisting",
+      "short": "Higher Certificate in Dental Assisting",
+      "type": "higher-certificate",
+      "faculty": "Health and Wellness Sciences",
+      "years": 1,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": []
+        }
+      ],
+      "note": "CPUT minimum APS 25. Also requires 8 hours of job shadowing at a dental practice.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=HCDNAS&f=180"
+    },
+    {
+      "id": "cput-bachelor-of-environmental-health",
+      "name": "Bachelor of Environmental Health",
+      "short": "Bachelor of Environmental Health",
+      "type": "degree",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 32 with Maths, 33 with Technical Maths.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPENVH&f=20"
+    },
+    {
+      "id": "cput-bachelor-of-environmental-health-extended-curriculum-programme",
+      "name": "Bachelor of Environmental Health (Extended Curriculum Programme)",
+      "short": "Bachelor of Environmental Health (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Applied Sciences",
+      "years": 5,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 30 with Maths, 31 with Technical Maths.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPENVX&f=20"
+    },
+    {
+      "id": "cput-bachelor-of-food-science-and-technology",
+      "name": "Bachelor of Food Science and Technology",
+      "short": "Bachelor of Food Science and Technology",
+      "type": "degree",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 2,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 32. The two extra subjects may not be languages.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BPFSTH&f=20"
+    },
+    {
+      "id": "cput-diploma-in-consumer-science-in-food-and-nutrition",
+      "name": "Diploma in Consumer Science in Food and Nutrition",
+      "short": "Diploma in Consumer Science in Food and Nutrition",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 28 with Maths, 29 with Technical Maths.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3CSFN&f=20"
+    },
+    {
+      "id": "cput-diploma-in-consumer-science-in-food-and-nutrition-extended-curriculum-programme",
+      "name": "Diploma in Consumer Science in Food and Nutrition (Extended Curriculum Programme)",
+      "short": "Diploma in Consumer Science in Food and Nutrition (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 26 with Maths, 27 with Technical Maths.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3CNSX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-agricultural-management",
+      "name": "Diploma in Agricultural Management",
+      "short": "Diploma in Agricultural Management",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT counts all subjects except Life Orientation: APS 32 with Maths, 33 Technical Maths, 34 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3AGRM&f=20"
+    },
+    {
+      "id": "cput-diploma-in-agricultural-management-extended-curriculum-programme",
+      "name": "Diploma in Agricultural Management (Extended Curriculum Programme)",
+      "short": "Diploma in Agricultural Management (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT counts all subjects except Life Orientation: APS 30 with Maths, 31 Technical Maths, 32 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3AGMX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-agriculture",
+      "name": "Diploma in Agriculture",
+      "short": "Diploma in Agriculture",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT counts all subjects except Life Orientation: APS 32 with Maths, 33 with Technical Maths.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3AGRC&f=20"
+    },
+    {
+      "id": "cput-diploma-in-agriculture-extended-curriculum-programme",
+      "name": "Diploma in Agriculture (Extended Curriculum Programme)",
+      "short": "Diploma in Agriculture (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT counts all subjects except Life Orientation: APS 30 with Maths, 31 with Technical Maths.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3AGRC&f=20"
+    },
+    {
+      "id": "cput-diploma-in-analytical-chemistry",
+      "name": "Diploma in Analytical Chemistry",
+      "short": "Diploma in Analytical Chemistry",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 30 with Maths, 31 with Technical Maths.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3ANCH&f=20"
+    },
+    {
+      "id": "cput-diploma-in-analytical-chemistry-extended-curriculum-programme",
+      "name": "Diploma in Analytical Chemistry (Extended Curriculum Programme)",
+      "short": "Diploma in Analytical Chemistry (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 28 with Maths, 29 with Technical Maths. 45%+ in one of Maths/Physical/Life Sciences may be accepted if the others are 50%+.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3ANCX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-biotechnology",
+      "name": "Diploma in Biotechnology",
+      "short": "Diploma in Biotechnology",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 28.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3BIOT&f=20"
+    },
+    {
+      "id": "cput-diploma-in-biotechnology-extended-curriculum-programme",
+      "name": "Diploma in Biotechnology (Extended Curriculum Programme)",
+      "short": "Diploma in Biotechnology (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT minimum APS 26. One level 3 (45%+) in Maths, Life or Physical Sciences is allowed if the other three are level 4.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3BITX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-environmental-management",
+      "name": "Diploma in Environmental Management",
+      "short": "Diploma in Environmental Management",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 28 with Maths, 29 Technical Maths, 30 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3EVMN&f=20"
+    },
+    {
+      "id": "cput-diploma-in-environmental-management-extended-curriculum-programme",
+      "name": "Diploma in Environmental Management (Extended Curriculum Programme)",
+      "short": "Diploma in Environmental Management (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Geography"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 26 with Maths, 27 Technical Maths, 28 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3EVMX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-horticulture",
+      "name": "Diploma in Horticulture",
+      "short": "Diploma in Horticulture",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 30 with Maths, 31 Technical Maths, 32 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3HRCT&f=20"
+    },
+    {
+      "id": "cput-diploma-in-horticulture-extended-curriculum-programme",
+      "name": "Diploma in Horticulture (Extended Curriculum Programme)",
+      "short": "Diploma in Horticulture (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 28 with Maths, 29 Technical Maths, 30 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3HRCX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-landscape-architecture",
+      "name": "Diploma in Landscape Architecture",
+      "short": "Diploma in Landscape Architecture",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 30 with Maths, 31 Technical Maths, 32 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3LARC&f=20"
+    },
+    {
+      "id": "cput-diploma-in-landscape-architecture-extended-curriculum-programme",
+      "name": "Diploma in Landscape Architecture (Extended Curriculum Programme)",
+      "short": "Diploma in Landscape Architecture (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 28 with Maths, 29 Technical Maths, 30 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3LARX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-marine-science",
+      "name": "Diploma in Marine Science",
+      "short": "Diploma in Marine Science",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 30 with Maths, 31 with Technical Maths.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=DPMASC&f=20"
+    },
+    {
+      "id": "cput-diploma-in-marine-science-extended-curriculum-programme",
+      "name": "Diploma in Marine Science (Extended Curriculum Programme)",
+      "short": "Diploma in Marine Science (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 28 with Maths, 29 with Technical Maths. 45-49% in Maths or Physical Science may be accepted if the other is 50%+.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=DPMASX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-mathematical-sciences",
+      "name": "Diploma in Mathematical Sciences",
+      "short": "Diploma in Mathematical Sciences",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Geography",
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Geography",
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3MTHS&f=20"
+    },
+    {
+      "id": "cput-diploma-in-mathematical-sciences-extended-curriculum-programme",
+      "name": "Diploma in Mathematical Sciences (Extended Curriculum Programme)",
+      "short": "Diploma in Mathematical Sciences (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Geography",
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Geography",
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 26 (27 with Technical Maths).",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3MTHX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-nature-conservation",
+      "name": "Diploma in Nature Conservation",
+      "short": "Diploma in Nature Conservation",
+      "type": "diploma",
+      "faculty": "Applied Sciences",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 30 with Maths, 31 Technical Maths, 32 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3NCNS&f=20"
+    },
+    {
+      "id": "cput-diploma-in-nature-conservation-extended-curriculum-programme",
+      "name": "Diploma in Nature Conservation (Extended Curriculum Programme)",
+      "short": "Diploma in Nature Conservation (Extended Curriculum Programme)",
+      "type": "extended-diploma",
+      "faculty": "Applied Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "CPUT APS 28 with Maths, 29 Technical Maths, 30 Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3NCNX&f=20"
+    },
+    {
+      "id": "cput-diploma-in-architectural-technology",
+      "name": "Diploma in Architectural Technology",
+      "short": "Diploma in Architectural Technology",
+      "type": "diploma",
+      "faculty": "Informatics and Design",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Engineering Graphics & Design"
+      ],
+      "note": "CPUT APS 30 with Maths, 32 with Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3ARCT&f=220"
+    },
+    {
+      "id": "cput-diploma-in-interior-design",
+      "name": "Diploma in Interior Design",
+      "short": "Diploma in Interior Design",
+      "type": "diploma",
+      "faculty": "Informatics and Design",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Technical Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "recommended": [
+        "Engineering Graphics & Design"
+      ],
+      "note": "CPUT APS 30 with Maths, 32 with Maths Literacy.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=D3INTD&f=220"
+    },
+    {
+      "id": "cput-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "note": "Bachelor's pass; one of your languages must be CPUT's language of learning and teaching. Selection may include interviews.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BEFNPT&f=100"
+    },
+    {
+      "id": "cput-bachelor-of-education-in-intermediate-phase-teaching",
+      "name": "Bachelor of Education in Intermediate Phase Teaching",
+      "short": "Bachelor of Education in Intermediate Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "See prospectus for campus"
+      ],
+      "routes": [
+        {
+          "aps": null,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Accounting",
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Bachelor's pass; level 4 in subjects related to your chosen teaching electives. Selection may include interviews.",
+      "page": null,
+      "sourceUrl": "https://prospectus.cput.ac.za/index.php/course-details?q=BEINPT&f=100"
+    }
+  ]
+}

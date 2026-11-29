@@ -1,0 +1,2117 @@
+{
+  "university": "uwc",
+  "intake": 2027,
+  "apsRule": "uwc",
+  "source": {
+    "title": "UWC Admissions Criteria for 2027 (SEMU brochure)",
+    "url": "https://www.uwc.ac.za/study/undergraduate/prospectus",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "uwc-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Community and Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 34,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-community-development",
+      "name": "Bachelor of Community Development",
+      "short": "Bachelor of Community Development",
+      "type": "degree",
+      "faculty": "Community and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-arts-in-sport-recreation-and-exercise-science",
+      "name": "Bachelor of Arts in Sport, Recreation and Exercise Science",
+      "short": "Bachelor of Arts in Sport, Recreation and Exercise Science",
+      "type": "degree",
+      "faculty": "Community and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-science-in-dietetics",
+      "name": "Bachelor of Science in Dietetics",
+      "short": "Bachelor of Science in Dietetics",
+      "type": "degree",
+      "faculty": "Community and Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-science-in-sport-and-exercise-science",
+      "name": "Bachelor of Science in Sport and Exercise Science",
+      "short": "Bachelor of Science in Sport and Exercise Science",
+      "type": "degree",
+      "faculty": "Community and Health Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-science-in-occupational-therapy",
+      "name": "Bachelor of Science in Occupational Therapy",
+      "short": "Bachelor of Science in Occupational Therapy",
+      "type": "degree",
+      "faculty": "Community and Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-science-in-physiotherapy",
+      "name": "Bachelor of Science in Physiotherapy",
+      "short": "Bachelor of Science in Physiotherapy",
+      "type": "degree",
+      "faculty": "Community and Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 39,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 39,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Community and Health Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-administration-badmin",
+      "name": "Bachelor of Administration (BAdmin)",
+      "short": "Bachelor of Administration (BAdmin)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-commerce-bcom",
+      "name": "Bachelor of Commerce (BCom)",
+      "short": "Bachelor of Commerce (BCom)",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-commerce-in-financial-accounting",
+      "name": "Bachelor of Commerce in Financial Accounting",
+      "short": "Bachelor of Commerce in Financial Accounting",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-commerce-in-information-systems",
+      "name": "Bachelor of Commerce in Information Systems",
+      "short": "Bachelor of Commerce in Information Systems",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-commerce-in-accounting",
+      "name": "Bachelor of Commerce in Accounting",
+      "short": "Bachelor of Commerce in Accounting",
+      "type": "degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 5
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Accounting 5 is not required if you have Mathematics 5.",
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-commerce-4-year-stream",
+      "name": "Bachelor of Commerce (4-year stream)",
+      "short": "Bachelor of Commerce (4-year stream)",
+      "type": "extended-degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "note": "The brochure gives 30 UWC points for the faculty; it does not list a separate figure for the 4-year stream.",
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-commerce-in-accounting-4-year-stream",
+      "name": "Bachelor of Commerce in Accounting (4-year stream)",
+      "short": "Bachelor of Commerce in Accounting (4-year stream)",
+      "type": "extended-degree",
+      "faculty": "Economic and Management Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Accounting 4 is not required if you have Mathematics 4. The brochure gives 30 UWC points for the faculty; it does not list a separate figure for the 4-year stream.",
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-arts-ba",
+      "name": "Bachelor of Arts (BA)",
+      "short": "Bachelor of Arts (BA)",
+      "type": "degree",
+      "faculty": "Arts and Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Majors include Afrikaans, Anthropology, Arabic, English, French, Geography, German, History, Industrial Psychology, Linguistics, Philosophy, Political Studies, Psychology, Sociology, Xhosa and more. Geography, Psychology and Industrial Psychology need Maths 3 or Maths Literacy 4.",
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-theology-bth",
+      "name": "Bachelor of Theology (BTh)",
+      "short": "Bachelor of Theology (BTh)",
+      "type": "degree",
+      "faculty": "Arts and Humanities",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-library-and-information-studies-blis",
+      "name": "Bachelor of Library and Information Studies (BLIS)",
+      "short": "Bachelor of Library and Information Studies (BLIS)",
+      "type": "degree",
+      "faculty": "Arts and Humanities",
+      "years": 0,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 35,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 1,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-environment-and-water-science",
+      "name": "Bachelor of Science in Environment and Water Science",
+      "short": "BSc Environment and Water Science",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-biotechnology",
+      "name": "Bachelor of Science in Biotechnology",
+      "short": "BSc Biotechnology",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-biodiversity-and-conservation-biology",
+      "name": "Bachelor of Science in Biodiversity and Conservation Biology",
+      "short": "BSc Biodiversity and Conservation Biology",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-medical-bioscience",
+      "name": "Bachelor of Science in Medical Bioscience",
+      "short": "BSc Medical Bioscience",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-chemical-sciences",
+      "name": "Bachelor of Science in Chemical Sciences",
+      "short": "BSc Chemical Sciences",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-applied-geology",
+      "name": "Bachelor of Science in Applied Geology",
+      "short": "BSc Applied Geology",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-physical-science",
+      "name": "Bachelor of Science in Physical Science",
+      "short": "BSc Physical Science",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-mathematical-and-statistical-sciences",
+      "name": "Bachelor of Science in Mathematical and Statistical Sciences",
+      "short": "BSc Mathematical and Statistical Sciences",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bsc-computer-science",
+      "name": "Bachelor of Science in Computer Science",
+      "short": "BSc Computer Science",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences",
+                "Information Technology"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-pharmacy-bpharm",
+      "name": "Bachelor of Pharmacy (BPharm)",
+      "short": "Bachelor of Pharmacy (BPharm)",
+      "type": "degree",
+      "faculty": "Natural Sciences",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 38,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-dental-surgery-bds",
+      "name": "Bachelor of Dental Surgery (BDS)",
+      "short": "Bachelor of Dental Surgery (BDS)",
+      "type": "degree",
+      "faculty": "Dentistry",
+      "years": 5,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Tygerberg"
+      ],
+      "routes": [
+        {
+          "aps": 40,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-oral-health-boh",
+      "name": "Bachelor of Oral Health (BOH)",
+      "short": "Bachelor of Oral Health (BOH)",
+      "type": "degree",
+      "faculty": "Dentistry",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Tygerberg"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-commerce-in-law-bcom-law",
+      "name": "Bachelor of Commerce in Law (BCom Law)",
+      "short": "Bachelor of Commerce in Law (BCom Law)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bachelor-of-arts-in-law-ba-law",
+      "name": "Bachelor of Arts in Law (BA Law)",
+      "short": "Bachelor of Arts in Law (BA Law)",
+      "type": "degree",
+      "faculty": "Law",
+      "years": 3,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 37,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bed-accounting-fet-economic-and-management-sciences-sp-and-mathematics-sp",
+      "name": "Bachelor of Education in Accounting (FET), Economic and Management Sciences (SP) and Mathematics (SP)",
+      "short": "BEd Accounting (FET), Economic and Management Sciences (SP) and Mathematics (SP)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Business Studies",
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bed-mathematics-sp-mathematical-literacy-sp-and-fet-and-natural-science-sp",
+      "name": "Bachelor of Education in Mathematics (SP), Mathematical Literacy (SP and FET) and Natural Science (SP)",
+      "short": "BEd Mathematics (SP), Mathematical Literacy (SP and FET) and Natural Science (SP)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            },
+            {
+              "anyOf": [
+                "Life Sciences",
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bed-languages-sp-and-fet-and-life-orientation-sp",
+      "name": "Bachelor of Education in Languages (SP and FET) and Life Orientation (SP)",
+      "short": "BEd Languages (SP and FET) and Life Orientation (SP)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bed-languages-sp-and-fet-and-mathematics-sp",
+      "name": "Bachelor of Education in Languages (SP and FET) and Mathematics (SP)",
+      "short": "BEd Languages (SP and FET) and Mathematics (SP)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 6
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bed-languages-sp-and-fet-and-social-sciences-sp",
+      "name": "Bachelor of Education in Languages (SP and FET) and Social Sciences (SP)",
+      "short": "BEd Languages (SP and FET) and Social Sciences (SP)",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "History",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "History",
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": null
+    },
+    {
+      "id": "uwc-bed-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "BEd Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Education",
+      "years": 4,
+      "closing": "2026-09-30",
+      "campuses": [
+        "Bellville"
+      ],
+      "routes": [
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 33,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": null
+    }
+  ]
+}

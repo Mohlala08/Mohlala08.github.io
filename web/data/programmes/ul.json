@@ -1,0 +1,2223 @@
+{
+  "university": "ul",
+  "intake": 2027,
+  "apsRule": "standard",
+  "source": {
+    "title": "University of Limpopo Undergraduate Prospectus 2027",
+    "url": "https://www.ul.ac.za/wp-content/uploads/2025/03/Undergraduate-Prospectus-2027.pdf",
+    "checked": "2026-11-29"
+  },
+  "programmes": [
+    {
+      "id": "ul-bachelor-of-education-in-senior-phase-and-fet-teaching-languages-and-life-orientation",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Languages and Life Orientation)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Languages and Life Orientation)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "Life Orientation"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Sepedi",
+                "Tshivenda",
+                "Xitsonga",
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-education-in-senior-phase-and-fet-teaching-languages-and-social-sciences",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Languages and Social Sciences)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Languages and Social Sciences)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "History",
+                "Sepedi",
+                "Tshivenda",
+                "Xitsonga"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography",
+                "History",
+                "Sepedi",
+                "Tshivenda",
+                "Xitsonga"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "English level 4 is needed to major in English.",
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-education-in-senior-phase-and-fet-teaching-economics-and-management-studies",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Economics and Management Studies)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Economics and Management Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Economics",
+                "Business Studies"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Accounting",
+                "Economics",
+                "Business Studies"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-education-in-senior-phase-and-fet-teaching-mathematics-science-and-technology",
+      "name": "Bachelor of Education in Senior Phase and FET Teaching (Mathematics, Science and Technology)",
+      "short": "Bachelor of Education in Senior Phase and FET Teaching (Mathematics, Science and Technology)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences",
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-education-in-foundation-phase-teaching",
+      "name": "Bachelor of Education in Foundation Phase Teaching",
+      "short": "Bachelor of Education in Foundation Phase Teaching",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Your first (home) language at level 4. Also depends on a selection process.",
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-languages",
+      "name": "Bachelor of Arts (Languages)",
+      "short": "Bachelor of Arts (Languages)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-translation-and-linguistics",
+      "name": "Bachelor of Arts (Translation and Linguistics)",
+      "short": "Bachelor of Arts (Translation and Linguistics)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-performing-arts",
+      "name": "Bachelor of Arts (Performing Arts)",
+      "short": "Bachelor of Arts (Performing Arts)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-information-studies",
+      "name": "Bachelor of Information Studies",
+      "short": "Bachelor of Information Studies",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-in-contemporary-english-and-multilingual-studies",
+      "name": "Bachelor of Arts in Contemporary English and Multilingual Studies",
+      "short": "Bachelor of Arts in Contemporary English and Multilingual Studies",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Sepedi"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "English and Northern Sotho (Sepedi) only.",
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-in-communication-studies",
+      "name": "Bachelor of Arts in Communication Studies",
+      "short": "Bachelor of Arts in Communication Studies",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-in-media-studies",
+      "name": "Bachelor of Arts in Media Studies",
+      "short": "Bachelor of Arts in Media Studies",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-in-media-studies-extended-curriculum-programme",
+      "name": "Bachelor of Arts in Media Studies (Extended Curriculum Programme)",
+      "short": "Bachelor of Arts in Media Studies (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-criminology-and-psychology",
+      "name": "Bachelor of Arts (Criminology and Psychology)",
+      "short": "Bachelor of Arts (Criminology and Psychology)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-cultural-studies",
+      "name": "Bachelor of Arts (Cultural Studies)",
+      "short": "Bachelor of Arts (Cultural Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "If you take an African language as an elective, it must be Northern Sotho, Tshivenda or Xitsonga.",
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-sociology-and-anthropology",
+      "name": "Bachelor of Arts (Sociology and Anthropology)",
+      "short": "Bachelor of Arts (Sociology and Anthropology)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-political-studies",
+      "name": "Bachelor of Arts (Political Studies)",
+      "short": "Bachelor of Arts (Political Studies)",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-psychology",
+      "name": "Bachelor of Psychology",
+      "short": "Bachelor of Psychology",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Also depends on a selection process.",
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-arts-criminology-and-psychology-extended-curriculum-programme",
+      "name": "Bachelor of Arts (Criminology and Psychology) (Extended Curriculum Programme)",
+      "short": "Bachelor of Arts (Criminology and Psychology) (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 2
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 4
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-social-work",
+      "name": "Bachelor of Social Work",
+      "short": "Bachelor of Social Work",
+      "type": "degree",
+      "faculty": "Humanities",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 23,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "otherLanguage": true,
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 3,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Also depends on a selection process.",
+      "page": 1
+    },
+    {
+      "id": "ul-bachelor-of-accountancy",
+      "name": "Bachelor of Accountancy",
+      "short": "Bachelor of Accountancy",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-commerce-in-accountancy",
+      "name": "Bachelor of Commerce in Accountancy",
+      "short": "Bachelor of Commerce in Accountancy",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 28,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-commerce-in-accountancy-extended-curriculum-programme",
+      "name": "Bachelor of Commerce in Accountancy (Extended Curriculum Programme)",
+      "short": "Bachelor of Commerce in Accountancy (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-commerce-in-human-resource-management",
+      "name": "Bachelor of Commerce in Human Resource Management",
+      "short": "Bachelor of Commerce in Human Resource Management",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-commerce-in-human-resource-management-extended-curriculum-programme",
+      "name": "Bachelor of Commerce in Human Resource Management (Extended Curriculum Programme)",
+      "short": "Bachelor of Commerce in Human Resource Management (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-commerce-in-business-management",
+      "name": "Bachelor of Commerce in Business Management",
+      "short": "Bachelor of Commerce in Business Management",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-commerce-in-business-management-extended-curriculum-programme",
+      "name": "Bachelor of Commerce in Business Management (Extended Curriculum Programme)",
+      "short": "Bachelor of Commerce in Business Management (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-commerce-in-economics",
+      "name": "Bachelor of Commerce in Economics",
+      "short": "Bachelor of Commerce in Economics",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-commerce-in-economics-extended-curriculum-programme",
+      "name": "Bachelor of Commerce in Economics (Extended Curriculum Programme)",
+      "short": "Bachelor of Commerce in Economics (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics",
+                "Mathematical Literacy"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Economics"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-administration",
+      "name": "Bachelor of Administration",
+      "short": "Bachelor of Administration",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-administration-in-local-government",
+      "name": "Bachelor of Administration in Local Government",
+      "short": "Bachelor of Administration in Local Government",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-development-in-planning-and-management",
+      "name": "Bachelor of Development in Planning and Management",
+      "short": "Bachelor of Development in Planning and Management",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        },
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematical Literacy"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "note": "Each additional subject needs at least 50%.",
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-laws-llb",
+      "name": "Bachelor of Laws (LLB)",
+      "short": "Bachelor of Laws (LLB)",
+      "type": "degree",
+      "faculty": "Management and Law",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 30,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-laws-llb-extended-curriculum-programme",
+      "name": "Bachelor of Laws (LLB) (Extended Curriculum Programme)",
+      "short": "Bachelor of Laws (LLB) (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Management and Law",
+      "years": 5,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 5,
+              "homeLanguageLevel": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-agricultural-management",
+      "name": "Bachelor of Agricultural Management",
+      "short": "Bachelor of Agricultural Management",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 3
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Agricultural Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-agriculture-agricultural-economics",
+      "name": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "short": "Bachelor of Science in Agriculture (Agricultural Economics)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-agriculture-plant-production",
+      "name": "Bachelor of Science in Agriculture (Plant Production)",
+      "short": "Bachelor of Science in Agriculture (Plant Production)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-agriculture-animal-production",
+      "name": "Bachelor of Science in Agriculture (Animal Production)",
+      "short": "Bachelor of Science in Agriculture (Animal Production)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-agriculture-soil-science",
+      "name": "Bachelor of Science in Agriculture (Soil Science)",
+      "short": "Bachelor of Science in Agriculture (Soil Science)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 25,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-environmental-and-resource-studies",
+      "name": "Bachelor of Science in Environmental and Resource Studies",
+      "short": "Bachelor of Science in Environmental and Resource Studies",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Geography"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-water-and-sanitation-sciences",
+      "name": "Bachelor of Science in Water and Sanitation Sciences",
+      "short": "Bachelor of Science in Water and Sanitation Sciences",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-mathematical-sciences",
+      "name": "Bachelor of Science (Mathematical Sciences)",
+      "short": "Bachelor of Science (Mathematical Sciences)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 24,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Physical Sciences level 5 is needed if you take Physics as an elective.",
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-mathematical-sciences-extended-curriculum-programme",
+      "name": "Bachelor of Science (Mathematical Sciences) (Extended Curriculum Programme)",
+      "short": "Bachelor of Science (Mathematical Sciences) (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-life-sciences",
+      "name": "Bachelor of Science (Life Sciences)",
+      "short": "Bachelor of Science (Life Sciences)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-life-sciences-extended-curriculum-programme",
+      "name": "Bachelor of Science (Life Sciences) (Extended Curriculum Programme)",
+      "short": "Bachelor of Science (Life Sciences) (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-physical-sciences",
+      "name": "Bachelor of Science (Physical Sciences)",
+      "short": "Bachelor of Science (Physical Sciences)",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "note": "Life Sciences level 4 is needed if you take Life Sciences as an elective.",
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-physical-sciences-extended-curriculum-programme",
+      "name": "Bachelor of Science (Physical Sciences) (Extended Curriculum Programme)",
+      "short": "Bachelor of Science (Physical Sciences) (Extended Curriculum Programme)",
+      "type": "extended-degree",
+      "faculty": "Science and Agriculture",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 22,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 3
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-geology",
+      "name": "Bachelor of Science in Geology",
+      "short": "Bachelor of Science in Geology",
+      "type": "degree",
+      "faculty": "Science and Agriculture",
+      "years": 3,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-medicine-and-bachelor-of-surgery-mbchb",
+      "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "short": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 6,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-medical-sciences",
+      "name": "Bachelor of Science in Medical Sciences",
+      "short": "Bachelor of Science in Medical Sciences",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-science-in-dietetics",
+      "name": "Bachelor of Science in Dietetics",
+      "short": "Bachelor of Science in Dietetics",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-optometry",
+      "name": "Bachelor of Optometry",
+      "short": "Bachelor of Optometry",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-nursing",
+      "name": "Bachelor of Nursing",
+      "short": "Bachelor of Nursing",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 26,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "id": "ul-bachelor-of-pharmacy",
+      "name": "Bachelor of Pharmacy",
+      "short": "Bachelor of Pharmacy",
+      "type": "degree",
+      "faculty": "Health Sciences",
+      "years": 4,
+      "closing": null,
+      "campuses": [
+        "Turfloop (Mankweng)"
+      ],
+      "routes": [
+        {
+          "aps": 27,
+          "subjects": [
+            {
+              "anyOf": [
+                "English"
+              ],
+              "level": 4
+            },
+            {
+              "anyOf": [
+                "Mathematics"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Physical Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOf": [
+                "Life Sciences"
+              ],
+              "level": 5
+            },
+            {
+              "anyOther": 2,
+              "level": 4
+            }
+          ]
+        }
+      ],
+      "page": 2
+    }
+  ]
+}
