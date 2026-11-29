@@ -1,0 +1,437 @@
+[
+  {
+    "id": "boland-tvet-college",
+    "name": "Boland TVET College",
+    "province": "Western Cape",
+    "website": "https://www.bolandcollege.com",
+    "portal": {
+      "type": "coltech",
+      "url": "https://boland.coltech.co.za/",
+      "source": "live Coltech portal (not linked from college homepage) - verified 2026-11-27, re-check yearly"
+    }
+  },
+  {
+    "id": "buffalo-city-tvet-college",
+    "name": "Buffalo City TVET College",
+    "province": "Eastern Cape",
+    "website": "https://bccollege.co.za"
+  },
+  {
+    "id": "capricorn-tvet-college",
+    "name": "Capricorn TVET College",
+    "province": "Limpopo",
+    "website": "https://capricorncollege.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://capricorn.coltech.co.za/",
+      "source": "named in third-party application guides - confirm with npm run discover-coltech"
+    }
+  },
+  {
+    "id": "central-johannesburg-tvet-college",
+    "name": "Central Johannesburg TVET College",
+    "province": "Gauteng",
+    "website": "https://cjc.edu.za"
+  },
+  {
+    "id": "coastal-tvet-college",
+    "name": "Coastal TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://coastalkzn.co.za"
+  },
+  {
+    "id": "college-of-cape-town-for-tvet",
+    "name": "College of Cape Town for TVET",
+    "province": "Western Cape",
+    "website": "https://cct.edu.za"
+  },
+  {
+    "id": "eastcape-midlands-tvet-college",
+    "name": "Eastcape Midlands TVET College",
+    "province": "Eastern Cape",
+    "website": "https://emcol.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://emc.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "ehlanzeni-tvet-college",
+    "name": "Ehlanzeni TVET College",
+    "province": "Mpumalanga",
+    "website": "https://ehlanzenicollege.co.za"
+  },
+  {
+    "id": "ekurhuleni-east-tvet-college",
+    "name": "Ekurhuleni East TVET College",
+    "province": "Gauteng",
+    "website": "https://eec.edu.za"
+  },
+  {
+    "id": "ekurhuleni-west-tvet-college",
+    "name": "Ekurhuleni West TVET College",
+    "province": "Gauteng",
+    "website": "https://ewc.edu.za"
+  },
+  {
+    "id": "elangeni-tvet-college",
+    "name": "Elangeni TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://elangeni.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://elangeni.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "esayidi-tvet-college",
+    "name": "Esayidi TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://www.esayidifet.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://esayidi.coltech.co.za/",
+      "source": "live Coltech portal (not linked from college homepage) - verified 2026-11-27, re-check yearly"
+    }
+  },
+  {
+    "id": "false-bay-tvet-college",
+    "name": "False Bay TVET College",
+    "province": "Western Cape",
+    "website": "https://falsebaycollege.co.za"
+  },
+  {
+    "id": "flavius-mareka-tvet-college",
+    "name": "Flavius Mareka TVET College",
+    "province": "Free State",
+    "website": "https://flaviusmareka.net",
+    "portal": {
+      "type": "coltech",
+      "url": "https://flaviusmareka.coltech.co.za/",
+      "source": "live Coltech portal (not linked from college homepage) - verified 2026-11-27, re-check yearly"
+    }
+  },
+  {
+    "id": "gert-sibande-tvet-college",
+    "name": "Gert Sibande TVET College",
+    "province": "Mpumalanga",
+    "website": "https://gscollege.edu.za"
+  },
+  {
+    "id": "goldfields-tvet-college",
+    "name": "Goldfields TVET College",
+    "province": "Free State",
+    "website": "https://goldfieldstvet.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://goldfields.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "ikhala-tvet-college",
+    "name": "Ikhala TVET College",
+    "province": "Eastern Cape",
+    "website": "https://ikhala.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://ikhala.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "ingwe-tvet-college",
+    "name": "Ingwe TVET College",
+    "province": "Eastern Cape",
+    "website": "https://ingwecollege.edu.za"
+  },
+  {
+    "id": "king-hintsa-tvet-college",
+    "name": "King Hintsa TVET College",
+    "province": "Eastern Cape",
+    "website": "https://kinghintsacollege.edu.za"
+  },
+  {
+    "id": "king-sabata-dalindyebo-tvet-college",
+    "name": "King Sabata Dalindyebo TVET College",
+    "province": "Eastern Cape",
+    "website": "https://ksdcollege.edu.za"
+  },
+  {
+    "id": "lephalale-tvet-college",
+    "name": "Lephalale TVET College",
+    "province": "Limpopo",
+    "website": "https://leptvetcol.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://lephalale.coltech.co.za/",
+      "source": "live Coltech portal; college applies via Coltech per student guides - verified 2026-11-27"
+    }
+  },
+  {
+    "id": "letaba-tvet-college",
+    "name": "Letaba TVET College",
+    "province": "Limpopo",
+    "website": "https://letcol.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://letaba.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "lovedale-tvet-college",
+    "name": "Lovedale TVET College",
+    "province": "Eastern Cape",
+    "website": "https://lovedale.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://lovedale.coltech.co.za/",
+      "source": "named in third-party application guides - confirm with npm run discover-coltech"
+    }
+  },
+  {
+    "id": "majuba-tvet-college",
+    "name": "Majuba TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://majuba.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://majuba.coltech.co.za/",
+      "source": "named in third-party application guides - confirm with npm run discover-coltech"
+    }
+  },
+  {
+    "id": "maluti-tvet-college",
+    "name": "Maluti TVET College",
+    "province": "Free State",
+    "website": "https://malutitvet.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://maluti.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "mnambithi-tvet-college",
+    "name": "Mnambithi TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://mnambithicollege.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://mnambithi.coltech.co.za/",
+      "source": "live Coltech portal; referenced by student guides - verified 2026-11-27"
+    }
+  },
+  {
+    "id": "mopani-south-tvet-college",
+    "name": "Mopani South TVET College",
+    "province": "Limpopo",
+    "website": "https://mopanicollege.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://mopaniportal.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "motheo-tvet-college",
+    "name": "Motheo TVET College",
+    "province": "Free State",
+    "website": "https://www.motheotvet.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://motheo.coltech.co.za/",
+      "source": "named in third-party application guides - confirm with npm run discover-coltech"
+    }
+  },
+  {
+    "id": "mthashana-tvet-college",
+    "name": "Mthashana TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://mthashanacollege.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://mthashana.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "nkangala-tvet-college",
+    "name": "Nkangala TVET College",
+    "province": "Mpumalanga",
+    "website": "https://www.ntc.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://nkangala.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "northern-cape-rural-tvet-college",
+    "name": "Northern Cape Rural TVET College",
+    "province": "Northern Cape",
+    "website": "https://ncrtvet.com",
+    "portal": {
+      "type": "coltech",
+      "url": "https://ncr.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "northern-cape-urban-tvet-college",
+    "name": "Northern Cape Urban TVET College",
+    "province": "Northern Cape",
+    "website": "https://ncutvet.edu.za"
+  },
+  {
+    "id": "northlink-tvet-college",
+    "name": "Northlink TVET College",
+    "province": "Western Cape",
+    "website": "https://northlink.co.za"
+  },
+  {
+    "id": "orbit-tvet-college",
+    "name": "Orbit TVET College",
+    "province": "North West",
+    "website": "https://orbitcollege.co.za"
+  },
+  {
+    "id": "port-elizabeth-tvet-college",
+    "name": "Port Elizabeth TVET College",
+    "province": "Eastern Cape",
+    "website": "https://pecollege.edu.za"
+  },
+  {
+    "id": "sedibeng-tvet-college",
+    "name": "Sedibeng TVET College",
+    "province": "Gauteng",
+    "website": "https://sedcol.co.za"
+  },
+  {
+    "id": "sekhukhune-tvet-college",
+    "name": "Sekhukhune TVET College",
+    "province": "Limpopo",
+    "website": "https://www.sekhukhunetvet.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://sekhukhune.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "south-cape-tvet-college",
+    "name": "South Cape TVET College",
+    "province": "Western Cape",
+    "website": "https://sccollege.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://scc.coltech.co.za/",
+      "source": "named in third-party application guides - confirm with npm run discover-coltech"
+    }
+  },
+  {
+    "id": "south-west-gauteng-tvet-college",
+    "name": "South West Gauteng TVET College",
+    "province": "Gauteng",
+    "website": "https://swgc.co.za"
+  },
+  {
+    "id": "taletso-tvet-college",
+    "name": "Taletso TVET College",
+    "province": "North West",
+    "website": "https://taletso.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://taletso.coltech.co.za/",
+      "source": "live Coltech portal (not linked from college homepage) - verified 2026-11-27, re-check yearly"
+    }
+  },
+  {
+    "id": "thekwini-tvet-college",
+    "name": "Thekwini TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://thekwini.edu.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://thekwini.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "tshwane-north-tvet-college",
+    "name": "Tshwane North TVET College",
+    "province": "Gauteng",
+    "website": "https://tnc.edu.za"
+  },
+  {
+    "id": "tshwane-south-tvet-college",
+    "name": "Tshwane South TVET College",
+    "province": "Gauteng",
+    "website": "https://tsc.edu.za"
+  },
+  {
+    "id": "umfolozi-tvet-college",
+    "name": "Umfolozi TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://umfolozicollege.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://umfolozi.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "umgungundlovu-tvet-college",
+    "name": "Umgungundlovu TVET College",
+    "province": "KwaZulu-Natal",
+    "website": "https://www.utvet.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://umgungundlovu.coltech.co.za/",
+      "source": "named in third-party application guides - confirm with npm run discover-coltech"
+    }
+  },
+  {
+    "id": "vhembe-tvet-college",
+    "name": "Vhembe TVET College",
+    "province": "Limpopo",
+    "website": "https://vhembecollege.edu.za"
+  },
+  {
+    "id": "vuselela-tvet-college",
+    "name": "Vuselela TVET College",
+    "province": "North West",
+    "website": "https://vuselelacollege.co.za"
+  },
+  {
+    "id": "waterberg-tvet-college",
+    "name": "Waterberg TVET College",
+    "province": "Limpopo",
+    "website": "https://waterbergcollege.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://waterberg.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  },
+  {
+    "id": "west-coast-tvet-college",
+    "name": "West Coast TVET College",
+    "province": "Western Cape",
+    "website": "https://westcoastcollege.co.za"
+  },
+  {
+    "id": "western-college-for-tvet-westcol",
+    "name": "Western College for TVET (Westcol)",
+    "province": "Gauteng",
+    "website": "https://westcol.co.za",
+    "portal": {
+      "type": "coltech",
+      "url": "https://westcol.coltech.co.za/",
+      "source": "found on college website on 2026-11-27"
+    }
+  }
+]

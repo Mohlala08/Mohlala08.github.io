@@ -1,0 +1,1568 @@
+{
+  "checkedAt": "2026-11-27T16:45:37.710Z",
+  "summary": {
+    "total": 181,
+    "ok": 165,
+    "uncertain": 14,
+    "unreachable": 2,
+    "dead": 0
+  },
+  "results": {
+    "cput.apply": {
+      "ok": true,
+      "url": "https://www.cput.ac.za/study-at-cput/undergraduate/apply",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://www.cput.ac.za/study-at-cput/undergraduate/apply",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "cput.prospectus": {
+      "ok": true,
+      "url": "https://www.cput.ac.za/academic",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://www.cput.ac.za/academic",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "cput.status": {
+      "ok": true,
+      "url": "https://www.cput.ac.za/study/track",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://www.cput.ac.za/study/track",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "cput.website": {
+      "ok": true,
+      "url": "https://www.cput.ac.za",
+      "status": 200,
+      "tlsChain": "incomplete"
+    },
+    "cut.apply": {
+      "ok": true,
+      "url": "https://enroll.cut.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://enroll.cut.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "cut.prospectus": {
+      "ok": true,
+      "url": "https://www.cut.ac.za/programmes-offered",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.cut.ac.za/programmes-offered",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "cut.status": {
+      "ok": true,
+      "url": "https://enroll.cut.ac.za/pls/prodi41/w99pkg.mi_login",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://enroll.cut.ac.za/pls/prodi41/w99pkg.mi_login",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "cut.website": {
+      "ok": true,
+      "url": "https://www.cut.ac.za",
+      "status": 200
+    },
+    "dut.apply": {
+      "ok": true,
+      "url": "https://onlineapps.dut.ac.za/psc/psoapprd/EMPLOYEE/SA/c/VC_OA_LOGIN_MENU.VC_OA_LOGIN_FL.GBL?&",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://onlineapps.dut.ac.za/psc/psoapprd/EMPLOYEE/SA/c/VC_OA_LOGIN_MENU.VC_OA_LOGIN_FL.GBL?&",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "dut.prospectus": {
+      "ok": true,
+      "url": "https://www.dut.ac.za/wp-content/uploads/menu/Admissions-Undergraduate.pdf",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.dut.ac.za/wp-content/uploads/menu/Admissions-Undergraduate.pdf",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "dut.status": {
+      "ok": true,
+      "url": "https://www.cao.ac.za/myapplicationlogin.aspx",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.cao.ac.za/myapplicationlogin.aspx",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "dut.website": {
+      "ok": true,
+      "url": "https://www.dut.ac.za",
+      "status": 200
+    },
+    "mut.apply": {
+      "ok": true,
+      "url": "https://www.mut.ac.za/prospective-students/apply/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.mut.ac.za/online-application-2024/",
+          "ok": false,
+          "status": 404
+        },
+        {
+          "url": "https://www.mut.ac.za/prospective-students/apply/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "mut.prospectus": {
+      "ok": true,
+      "url": "https://www.mut.ac.za/wp-content/uploads/2026/05/MUT-First-Year-Prospectus-2026.pdf",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.mut.ac.za/academic-programmes/",
+          "ok": false,
+          "status": 404
+        },
+        {
+          "url": "https://www.mut.ac.za/wp-content/uploads/2026/05/MUT-First-Year-Prospectus-2026.pdf",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "mut.status": {
+      "ok": true,
+      "url": "https://ienabler1.mut.ac.za/pls/prodi41/w99pkg.mi_login",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://ienabler1.mut.ac.za/pls/prodi41/w99pkg.mi_login",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "mut.website": {
+      "ok": true,
+      "url": "https://www.mut.ac.za",
+      "status": 200
+    },
+    "nmu.apply": {
+      "ok": true,
+      "url": "https://applyonline.mandela.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://applyonline.mandela.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "nmu.prospectus": {
+      "ok": true,
+      "url": "https://www.mandela.ac.za/Study-at-Mandela/Discovery/Quick-guides",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.mandela.ac.za/Study-at-Mandela/Discovery/Quick-guides",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "nmu.status": {
+      "ok": true,
+      "url": "https://apps.mandela.ac.za/admissionstatus/login",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://apps.mandela.ac.za/admissionstatus/login",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "nmu.website": {
+      "ok": true,
+      "url": "https://www.mandela.ac.za",
+      "status": 200
+    },
+    "nwu.apply": {
+      "ok": true,
+      "url": "https://studies.nwu.ac.za/studies/apply",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://applynow.nwu.ac.za/OnlineApplication/",
+          "ok": false,
+          "status": 0,
+          "error": "UND_ERR_CONNECT_TIMEOUT",
+          "temporary": true
+        },
+        {
+          "url": "https://studies.nwu.ac.za/studies/apply",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "nwu.prospectus": {
+      "ok": true,
+      "url": "https://studies.nwu.ac.za/undergraduate-studies/fields-study-2027",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://studies.nwu.ac.za/undergraduate-studies/fields-study-2027",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "nwu.status": {
+      "ok": true,
+      "url": "https://www.nwu.ac.za/user/login",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.nwu.ac.za/user/login",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "nwu.website": {
+      "ok": true,
+      "url": "https://www.nwu.ac.za",
+      "status": 200
+    },
+    "ru.apply": {
+      "ok": true,
+      "url": "https://ross.ru.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://ross.ru.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ru.prospectus": {
+      "ok": true,
+      "url": "https://www.ru.ac.za/admissiongateway/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.ru.ac.za/admissiongateway/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ru.status": {
+      "ok": true,
+      "url": "https://ross.ru.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://ross.ru.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ru.website": {
+      "ok": true,
+      "url": "https://www.ru.ac.za",
+      "status": 200
+    },
+    "smu.apply": {
+      "ok": true,
+      "url": "https://onlineapplication.smu.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://onlineapplication.smu.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "smu.prospectus": {
+      "ok": true,
+      "url": "https://www.smu.ac.za/students/apply/undergraduate-students/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.smu.ac.za/students/apply/undergraduate-students/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "smu.status": {
+      "ok": true,
+      "url": "https://onlineapplication.smu.ac.za/pls/prodi41/w99pkg.mi_login",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://onlineapplication.smu.ac.za/pls/prodi41/w99pkg.mi_login",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "smu.website": {
+      "ok": true,
+      "url": "https://www.smu.ac.za",
+      "status": 200
+    },
+    "spu.apply": {
+      "ok": true,
+      "url": "https://applications-prod.spu.ac.za/",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://applications-prod.spu.ac.za/",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "spu.prospectus": {
+      "ok": true,
+      "url": "https://www.spu.ac.za/index.php/admission-requirements-2/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.spu.ac.za/index.php/admission-requirements-2/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "spu.status": {
+      "ok": true,
+      "url": "https://applications-prod.spu.ac.za/",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://applications-prod.spu.ac.za/",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "spu.website": {
+      "ok": true,
+      "url": "https://www.spu.ac.za",
+      "status": 200
+    },
+    "su.apply": {
+      "ok": true,
+      "url": "https://www.su.ac.za/en/apply/undergrad/apply-0/how-apply",
+      "status": 403,
+      "uncertain": true,
+      "tried": [
+        {
+          "url": "https://www.su.ac.za/en/apply/undergrad/apply-0/how-apply",
+          "ok": true,
+          "status": 403
+        }
+      ]
+    },
+    "su.prospectus": {
+      "ok": true,
+      "url": "https://files.su.ac.za/public/undergraduate-maties/documents/2026-01/su-admissions-booklet-2027.pdf",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://files.su.ac.za/public/undergraduate-maties/documents/2026-01/su-admissions-booklet-2027.pdf",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "su.status": {
+      "ok": true,
+      "url": "https://student.sun.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://student.sun.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "su.website": {
+      "ok": true,
+      "url": "https://www.su.ac.za",
+      "status": 403,
+      "uncertain": true
+    },
+    "tut.apply": {
+      "ok": true,
+      "url": "https://www.tut.ac.za/programme-closing-dates/undergraduate-first-time-applicant/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://applications-prod.tut.ac.za/",
+          "ok": false,
+          "status": 0,
+          "error": "ECONNREFUSED",
+          "temporary": true
+        },
+        {
+          "url": "https://www.tut.ac.za/programme-closing-dates/undergraduate-first-time-applicant/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "tut.prospectus": {
+      "ok": true,
+      "url": "https://www.tut.ac.za/study-at-tut/undergraduate/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.tut.ac.za/study-at-tut/undergraduate/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "tut.status": {
+      "ok": true,
+      "url": "https://ienabler.tut.ac.za/pls/prodi41/wtut012pkg.startup",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://ienabler.tut.ac.za/pls/prodi41/wtut012pkg.startup",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "tut.website": {
+      "ok": true,
+      "url": "https://www.tut.ac.za",
+      "status": 200
+    },
+    "tvet.boland-tvet-college": {
+      "ok": true,
+      "url": "https://www.bolandcollege.com",
+      "status": 200
+    },
+    "tvet.boland-tvet-college.portal": {
+      "ok": true,
+      "url": "https://boland.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.buffalo-city-tvet-college": {
+      "ok": true,
+      "url": "https://bccollege.co.za",
+      "status": 200
+    },
+    "tvet.capricorn-tvet-college": {
+      "ok": true,
+      "url": "https://capricorncollege.edu.za",
+      "status": 200
+    },
+    "tvet.capricorn-tvet-college.portal": {
+      "ok": true,
+      "url": "https://capricorn.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.central-johannesburg-tvet-college": {
+      "ok": true,
+      "url": "https://cjc.edu.za",
+      "status": 200
+    },
+    "tvet.coastal-tvet-college": {
+      "ok": true,
+      "url": "https://coastalkzn.co.za",
+      "status": 200
+    },
+    "tvet.college-of-cape-town-for-tvet": {
+      "ok": true,
+      "url": "https://cct.edu.za",
+      "status": 200
+    },
+    "tvet.eastcape-midlands-tvet-college": {
+      "ok": true,
+      "url": "https://emcol.co.za",
+      "status": 200
+    },
+    "tvet.eastcape-midlands-tvet-college.portal": {
+      "ok": true,
+      "url": "https://emc.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.ehlanzeni-tvet-college": {
+      "ok": true,
+      "url": "https://www.ehlanzenicollege.co.za/",
+      "status": 200
+    },
+    "tvet.ekurhuleni-east-tvet-college": {
+      "ok": true,
+      "url": "https://eec.edu.za",
+      "status": 200
+    },
+    "tvet.ekurhuleni-west-tvet-college": {
+      "ok": true,
+      "url": "https://ewc.edu.za",
+      "status": 200
+    },
+    "tvet.elangeni-tvet-college": {
+      "ok": true,
+      "url": "https://elangeni.edu.za",
+      "status": 200
+    },
+    "tvet.elangeni-tvet-college.portal": {
+      "ok": true,
+      "url": "https://elangeni.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.esayidi-tvet-college": {
+      "ok": true,
+      "url": "https://www.esayidifet.co.za",
+      "status": 200
+    },
+    "tvet.esayidi-tvet-college.portal": {
+      "ok": true,
+      "url": "https://esayidi.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.false-bay-tvet-college": {
+      "ok": true,
+      "url": "https://falsebaycollege.co.za",
+      "status": 200
+    },
+    "tvet.flavius-mareka-tvet-college": {
+      "ok": true,
+      "url": "https://flaviusmareka.net",
+      "status": 200
+    },
+    "tvet.flavius-mareka-tvet-college.portal": {
+      "ok": true,
+      "url": "https://flaviusmareka.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.gert-sibande-tvet-college": {
+      "ok": true,
+      "url": "https://gscollege.edu.za",
+      "status": 200
+    },
+    "tvet.goldfields-tvet-college": {
+      "ok": true,
+      "url": "https://goldfieldstvet.edu.za",
+      "status": 200
+    },
+    "tvet.goldfields-tvet-college.portal": {
+      "ok": true,
+      "url": "https://goldfields.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.ikhala-tvet-college": {
+      "ok": true,
+      "url": "https://ikhala.edu.za",
+      "status": 200
+    },
+    "tvet.ikhala-tvet-college.portal": {
+      "ok": true,
+      "url": "https://ikhala.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.ingwe-tvet-college": {
+      "ok": true,
+      "url": "https://ingwecollege.edu.za",
+      "status": 200
+    },
+    "tvet.king-hintsa-tvet-college": {
+      "ok": true,
+      "url": "https://kinghintsacollege.edu.za",
+      "status": 200
+    },
+    "tvet.king-sabata-dalindyebo-tvet-college": {
+      "ok": true,
+      "url": "https://ksdcollege.edu.za",
+      "status": 200
+    },
+    "tvet.lephalale-tvet-college": {
+      "ok": false,
+      "url": "https://leptvetcol.edu.za",
+      "status": 503,
+      "unreachable": true
+    },
+    "tvet.lephalale-tvet-college.portal": {
+      "ok": true,
+      "url": "https://lephalale.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.letaba-tvet-college": {
+      "ok": true,
+      "url": "https://letcol.co.za",
+      "status": 200
+    },
+    "tvet.letaba-tvet-college.portal": {
+      "ok": true,
+      "url": "https://letaba.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.lovedale-tvet-college": {
+      "ok": true,
+      "url": "https://lovedale.edu.za",
+      "status": 200
+    },
+    "tvet.lovedale-tvet-college.portal": {
+      "ok": true,
+      "url": "https://lovedale.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.majuba-tvet-college": {
+      "ok": true,
+      "url": "https://majuba.edu.za",
+      "status": 200
+    },
+    "tvet.majuba-tvet-college.portal": {
+      "ok": true,
+      "url": "https://majuba.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.maluti-tvet-college": {
+      "ok": true,
+      "url": "https://malutitvet.co.za",
+      "status": 200
+    },
+    "tvet.maluti-tvet-college.portal": {
+      "ok": true,
+      "url": "https://maluti.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.mnambithi-tvet-college": {
+      "ok": true,
+      "url": "https://mnambithicollege.co.za",
+      "status": 200
+    },
+    "tvet.mnambithi-tvet-college.portal": {
+      "ok": true,
+      "url": "https://mnambithi.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.mopani-south-tvet-college": {
+      "ok": true,
+      "url": "https://mopanicollege.edu.za",
+      "status": 200
+    },
+    "tvet.mopani-south-tvet-college.portal": {
+      "ok": true,
+      "url": "https://mopaniportal.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.motheo-tvet-college": {
+      "ok": true,
+      "url": "https://www.motheotvet.edu.za",
+      "status": 200
+    },
+    "tvet.motheo-tvet-college.portal": {
+      "ok": true,
+      "url": "https://motheo.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.mthashana-tvet-college": {
+      "ok": true,
+      "url": "https://mthashanacollege.co.za",
+      "status": 200
+    },
+    "tvet.mthashana-tvet-college.portal": {
+      "ok": true,
+      "url": "https://mthashana.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.nkangala-tvet-college": {
+      "ok": true,
+      "url": "https://www.ntc.edu.za",
+      "status": 200
+    },
+    "tvet.nkangala-tvet-college.portal": {
+      "ok": true,
+      "url": "https://nkangala.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.northern-cape-rural-tvet-college": {
+      "ok": true,
+      "url": "https://ncrtvet.com",
+      "status": 200
+    },
+    "tvet.northern-cape-rural-tvet-college.portal": {
+      "ok": true,
+      "url": "https://ncr.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.northern-cape-urban-tvet-college": {
+      "ok": true,
+      "url": "https://ncutvet.edu.za",
+      "status": 200
+    },
+    "tvet.northlink-tvet-college": {
+      "ok": true,
+      "url": "https://northlink.co.za",
+      "status": 200
+    },
+    "tvet.orbit-tvet-college": {
+      "ok": true,
+      "url": "https://orbitcollege.co.za",
+      "status": 200
+    },
+    "tvet.port-elizabeth-tvet-college": {
+      "ok": true,
+      "url": "https://www.pecollege.edu.za/",
+      "status": 200
+    },
+    "tvet.sedibeng-tvet-college": {
+      "ok": true,
+      "url": "https://sedcol.co.za",
+      "status": 200
+    },
+    "tvet.sekhukhune-tvet-college": {
+      "ok": true,
+      "url": "https://www.sekhukhunetvet.edu.za",
+      "status": 200
+    },
+    "tvet.sekhukhune-tvet-college.portal": {
+      "ok": true,
+      "url": "https://sekhukhune.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.south-cape-tvet-college": {
+      "ok": true,
+      "url": "https://sccollege.co.za",
+      "status": 200
+    },
+    "tvet.south-cape-tvet-college.portal": {
+      "ok": true,
+      "url": "https://scc.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.south-west-gauteng-tvet-college": {
+      "ok": true,
+      "url": "https://swgc.co.za",
+      "status": 200
+    },
+    "tvet.taletso-tvet-college": {
+      "ok": true,
+      "url": "https://www.taletso.edu.za/",
+      "status": 200
+    },
+    "tvet.taletso-tvet-college.portal": {
+      "ok": true,
+      "url": "https://taletso.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.thekwini-tvet-college": {
+      "ok": true,
+      "url": "https://thekwini.edu.za",
+      "status": 200
+    },
+    "tvet.thekwini-tvet-college.portal": {
+      "ok": true,
+      "url": "https://thekwini.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.tshwane-north-tvet-college": {
+      "ok": true,
+      "url": "https://tnc.edu.za",
+      "status": 200
+    },
+    "tvet.tshwane-south-tvet-college": {
+      "ok": true,
+      "url": "https://tsc.edu.za",
+      "status": 200
+    },
+    "tvet.umfolozi-tvet-college": {
+      "ok": true,
+      "url": "https://umfolozicollege.co.za",
+      "status": 200
+    },
+    "tvet.umfolozi-tvet-college.portal": {
+      "ok": true,
+      "url": "https://umfolozi.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.umgungundlovu-tvet-college": {
+      "ok": true,
+      "url": "https://www.utvet.co.za",
+      "status": 200
+    },
+    "tvet.umgungundlovu-tvet-college.portal": {
+      "ok": true,
+      "url": "https://umgungundlovu.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.vhembe-tvet-college": {
+      "ok": true,
+      "url": "https://vhembecollege.edu.za",
+      "status": 200,
+      "tlsChain": "incomplete"
+    },
+    "tvet.vuselela-tvet-college": {
+      "ok": true,
+      "url": "https://vuselelacollege.co.za",
+      "status": 200
+    },
+    "tvet.waterberg-tvet-college": {
+      "ok": true,
+      "url": "https://waterbergcollege.co.za",
+      "status": 200
+    },
+    "tvet.waterberg-tvet-college.portal": {
+      "ok": true,
+      "url": "https://waterberg.coltech.co.za/",
+      "status": 200
+    },
+    "tvet.west-coast-tvet-college": {
+      "ok": true,
+      "url": "https://westcoastcollege.co.za",
+      "status": 200
+    },
+    "tvet.western-college-for-tvet-westcol": {
+      "ok": true,
+      "url": "https://westcol.co.za",
+      "status": 200
+    },
+    "tvet.western-college-for-tvet-westcol.portal": {
+      "ok": true,
+      "url": "https://westcol.coltech.co.za/",
+      "status": 200
+    },
+    "uct.apply": {
+      "ok": true,
+      "url": "https://applyonline.uct.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://applyonline.uct.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "uct.prospectus": {
+      "ok": true,
+      "url": "https://uct.ac.za/students/prospective-students/undergraduate-prospectus",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://uct.ac.za/students/prospective-students/undergraduate-prospectus",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "uct.status": {
+      "ok": true,
+      "url": "https://uct.ac.za/students/applications-apply-undergraduate-qualifications/check-your-application-status-ug",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://uct.ac.za/students/applications-apply-undergraduate-qualifications/check-your-application-status-ug",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "uct.website": {
+      "ok": true,
+      "url": "https://www.uct.ac.za",
+      "status": 200
+    },
+    "ufh.apply": {
+      "ok": true,
+      "url": "https://www.ufh.ac.za/apply-now/apply",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.ufh.ac.za/apply-now/apply",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ufh.prospectus": {
+      "ok": true,
+      "url": "https://www.ufh.ac.za/wp-content/uploads/2026/01/GENERAL-PROSPECTUS-2026.pdf",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.ufh.ac.za/apply-now/downloads",
+          "ok": false,
+          "status": 404
+        },
+        {
+          "url": "https://www.ufh.ac.za/wp-content/uploads/2026/01/GENERAL-PROSPECTUS-2026.pdf",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ufh.status": {
+      "ok": true,
+      "url": "https://ienabler.ufh.ac.za/pls/prodi41/w99pkg.mi_login",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://ienabler.ufh.ac.za/pls/prodi41/w99pkg.mi_login",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ufh.website": {
+      "ok": true,
+      "url": "https://www.ufh.ac.za",
+      "status": 200
+    },
+    "ufs.apply": {
+      "ok": true,
+      "url": "https://apply.ufs.ac.za/Application/Start",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://apply.ufs.ac.za/Application/Start",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ufs.prospectus": {
+      "ok": true,
+      "url": "https://www.ufs.ac.za/prospective/study-at-ufs/undergraduate/prospectus",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.ufs.ac.za/prospective/study-at-ufs/undergraduate/prospectus",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ufs.status": {
+      "ok": true,
+      "url": "https://myapplication.ufs.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://myapplication.ufs.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ufs.website": {
+      "ok": true,
+      "url": "https://www.ufs.ac.za",
+      "status": 200
+    },
+    "uj.apply": {
+      "ok": true,
+      "url": "https://www.uj.ac.za/admissions-aid/",
+      "status": 403,
+      "uncertain": true,
+      "tried": [
+        {
+          "url": "https://www.uj.ac.za/admissions-aid/",
+          "ok": true,
+          "status": 403
+        }
+      ]
+    },
+    "uj.prospectus": {
+      "ok": true,
+      "url": "https://www.uj.ac.za/admissions-aid/",
+      "status": 403,
+      "uncertain": true,
+      "tried": [
+        {
+          "url": "https://www.uj.ac.za/admissions-aid/",
+          "ok": true,
+          "status": 403
+        }
+      ]
+    },
+    "uj.status": {
+      "ok": true,
+      "url": "https://registration.uj.ac.za/pls/prodi41/w99pkg.mi_login",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://registration.uj.ac.za/pls/prodi41/w99pkg.mi_login",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "uj.website": {
+      "ok": true,
+      "url": "https://www.uj.ac.za",
+      "status": 403,
+      "uncertain": true
+    },
+    "ukzn.apply": {
+      "ok": true,
+      "url": "https://applications.ukzn.ac.za/ApplicationLogin.aspx",
+      "status": 403,
+      "uncertain": true,
+      "tried": [
+        {
+          "url": "https://applications.ukzn.ac.za/ApplicationLogin.aspx",
+          "ok": true,
+          "status": 403
+        }
+      ]
+    },
+    "ukzn.prospectus": {
+      "ok": true,
+      "url": "https://studyatukzn.ukzn.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://studyatukzn.ukzn.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ukzn.status": {
+      "ok": true,
+      "url": "https://applications.ukzn.ac.za/ApplicationStatus.aspx",
+      "status": 403,
+      "uncertain": true,
+      "tried": [
+        {
+          "url": "https://applications.ukzn.ac.za/ApplicationStatus.aspx",
+          "ok": true,
+          "status": 403
+        }
+      ]
+    },
+    "ukzn.website": {
+      "ok": true,
+      "url": "https://www.ukzn.ac.za",
+      "status": 200
+    },
+    "ul.apply": {
+      "ok": true,
+      "url": "https://ulc-prod-webserver.ul.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+      "status": 403,
+      "uncertain": true,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://ulc-prod-webserver.ul.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+          "ok": true,
+          "status": 403,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "ul.prospectus": {
+      "ok": true,
+      "url": "https://www.ul.ac.za/admissions/undergraduate-studies/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.ul.ac.za/apply/",
+          "ok": false,
+          "status": 404
+        },
+        {
+          "url": "https://www.ul.ac.za/admissions/undergraduate-studies/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ul.status": {
+      "ok": true,
+      "url": "https://ulc-prod-webserver.ul.ac.za/pls/prodi41/w99pkg.mi_login",
+      "status": 403,
+      "uncertain": true,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://ulc-prod-webserver.ul.ac.za/pls/prodi41/w99pkg.mi_login",
+          "ok": true,
+          "status": 403,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "ul.website": {
+      "ok": true,
+      "url": "https://www.ul.ac.za",
+      "status": 200
+    },
+    "ump.apply": {
+      "ok": true,
+      "url": "https://www.ump.ac.za/Study-with-us/Application-Process/Online-Applications",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.ump.ac.za/Study-with-us/Application-Process/Online-Applications",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ump.prospectus": {
+      "ok": true,
+      "url": "https://www.ump.ac.za/Study-with-us/Faculties-and-Schools",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.ump.ac.za/Study-with-us/Faculties-and-Schools",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ump.status": {
+      "ok": true,
+      "url": "https://ienabler.ump.ac.za/pls/prodi41/w99pkg.mi_login",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://ienabler.ump.ac.za/pls/prodi41/w99pkg.mi_login",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "ump.website": {
+      "ok": true,
+      "url": "https://www.ump.ac.za",
+      "status": 200
+    },
+    "unisa.apply": {
+      "ok": true,
+      "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Apply-for-admission-to-study:-application-tool",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Apply-for-admission-to-study:-application-tool",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "unisa.prospectus": {
+      "ok": true,
+      "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "unisa.status": {
+      "ok": true,
+      "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Apply-for-admission-to-study:-application-tool",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Apply-for-admission-to-study:-application-tool",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "unisa.website": {
+      "ok": true,
+      "url": "https://www.unisa.ac.za",
+      "status": 200
+    },
+    "univen.apply": {
+      "ok": true,
+      "url": "https://univenierp01.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://univenierp01.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "univen.prospectus": {
+      "ok": true,
+      "url": "https://www.univen.ac.za/student-affairs/student-support-services/how-to-apply/prospectus/",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://www.univen.ac.za/student-affairs/student-support-services/how-to-apply/prospectus/",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "univen.status": {
+      "ok": true,
+      "url": "https://www.univen.ac.za/student-affairs/student-support-services/how-to-apply/check-application-status/",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://www.univen.ac.za/student-affairs/student-support-services/how-to-apply/check-application-status/",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "univen.website": {
+      "ok": true,
+      "url": "https://www.univen.ac.za",
+      "status": 200,
+      "tlsChain": "incomplete"
+    },
+    "unizulu.apply": {
+      "ok": true,
+      "url": "https://www.unizulu.ac.za/apply/",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://www.unizulu.ac.za/apply/",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "unizulu.prospectus": {
+      "ok": true,
+      "url": "https://www.unizulu.ac.za/office-of-the-registrar/admissions/",
+      "status": 200,
+      "tlsChain": "incomplete",
+      "tried": [
+        {
+          "url": "https://www.unizulu.ac.za/office-of-the-registrar/admissions/",
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
+        }
+      ]
+    },
+    "unizulu.status": {
+      "ok": true,
+      "url": "https://www.cao.ac.za/myapplicationlogin.aspx",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.cao.ac.za/myapplicationlogin.aspx",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "unizulu.website": {
+      "ok": true,
+      "url": "https://www.unizulu.ac.za",
+      "status": 200,
+      "tlsChain": "incomplete"
+    },
+    "up.apply": {
+      "ok": true,
+      "url": "https://upnet.up.ac.za/psc/upapply/EMPLOYEE/SA/c/UP_OAP_MENU.UP_OAP_LOGIN_FL.GBL?&",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://upnet.up.ac.za/psc/upapply/EMPLOYEE/SA/c/UP_OAP_MENU.UP_OAP_LOGIN_FL.GBL?&",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "up.prospectus": {
+      "ok": true,
+      "url": "https://www.up.ac.za/programmes/2025/undergraduate",
+      "status": 403,
+      "uncertain": true,
+      "tried": [
+        {
+          "url": "https://www.up.ac.za/programmes/2025/undergraduate",
+          "ok": true,
+          "status": 403
+        }
+      ]
+    },
+    "up.status": {
+      "ok": true,
+      "url": "https://www1.up.ac.za/uplogin/faces/login.jspx",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www1.up.ac.za/uplogin/faces/login.jspx",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "up.website": {
+      "ok": true,
+      "url": "https://www.up.ac.za",
+      "status": 403,
+      "uncertain": true
+    },
+    "uwc.apply": {
+      "ok": true,
+      "url": "https://student.uwc.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://student.uwc.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "uwc.prospectus": {
+      "ok": true,
+      "url": "https://www.uwc.ac.za/study/undergraduate/prospectus",
+      "status": 403,
+      "uncertain": true,
+      "tried": [
+        {
+          "url": "https://www.uwc.ac.za/study/undergraduate/prospectus",
+          "ok": true,
+          "status": 403
+        }
+      ]
+    },
+    "uwc.status": {
+      "ok": true,
+      "url": "https://student.uwc.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://student.uwc.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "uwc.website": {
+      "ok": true,
+      "url": "https://www.uwc.ac.za",
+      "status": 403,
+      "uncertain": true
+    },
+    "vut.apply": {
+      "ok": true,
+      "url": "https://vut.ac.za/how-to-apply/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.vut.ac.za/online-application/",
+          "ok": false,
+          "status": 404
+        },
+        {
+          "url": "https://vut.ac.za/how-to-apply/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "vut.prospectus": {
+      "ok": true,
+      "url": "https://www.vut.ac.za/faculties/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.vut.ac.za/faculties/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "vut.status": {
+      "ok": true,
+      "url": "https://statuscheck.vut.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.vut.ac.za/application-status/",
+          "ok": false,
+          "status": 404
+        },
+        {
+          "url": "https://statuscheck.vut.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "vut.website": {
+      "ok": true,
+      "url": "https://www.vut.ac.za",
+      "status": 200
+    },
+    "wits.apply": {
+      "ok": false,
+      "unreachable": true,
+      "url": "https://self-service.wits.ac.za/psc/csprodonl/UW_SELF_SERVICE/SA/c/VC_OA_LOGIN_MENU.VC_OA_LOGIN_FL.GBL?&",
+      "status": 0,
+      "tried": [
+        {
+          "url": "https://self-service.wits.ac.za/psc/csprodonl/UW_SELF_SERVICE/SA/c/VC_OA_LOGIN_MENU.VC_OA_LOGIN_FL.GBL?&",
+          "ok": false,
+          "status": 0,
+          "error": "UND_ERR_CONNECT_TIMEOUT",
+          "temporary": true
+        },
+        {
+          "url": "https://www.wits.ac.za/applications/",
+          "ok": false,
+          "status": 503,
+          "temporary": true
+        }
+      ]
+    },
+    "wits.prospectus": {
+      "ok": true,
+      "url": "https://www.wits.ac.za/undergraduate/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.wits.ac.za/undergraduate/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "wits.status": {
+      "ok": true,
+      "url": "https://self-service.wits.ac.za/psp/csprod/UW_SELF_SERVICE/HRMS/?&cmd=login&languageCd=ENG",
+      "status": 401,
+      "uncertain": true,
+      "tried": [
+        {
+          "url": "https://self-service.wits.ac.za/psp/csprod/UW_SELF_SERVICE/HRMS/?&cmd=login&languageCd=ENG",
+          "ok": true,
+          "status": 401
+        }
+      ]
+    },
+    "wits.website": {
+      "ok": true,
+      "url": "https://www.wits.ac.za",
+      "status": 200
+    },
+    "wsu.apply": {
+      "ok": true,
+      "url": "https://applications.wsu.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://online.wsu.ac.za/pls/prodi41/w99pkg.mi_login",
+          "ok": false,
+          "status": 0,
+          "error": "ENOTFOUND"
+        },
+        {
+          "url": "https://applications.wsu.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "wsu.prospectus": {
+      "ok": true,
+      "url": "https://www.wsu.ac.za/index.php/en/study-with-us/2024-prospectuses?layout=table",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://www.wsu.ac.za/programmes/",
+          "ok": false,
+          "status": 404
+        },
+        {
+          "url": "https://www.wsu.ac.za/index.php/en/study-with-us/2024-prospectuses?layout=table",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "wsu.status": {
+      "ok": true,
+      "url": "https://status.wsu.ac.za/",
+      "status": 200,
+      "tried": [
+        {
+          "url": "https://status.wsu.ac.za/",
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    "wsu.website": {
+      "ok": true,
+      "url": "https://www.wsu.ac.za",
+      "status": 200
+    }
+  }
+}

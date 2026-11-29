@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "uct",
+    "shortName": "UCT",
+    "name": "University of Cape Town",
+    "logo": "assets/logos/uct.webp",
+    "website": "https://www.uct.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://uct.ac.za/students/prospective-students/undergraduate-prospectus",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://applyonline.uct.ac.za/",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://publicaccess.uct.ac.za/psc/public/EMPLOYEE/SA/c/UCT_PUBLIC_MENU.UCT_ONL_HOME_FL.GBL?PAGE=UCT_ONL_ACC_FL",
+          "source": "index.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://uct.ac.za/students/applications-apply-undergraduate-qualifications/check-your-application-status-ug",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://studentsonline.uct.ac.za/psp/students/?cmd=login",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "su",
+    "shortName": "SU",
+    "name": "Stellenbosch University",
+    "logo": "assets/logos/su.webp",
+    "website": "https://www.su.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://files.su.ac.za/public/undergraduate-maties/documents/2026-01/su-admissions-booklet-2027.pdf",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.su.ac.za/en/apply/undergrad/apply-0/how-apply",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.su.ac.za/en/apply/undergrad/apply-0/how-apply",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://student.sun.ac.za/",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "wits",
+    "shortName": "WITS",
+    "name": "University of the Witwatersrand",
+    "logo": "assets/logos/wits.webp",
+    "website": "https://www.wits.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.wits.ac.za/undergraduate/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://self-service.wits.ac.za/psc/csprodonl/UW_SELF_SERVICE/SA/c/VC_OA_LOGIN_MENU.VC_OA_LOGIN_FL.GBL?&",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.wits.ac.za/applications/",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://self-service.wits.ac.za/psp/csprod/UW_SELF_SERVICE/HRMS/?&cmd=login&languageCd=ENG",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "up",
+    "shortName": "UP",
+    "name": "University of Pretoria",
+    "logo": "assets/logos/up.webp",
+    "website": "https://www.up.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.up.ac.za/programmes/2025/undergraduate",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://upnet.up.ac.za/psc/upapply/EMPLOYEE/SA/c/UP_OAP_MENU.UP_OAP_LOGIN_FL.GBL?&",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.up.ac.za",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www1.up.ac.za/uplogin/faces/login.jspx",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": "Only for applicants with a household income below R150 000",
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "ukzn",
+    "shortName": "UKZN",
+    "name": "University of KwaZulu-Natal",
+    "logo": "assets/logos/ukzn.webp",
+    "website": "https://www.ukzn.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://studyatukzn.ukzn.ac.za/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://applications.ukzn.ac.za/ApplicationLogin.aspx",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://studyatukzn.ukzn.ac.za/apply-at-ukzn/how-to-apply/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://applications.ukzn.ac.za/ApplicationStatus.aspx",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://saa.ukzn.ac.za/status-check-accepting-offer/",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://studyatukzn.ukzn.ac.za/apply-at-ukzn/how-to-apply/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "uj",
+    "shortName": "UJ",
+    "name": "University of Johannesburg",
+    "logo": "assets/logos/uj.webp",
+    "website": "https://www.uj.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.uj.ac.za/admissions-aid/",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.uj.ac.za/admissions-aid/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.uj.ac.za",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://registration.uj.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "ru",
+    "shortName": "RU",
+    "name": "Rhodes University",
+    "logo": "assets/logos/ru.webp",
+    "website": "https://www.ru.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.ru.ac.za/admissiongateway/",
+          "source": "Rhodes Admission Gateway / ROSS portal named on ru.ac.za (found 2026-11-27) - verify with npm run check-links"
+        },
+        {
+          "url": "https://www.ru.ac.za/admissiongateway/admission/rhodesprospectus/",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://ross.ru.ac.za/",
+          "source": "Rhodes Admission Gateway / ROSS portal named on ru.ac.za (found 2026-11-27) - verify with npm run check-links"
+        },
+        {
+          "url": "https://ross.ru.ac.za/unauth-login/login",
+          "source": "index.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://ross.ru.ac.za/",
+          "source": "Rhodes Admission Gateway / ROSS portal named on ru.ac.za (found 2026-11-27) - verify with npm run check-links"
+        },
+        {
+          "url": "https://www.ru.ac.za/admissiongateway/admission/applicationstatus/",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "uwc",
+    "shortName": "UWC",
+    "name": "University of the Western Cape",
+    "logo": "assets/logos/uwc.png",
+    "website": "https://www.uwc.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.uwc.ac.za/study/undergraduate/prospectus",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://student.uwc.ac.za/",
+          "source": "index.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://student.uwc.ac.za/",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "nmu",
+    "shortName": "NMU",
+    "name": "Nelson Mandela University",
+    "logo": "assets/logos/nmu.webp",
+    "website": "https://www.mandela.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.mandela.ac.za/Study-at-Mandela/Discovery/Quick-guides",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://applyonline.mandela.ac.za/",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.mandela.ac.za/Study-at-Mandela/Application/Apply-Undergraduate",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.mandela.ac.za/study-at-nmu/apply",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://apps.mandela.ac.za/e-portal/Profile/CreateProfile",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://apps.mandela.ac.za/admissionstatus/login",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://itsweb.mandela.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "ufs",
+    "shortName": "UFS",
+    "name": "University of the Free State",
+    "logo": "assets/logos/ufs.jpg",
+    "website": "https://www.ufs.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.ufs.ac.za/prospective/study-at-ufs/undergraduate/prospectus",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.ufs.ac.za/prospective-students/undergraduate",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://apply.ufs.ac.za/Application/Start",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.ufs.ac.za/apply",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://apply.ufs.ac.za/Application/Undergraduate",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://myapplication.ufs.ac.za/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "nwu",
+    "shortName": "NWU",
+    "name": "North-West University",
+    "logo": "assets/logos/nwu.webp",
+    "website": "https://www.nwu.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://studies.nwu.ac.za/undergraduate-studies/fields-study-2027",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://applynow.nwu.ac.za/OnlineApplication/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://studies.nwu.ac.za/studies/apply",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.nwu.ac.za/user/login",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "unisa",
+    "shortName": "UNISA",
+    "name": "University of South Africa",
+    "logo": "assets/logos/unisa.webp",
+    "website": "https://www.unisa.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Undergraduate-qualifications/Qualifications/All-qualifications",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Apply-for-admission-to-study:-application-tool",
+          "source": "index.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Apply-for-admission-to-study:-application-tool",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "ufh",
+    "shortName": "UFH",
+    "name": "University of Fort Hare",
+    "logo": "assets/logos/ufh.webp",
+    "website": "https://www.ufh.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.ufh.ac.za/apply-now/downloads",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.ufh.ac.za/wp-content/uploads/2026/01/GENERAL-PROSPECTUS-2026.pdf",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.ufh.ac.za/apply-now/apply",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://ienabler.ufh.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://ienabler.ufh.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "unizulu",
+    "shortName": "UNIZULU",
+    "name": "University of Zululand",
+    "logo": "assets/logos/unizulu.webp",
+    "website": "https://www.unizulu.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.unizulu.ac.za/office-of-the-registrar/admissions/",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.unizulu.ac.za/wp-content/uploads/2025/02/2026-Brochure-for-undergraduate.pdf",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.unizulu.ac.za/apply/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.cao.ac.za/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.cao.ac.za/myapplicationlogin.aspx",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.unizulu.ac.za/apply/",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "ul",
+    "shortName": "UL",
+    "name": "University of Limpopo",
+    "logo": "assets/logos/ul.webp",
+    "website": "https://www.ul.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.ul.ac.za/apply/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.ul.ac.za/admissions/undergraduate-studies/",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://ulc-prod-webserver.ul.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.ul.ac.za/admissions/undergraduate-studies/",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://ulc-prod-webserver.ul.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "mut",
+    "shortName": "MUT",
+    "name": "Mangosuthu University of Technology",
+    "logo": "assets/logos/mut.webp",
+    "website": "https://www.mut.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.mut.ac.za/academic-programmes/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.mut.ac.za/wp-content/uploads/2026/05/MUT-First-Year-Prospectus-2026.pdf",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.mut.ac.za/online-application-2024/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.mut.ac.za/prospective-students/apply/",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://ienabler1.mut.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "dut",
+    "shortName": "DUT",
+    "name": "Durban University of Technology",
+    "logo": "assets/logos/dut.webp",
+    "website": "https://www.dut.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.dut.ac.za/wp-content/uploads/menu/Admissions-Undergraduate.pdf",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.dut.ac.za/wp-content/uploads/2026/06/Study-Opportunities-2027.pdf",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://onlineapps.dut.ac.za/psc/psoapprd/EMPLOYEE/SA/c/VC_OA_LOGIN_MENU.VC_OA_LOGIN_FL.GBL?&",
+          "source": "index.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.cao.ac.za/myapplicationlogin.aspx",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "cut",
+    "shortName": "CUT",
+    "name": "Central University of Technology",
+    "logo": "assets/logos/cut.webp",
+    "website": "https://www.cut.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.cut.ac.za/programmes-offered",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.cut.ac.za/programmes-offered#postgrad_programmes",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://enroll.cut.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.cut.ac.za",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://enroll.cut.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "tut",
+    "shortName": "TUT",
+    "name": "Tshwane University of Technology",
+    "logo": "assets/logos/tut.webp",
+    "website": "https://www.tut.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.tut.ac.za/study-at-tut/undergraduate/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://applications-prod.tut.ac.za/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.tut.ac.za/programme-closing-dates/undergraduate-first-time-applicant/",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        },
+        {
+          "url": "https://online.tut.ac.za/rfi-general",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://ienabler.tut.ac.za/pls/prodi41/wtut012pkg.startup",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://ienabler.tut.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "index.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "cput",
+    "shortName": "CPUT",
+    "name": "Cape Peninsula University of Technology",
+    "logo": "assets/logos/cput.webp",
+    "website": "https://www.cput.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.cput.ac.za/academic",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.cput.ac.za/study-at-cput/undergraduate/apply",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.cput.ac.za",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.cput.ac.za/study/track",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.cput.ac.za/study-at-cput/undergraduate/apply/step-3",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "vut",
+    "shortName": "VUT",
+    "name": "Vaal University of Technology",
+    "logo": "assets/logos/vut.webp",
+    "website": "https://www.vut.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.vut.ac.za/faculties/",
+          "source": "index.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.vut.ac.za/online-application/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://vut.ac.za/how-to-apply/",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.vut.ac.za/application-status/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://statuscheck.vut.ac.za/",
+          "source": "discovered by discover-links.mjs on 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "wsu",
+    "shortName": "WSU",
+    "name": "Walter Sisulu University",
+    "logo": "assets/logos/wsu.webp",
+    "website": "https://www.wsu.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.wsu.ac.za/programmes/",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.wsu.ac.za/index.php/en/study-with-us/2024-prospectuses?layout=table",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://online.wsu.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://applications.wsu.ac.za/",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://status.wsu.ac.za/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  },
+  {
+    "id": "smu",
+    "shortName": "SMU",
+    "name": "Sefako Makgatho Health Sciences University",
+    "logo": "assets/logos/smu.webp",
+    "website": "https://www.smu.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.smu.ac.za/students/apply/undergraduate-students/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://onlineapplication.smu.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.smu.ac.za/study-at-smu/apply/",
+          "source": "index.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://onlineapplication.smu.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": false,
+      "note": "R300 non-refundable application fee (2027 intake)",
+      "source": "https://www.smu.ac.za/wp-content/uploads/2026/04/Prospectus-2027-for-web.pdf"
+    }
+  },
+  {
+    "id": "spu",
+    "shortName": "SPU",
+    "name": "Sol Plaatje University",
+    "logo": "assets/logos/spu.webp",
+    "website": "https://www.spu.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.spu.ac.za/index.php/admission-requirements-2/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://applications-prod.spu.ac.za/",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://www.spu.ac.za/index.php/study-at-spu/how-to-apply/",
+          "source": "index.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://applications-prod.spu.ac.za/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": null,
+      "note": null,
+      "source": null
+    }
+  },
+  {
+    "id": "ump",
+    "shortName": "UMP",
+    "name": "University of Mpumalanga",
+    "logo": "assets/logos/ump.webp",
+    "website": "https://www.ump.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.ump.ac.za/Study-with-us/Faculties-and-Schools",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://www.ump.ac.za/Study-with-us/Application-Process/Online-Applications",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://ienabler.ump.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "official site, verified 2026-11-27"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": "No application fee from the 2027 intake onwards",
+      "source": "https://www.ump.ac.za/Study-with-us/Application-Process/Online-Applications (checked 2026-11-29)"
+    }
+  },
+  {
+    "id": "univen",
+    "shortName": "UNIVEN",
+    "name": "University of Venda",
+    "logo": "assets/logos/univen.webp",
+    "website": "https://www.univen.ac.za",
+    "links": {
+      "prospectus": [
+        {
+          "url": "https://www.univen.ac.za/student-affairs/student-support-services/how-to-apply/prospectus/",
+          "source": "official site, verified 2026-11-27"
+        }
+      ],
+      "apply": [
+        {
+          "url": "https://univenierp01.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://online.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://www.univen.ac.za",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ],
+      "status": [
+        {
+          "url": "https://www.univen.ac.za/student-affairs/student-support-services/how-to-apply/check-application-status/",
+          "source": "official site, verified 2026-11-27"
+        },
+        {
+          "url": "https://univenierp01.univen.ac.za/pls/prodi41/w99pkg.mi_login",
+          "source": "index.html (v2)"
+        },
+        {
+          "url": "https://admission.univen.ac.za/welcome",
+          "source": "EvaluateUniPrep.html (v2)"
+        }
+      ]
+    },
+    "applicationFee": {
+      "free": true,
+      "note": null,
+      "source": "EvaluateUniPrep.html (v2) - needs re-verification for current intake"
+    }
+  }
+]
