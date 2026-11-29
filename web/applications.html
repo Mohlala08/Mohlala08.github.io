@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Keep track of your university and college applications: status, reference numbers, documents and notes. Free, private and saved on your device.">
+  <meta name="theme-color" content="#1f5c46">
+  <title>My Applications: Track Your University Applications | Elevate University Preparations</title>
+  <link rel="canonical" href="https://mohlala08.github.io/applications.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Elevate University Preparations">
+  <meta property="og:title" content="My Applications: Track Your University Applications">
+  <meta property="og:description" content="Keep track of your university and college applications: status, reference numbers, documents and notes. Free, private and saved on your device.">
+  <meta property="og:url" content="https://mohlala08.github.io/applications.html">
+  <meta property="og:image" content="https://mohlala08.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_ZA">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <section id="page-head"></section>
+  <main id="main">
+    <div class="wrap stack">
+      <div class="alert alert-info"><strong>Private to this device.</strong> No sign-up needed - nothing is sent to us. If you clear your browser data or change phones, your list is lost, so use <strong>Download backup</strong> now and then (you can send the file to yourself on WhatsApp or email).</div>
+      <div class="stats" id="stats"></div>
+      <div class="finder">
+        <aside class="stack">
+          <section class="card stack" aria-labelledby="addTitle">
+            <h2 id="addTitle">Add an application</h2>
+            <p class="small muted">Courses saved in the <a href="index.html">Course Finder</a> appear here automatically. Add any other application (any university, TVET college or private college) below.</p>
+            <form id="addForm" class="stack">
+              <div class="field"><label for="inst">Institution</label><input id="inst" required list="instList" placeholder="e.g. University of Limpopo"><datalist id="instList"></datalist></div>
+              <div class="field"><label for="prog">Course / programme</label><input id="prog" required placeholder="e.g. BSc Computer Science"></div>
+              <button class="btn btn-primary btn-block" type="submit">Add</button>
+            </form>
+          </section>
+          <section class="card stack" aria-labelledby="docsTitle">
+            <h2 id="docsTitle">Documents checklist</h2>
+            <ul class="checklist" id="checklist"></ul>
+          </section>
+          <section class="card stack" aria-labelledby="backupTitle">
+            <h2 id="backupTitle">Backup</h2>
+            <div class="btn-row">
+              <button class="btn btn-secondary btn-sm" id="exportBtn" type="button">Download backup</button>
+              <label class="btn btn-secondary btn-sm" for="importFile">Restore from backup</label>
+              <input class="sr-only" type="file" id="importFile" accept="application/json,.json">
+            </div>
+          </section>
+        </aside>
+        <section class="stack" aria-labelledby="listTitle">
+          <h2 id="listTitle" class="sr-only">Your applications</h2>
+          <div id="appList" class="stack"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/applications.js"></script>
+</body>
+</html>

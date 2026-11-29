@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free APS calculator and course finder for South African learners. Enter your marks and see every degree, diploma, extended programme and higher certificate you qualify for at all 26 public universities, from official prospectuses.">
+  <meta name="theme-color" content="#1f5c46">
+  <title>Course Finder &amp; APS Calculator for South African Universities | Elevate University Preparations</title>
+  <link rel="canonical" href="https://mohlala08.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Elevate University Preparations">
+  <meta property="og:title" content="Course Finder &amp; APS Calculator for South African Universities">
+  <meta property="og:description" content="Free APS calculator and course finder for South African learners. Enter your marks and see every degree, diploma, extended programme and higher certificate you qualify for at all 26 public universities, from official prospectuses.">
+  <meta property="og:url" content="https://mohlala08.github.io/">
+  <meta property="og:image" content="https://mohlala08.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_ZA">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://mohlala08.github.io/#website","url":"https://mohlala08.github.io/","name":"Elevate University Preparations","alternateName":["Elevate Uni Prep","Elevate"],"inLanguage":"en-ZA","description":"Free APS calculator, course finder and application links for South African learners."},{"@type":"Organization","@id":"https://mohlala08.github.io/#org","name":"Elevate University Preparations","url":"https://mohlala08.github.io/","logo":"https://mohlala08.github.io/assets/og-image.png"},{"@type":"WebApplication","name":"Course Finder and APS Calculator","url":"https://mohlala08.github.io/","applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"ZAR"},"publisher":{"@id":"https://mohlala08.github.io/#org"}}]}</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <section id="page-head"></section>
+  <main id="main">
+    <div class="wrap stack">
+      <div id="seasonNote"></div>
+      <div class="finder">
+        <section class="card stack" aria-labelledby="marksTitle">
+          <div>
+            <h2 id="marksTitle">Your marks</h2>
+            <p class="small muted">Use your final Grade 12 results, or your latest Grade 11 / June Grade 12 marks if you are still at school. Your marks are saved on this device only.</p>
+          </div>
+          <form id="marksForm" novalidate>
+            <div id="subjectRows"></div>
+            <div class="btn-row" style="margin-top:.75rem">
+              <button type="button" class="btn btn-ghost btn-sm" id="addRow">+ Add subject</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="clearRows">Clear all</button>
+            </div>
+            <div id="formMsg" aria-live="polite"></div>
+            <button type="submit" class="btn btn-primary btn-block" style="margin-top:.75rem">Find my courses</button>
+          </form>
+          <div id="apsBox" aria-live="polite"></div>
+        </section>
+
+        <section class="stack" aria-labelledby="resultsTitle">
+          <div class="card" id="resultsIntro">
+            <h2 id="resultsTitle">Courses you can study</h2>
+            <p class="muted">Press <strong>Find my courses</strong> and your results show here: the courses you qualify for, and the ones you are close to.</p>
+            <div id="coverage" class="small muted"></div>
+          </div>
+          <div id="results" hidden>
+            <div class="card stack">
+              <div class="tabs" role="tablist" aria-label="Result groups">
+                <button class="tab" role="tab" id="tabEligible" aria-selected="true" data-tab="eligible">You qualify <span id="countEligible"></span></button>
+                <button class="tab" role="tab" id="tabClose" aria-selected="false" data-tab="close">Almost there <span id="countClose"></span></button>
+              </div>
+              <div class="chips" id="typeChips" aria-label="Filter by type"></div>
+              <div class="toolbar">
+                <div class="search"><label class="sr-only" for="q">Search courses</label><input id="q" type="search" placeholder="Search e.g. computer, nursing, accounting"></div>
+                <div><label class="sr-only" for="uniFilter">University</label><select id="uniFilter"></select></div>
+              </div>
+            </div>
+            <p class="small muted" id="closeHint" hidden style="margin:.75rem 0 0">“Almost there” means you are up to 2 APS points short, or one subject is one level short. Improving a mark, rewriting, or an extended programme could get you in.</p>
+            <div id="resultList" class="stack" style="margin-top:1rem"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
