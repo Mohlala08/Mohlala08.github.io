@@ -1,0 +1,22 @@
+{
+  "name": "uniprep",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Elevate Your University Prep - APS calculator, university links and deadline alerts for South African applicants.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "test": "node --test",
+    "check": "npm run validate && npm test",
+    "check-links": "node scripts/check-links.mjs",
+    "discover-links": "node scripts/discover-links.mjs",
+    "fix-candidates": "node scripts/fix-bad-candidates.mjs",
+    "discover-coltech": "node scripts/discover-coltech.mjs",
+    "build-programmes": "node scripts/build-programmes.mjs",
+    "build": "node scripts/build-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
