@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-27T16:45:37.710Z",
+  "checkedAt": "2026-11-30T16:54:44.507Z",
   "summary": {
     "total": 181,
-    "ok": 165,
-    "uncertain": 14,
-    "unreachable": 2,
+    "ok": 134,
+    "uncertain": 16,
+    "unreachable": 31,
     "dead": 0
   },
   "results": {
@@ -502,9 +502,11 @@
       "status": 200
     },
     "tvet.boland-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://boland.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.buffalo-city-tvet-college": {
       "ok": true,
@@ -517,9 +519,11 @@
       "status": 200
     },
     "tvet.capricorn-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://capricorn.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.central-johannesburg-tvet-college": {
       "ok": true,
@@ -542,9 +546,11 @@
       "status": 200
     },
     "tvet.eastcape-midlands-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://emc.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.ehlanzeni-tvet-college": {
       "ok": true,
@@ -567,9 +573,11 @@
       "status": 200
     },
     "tvet.elangeni-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://elangeni.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.esayidi-tvet-college": {
       "ok": true,
@@ -577,9 +585,11 @@
       "status": 200
     },
     "tvet.esayidi-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://esayidi.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.false-bay-tvet-college": {
       "ok": true,
@@ -592,9 +602,11 @@
       "status": 200
     },
     "tvet.flavius-mareka-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://flaviusmareka.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.gert-sibande-tvet-college": {
       "ok": true,
@@ -607,9 +619,11 @@
       "status": 200
     },
     "tvet.goldfields-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://goldfields.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.ikhala-tvet-college": {
       "ok": true,
@@ -617,9 +631,11 @@
       "status": 200
     },
     "tvet.ikhala-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://ikhala.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.ingwe-tvet-college": {
       "ok": true,
@@ -643,9 +659,11 @@
       "unreachable": true
     },
     "tvet.lephalale-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://lephalale.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.letaba-tvet-college": {
       "ok": true,
@@ -653,9 +671,11 @@
       "status": 200
     },
     "tvet.letaba-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://letaba.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.lovedale-tvet-college": {
       "ok": true,
@@ -663,19 +683,24 @@
       "status": 200
     },
     "tvet.lovedale-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://lovedale.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.majuba-tvet-college": {
       "ok": true,
       "url": "https://majuba.edu.za",
-      "status": 200
+      "status": 403,
+      "uncertain": true
     },
     "tvet.majuba-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://majuba.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.maluti-tvet-college": {
       "ok": true,
@@ -683,9 +708,11 @@
       "status": 200
     },
     "tvet.maluti-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://maluti.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.mnambithi-tvet-college": {
       "ok": true,
@@ -693,9 +720,11 @@
       "status": 200
     },
     "tvet.mnambithi-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://mnambithi.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.mopani-south-tvet-college": {
       "ok": true,
@@ -703,9 +732,11 @@
       "status": 200
     },
     "tvet.mopani-south-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://mopaniportal.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.motheo-tvet-college": {
       "ok": true,
@@ -713,9 +744,11 @@
       "status": 200
     },
     "tvet.motheo-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://motheo.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.mthashana-tvet-college": {
       "ok": true,
@@ -723,9 +756,11 @@
       "status": 200
     },
     "tvet.mthashana-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://mthashana.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.nkangala-tvet-college": {
       "ok": true,
@@ -733,9 +768,11 @@
       "status": 200
     },
     "tvet.nkangala-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://nkangala.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.northern-cape-rural-tvet-college": {
       "ok": true,
@@ -743,9 +780,11 @@
       "status": 200
     },
     "tvet.northern-cape-rural-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://ncr.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.northern-cape-urban-tvet-college": {
       "ok": true,
@@ -755,7 +794,8 @@
     "tvet.northlink-tvet-college": {
       "ok": true,
       "url": "https://northlink.co.za",
-      "status": 200
+      "status": 403,
+      "uncertain": true
     },
     "tvet.orbit-tvet-college": {
       "ok": true,
@@ -778,9 +818,11 @@
       "status": 200
     },
     "tvet.sekhukhune-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://sekhukhune.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.south-cape-tvet-college": {
       "ok": true,
@@ -788,9 +830,11 @@
       "status": 200
     },
     "tvet.south-cape-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://scc.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.south-west-gauteng-tvet-college": {
       "ok": true,
@@ -803,9 +847,11 @@
       "status": 200
     },
     "tvet.taletso-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://taletso.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.thekwini-tvet-college": {
       "ok": true,
@@ -813,9 +859,11 @@
       "status": 200
     },
     "tvet.thekwini-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://thekwini.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.tshwane-north-tvet-college": {
       "ok": true,
@@ -833,9 +881,11 @@
       "status": 200
     },
     "tvet.umfolozi-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://umfolozi.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.umgungundlovu-tvet-college": {
       "ok": true,
@@ -843,9 +893,11 @@
       "status": 200
     },
     "tvet.umgungundlovu-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://umgungundlovu.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.vhembe-tvet-college": {
       "ok": true,
@@ -864,9 +916,11 @@
       "status": 200
     },
     "tvet.waterberg-tvet-college.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://waterberg.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "tvet.west-coast-tvet-college": {
       "ok": true,
@@ -879,9 +933,11 @@
       "status": 200
     },
     "tvet.western-college-for-tvet-westcol.portal": {
-      "ok": true,
+      "ok": false,
       "url": "https://westcol.coltech.co.za/",
-      "status": 200
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "uct.apply": {
       "ok": true,
@@ -1280,29 +1336,42 @@
     },
     "unizulu.apply": {
       "ok": true,
-      "url": "https://www.unizulu.ac.za/apply/",
+      "url": "https://www.cao.ac.za/",
       "status": 200,
-      "tlsChain": "incomplete",
       "tried": [
         {
           "url": "https://www.unizulu.ac.za/apply/",
+          "ok": false,
+          "status": 0,
+          "error": "UND_ERR_CONNECT_TIMEOUT",
+          "temporary": true
+        },
+        {
+          "url": "https://www.cao.ac.za/",
           "ok": true,
-          "status": 200,
-          "tlsChain": "incomplete"
+          "status": 200
         }
       ]
     },
     "unizulu.prospectus": {
-      "ok": true,
+      "ok": false,
+      "unreachable": true,
       "url": "https://www.unizulu.ac.za/office-of-the-registrar/admissions/",
-      "status": 200,
-      "tlsChain": "incomplete",
+      "status": 0,
       "tried": [
         {
           "url": "https://www.unizulu.ac.za/office-of-the-registrar/admissions/",
-          "ok": true,
-          "status": 200,
-          "tlsChain": "incomplete"
+          "ok": false,
+          "status": 0,
+          "error": "UND_ERR_CONNECT_TIMEOUT",
+          "temporary": true
+        },
+        {
+          "url": "https://www.unizulu.ac.za/wp-content/uploads/2025/02/2026-Brochure-for-undergraduate.pdf",
+          "ok": false,
+          "status": 0,
+          "error": "UND_ERR_CONNECT_TIMEOUT",
+          "temporary": true
         }
       ]
     },
@@ -1319,10 +1388,11 @@
       ]
     },
     "unizulu.website": {
-      "ok": true,
+      "ok": false,
       "url": "https://www.unizulu.ac.za",
-      "status": 200,
-      "tlsChain": "incomplete"
+      "status": 0,
+      "unreachable": true,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "up.apply": {
       "ok": true,
@@ -1462,10 +1532,9 @@
       "status": 200
     },
     "wits.apply": {
-      "ok": false,
-      "unreachable": true,
-      "url": "https://self-service.wits.ac.za/psc/csprodonl/UW_SELF_SERVICE/SA/c/VC_OA_LOGIN_MENU.VC_OA_LOGIN_FL.GBL?&",
-      "status": 0,
+      "ok": true,
+      "url": "https://www.wits.ac.za/applications/",
+      "status": 200,
       "tried": [
         {
           "url": "https://self-service.wits.ac.za/psc/csprodonl/UW_SELF_SERVICE/SA/c/VC_OA_LOGIN_MENU.VC_OA_LOGIN_FL.GBL?&",
@@ -1476,9 +1545,8 @@
         },
         {
           "url": "https://www.wits.ac.za/applications/",
-          "ok": false,
-          "status": 503,
-          "temporary": true
+          "ok": true,
+          "status": 200
         }
       ]
     },
@@ -1548,14 +1616,17 @@
       ]
     },
     "wsu.status": {
-      "ok": true,
+      "ok": false,
+      "unreachable": true,
       "url": "https://status.wsu.ac.za/",
-      "status": 200,
+      "status": 0,
       "tried": [
         {
           "url": "https://status.wsu.ac.za/",
-          "ok": true,
-          "status": 200
+          "ok": false,
+          "status": 0,
+          "error": "UND_ERR_CONNECT_TIMEOUT",
+          "temporary": true
         }
       ]
     },
