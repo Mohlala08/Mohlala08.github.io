@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-30T16:54:44.507Z",
+  "checkedAt": "2026-12-07T16:59:06.864Z",
   "summary": {
     "total": 181,
-    "ok": 134,
-    "uncertain": 16,
-    "unreachable": 31,
+    "ok": 135,
+    "uncertain": 17,
+    "unreachable": 29,
     "dead": 0
   },
   "results": {
@@ -450,18 +450,11 @@
     },
     "tut.apply": {
       "ok": true,
-      "url": "https://www.tut.ac.za/programme-closing-dates/undergraduate-first-time-applicant/",
+      "url": "https://applications-prod.tut.ac.za/",
       "status": 200,
       "tried": [
         {
           "url": "https://applications-prod.tut.ac.za/",
-          "ok": false,
-          "status": 0,
-          "error": "ECONNREFUSED",
-          "temporary": true
-        },
-        {
-          "url": "https://www.tut.ac.za/programme-closing-dates/undergraduate-first-time-applicant/",
           "ok": true,
           "status": 200
         }
@@ -1290,13 +1283,28 @@
     },
     "univen.apply": {
       "ok": true,
-      "url": "https://univenierp01.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
+      "url": "https://www.univen.ac.za",
       "status": 200,
+      "tlsChain": "incomplete",
       "tried": [
         {
           "url": "https://univenierp01.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
+          "ok": false,
+          "status": 0,
+          "error": "timeout",
+          "temporary": true
+        },
+        {
+          "url": "https://online.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
+          "ok": false,
+          "status": 0,
+          "error": "ENOTFOUND"
+        },
+        {
+          "url": "https://www.univen.ac.za",
           "ok": true,
-          "status": 200
+          "status": 200,
+          "tlsChain": "incomplete"
         }
       ]
     },
@@ -1336,42 +1344,29 @@
     },
     "unizulu.apply": {
       "ok": true,
-      "url": "https://www.cao.ac.za/",
+      "url": "https://www.unizulu.ac.za/apply/",
       "status": 200,
+      "tlsChain": "incomplete",
       "tried": [
         {
           "url": "https://www.unizulu.ac.za/apply/",
-          "ok": false,
-          "status": 0,
-          "error": "UND_ERR_CONNECT_TIMEOUT",
-          "temporary": true
-        },
-        {
-          "url": "https://www.cao.ac.za/",
           "ok": true,
-          "status": 200
+          "status": 200,
+          "tlsChain": "incomplete"
         }
       ]
     },
     "unizulu.prospectus": {
-      "ok": false,
-      "unreachable": true,
+      "ok": true,
       "url": "https://www.unizulu.ac.za/office-of-the-registrar/admissions/",
-      "status": 0,
+      "status": 200,
+      "tlsChain": "incomplete",
       "tried": [
         {
           "url": "https://www.unizulu.ac.za/office-of-the-registrar/admissions/",
-          "ok": false,
-          "status": 0,
-          "error": "UND_ERR_CONNECT_TIMEOUT",
-          "temporary": true
-        },
-        {
-          "url": "https://www.unizulu.ac.za/wp-content/uploads/2025/02/2026-Brochure-for-undergraduate.pdf",
-          "ok": false,
-          "status": 0,
-          "error": "UND_ERR_CONNECT_TIMEOUT",
-          "temporary": true
+          "ok": true,
+          "status": 200,
+          "tlsChain": "incomplete"
         }
       ]
     },
@@ -1388,21 +1383,21 @@
       ]
     },
     "unizulu.website": {
-      "ok": false,
+      "ok": true,
       "url": "https://www.unizulu.ac.za",
-      "status": 0,
-      "unreachable": true,
-      "error": "UND_ERR_CONNECT_TIMEOUT"
+      "status": 200,
+      "tlsChain": "incomplete"
     },
     "up.apply": {
       "ok": true,
-      "url": "https://upnet.up.ac.za/psc/upapply/EMPLOYEE/SA/c/UP_OAP_MENU.UP_OAP_LOGIN_FL.GBL?&",
-      "status": 200,
+      "url": "https://www.up.ac.za/online-application",
+      "status": 403,
+      "uncertain": true,
       "tried": [
         {
-          "url": "https://upnet.up.ac.za/psc/upapply/EMPLOYEE/SA/c/UP_OAP_MENU.UP_OAP_LOGIN_FL.GBL?&",
+          "url": "https://www.up.ac.za/online-application",
           "ok": true,
-          "status": 200
+          "status": 403
         }
       ]
     },
