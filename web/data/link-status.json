@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T16:59:06.864Z",
+  "checkedAt": "2026-12-14T22:23:39.731Z",
   "summary": {
     "total": 181,
     "ok": 135,
@@ -1283,28 +1283,13 @@
     },
     "univen.apply": {
       "ok": true,
-      "url": "https://www.univen.ac.za",
+      "url": "https://univenierp01.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
       "status": 200,
-      "tlsChain": "incomplete",
       "tried": [
         {
           "url": "https://univenierp01.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1startup?x_processcode=ITS_OAP",
-          "ok": false,
-          "status": 0,
-          "error": "timeout",
-          "temporary": true
-        },
-        {
-          "url": "https://online.univen.ac.za/pls/prodi41/gen.gw1pkg.gw1view",
-          "ok": false,
-          "status": 0,
-          "error": "ENOTFOUND"
-        },
-        {
-          "url": "https://www.univen.ac.za",
           "ok": true,
-          "status": 200,
-          "tlsChain": "incomplete"
+          "status": 200
         }
       ]
     },
